@@ -188,6 +188,24 @@ html.dark .year-end-slot:hover {
   border-color: rgba(217, 185, 118, 0.55);
 }
 
+.year-end-slot-live {
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(176, 138, 62, 0.72);
+  box-shadow: 0 0 0 1px rgba(176, 138, 62, 0.18);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.year-end-slot-live:hover {
+  background: rgba(16, 185, 129, 0.26);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px -4px rgba(16, 185, 129, 0.45);
+}
+
+html.dark .year-end-slot-live {
+  background: rgba(16, 185, 129, 0.22);
+  border-color: rgba(236, 213, 159, 0.78);
+}
+
 /* Top News Ticker (Seamless RTL & LTR Marquee) */
 .news-ticker-viewport {
   overflow: hidden;

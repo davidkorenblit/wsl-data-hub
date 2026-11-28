@@ -415,6 +415,42 @@ lang: he
           </table>
         </div>
       </div>
+
+      <!-- Table 3: Left-Flank Equation — Nilden vs Julie Blakstad (Attack + 1v1 Defense) -->
+      <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl overflow-hidden">
+        <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-neutral-900 dark:text-white">3. משוואת אגף שמאל: אמנדה נילדן מול ג'ולי בלקסטאד (התקפה + 1v1)</h3>
+            <p class="text-[11px] text-neutral-500">בלקסטאד #1 ב־xG (3.09) ובנגיעות ברחבה/90 (4.52) בין 51 שחקניות הגנה · #2 ב־xA (2.79) · #3 ביצירת מצבים/90 (2.12)</p>
+          </div>
+          <button id="copy-flank-md" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">
+            📋 העתק כ-Markdown
+          </button>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-right border-collapse">
+            <thead class="bg-neutral-100 dark:bg-[#18181c] text-neutral-600 dark:text-neutral-300 border-b border-neutral-200 dark:border-neutral-800">
+              <tr id="spotlight-flank-head">
+                <th data-flank-sort="label" class="py-2.5 px-3 font-semibold cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">שחקנית / עמדה</th>
+                <th data-flank-sort="minutes" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">דק'</th>
+                <th data-flank-sort="avg_rating" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">דירוג</th>
+                <th data-flank-sort="goals" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">שערים</th>
+                <th data-flank-sort="assists" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">בישולים</th>
+                <th data-flank-sort="xg" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">xG</th>
+                <th data-flank-sort="xa" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">xA</th>
+                <th data-flank-sort="chances_created_p90" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">מצבים/90</th>
+                <th data-flank-sort="touches_opp_box_p90" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">רחבה/90</th>
+                <th data-flank-sort="dribbles_succeeded_p90" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">דריבלים/90</th>
+                <th data-flank-sort="dribbled_past_p90" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap" title="נמוך יותר = טוב יותר">עברו בדריבל</th>
+                <th data-flank-sort="dispossessed_p90" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap" title="נמוך יותר = טוב יותר">איבודים</th>
+                <th data-flank-sort="duel_win_pct" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">דו-קרב%</th>
+                <th data-flank-sort="ground_duel_pct" class="py-2.5 px-2 font-mono cursor-pointer select-none hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">קרקע%</th>
+              </tr>
+            </thead>
+            <tbody id="spotlight-flank-tbody" class="divide-y divide-neutral-200 dark:divide-neutral-800/70"></tbody>
+          </table>
+        </div>
+      </div>
     </div>
 
     <!-- DATA TABLE (Players & Shots tabs) -->
@@ -1286,6 +1322,8 @@ lang: he
   let evoSortDir = "desc";
   let boardSortCol = "avg_rating";
   let boardSortDir = "desc";
+  let flankSortCol = null;
+  let flankSortDir = "desc";
 
   function fmtVal(v, suffix = "") {
     return (v === null || v === undefined) ? "-" : `${v}${suffix}`;
@@ -1343,14 +1381,29 @@ lang: he
     return sortListByCol(base, boardSortCol, boardSortDir, (row, c) => row[c]);
   }
 
+  function getFlankRows() {
+    const bc = NILDEN_SPOTLIGHT?.blakstad_comparison;
+    if (!bc) return [];
+    const base = [
+      { label: "נילדן 25/26 — מגנה שמאלית (LB)", d: bc.nilden_25_26_lb, hl: "" },
+      { label: "נילדן 26/27 — בלמית (LCB, הכל)", d: bc.nilden_26_27_all, hl: "bg-emerald-500/10 font-semibold" },
+      { label: "נילדן 26/27 — בלמית (בלי צ'/LCL)", d: bc.nilden_26_27_excl_che_lcl, hl: "bg-emerald-500/15 font-bold" },
+      { label: "ג'ולי בלקסטאד 26/27 — מגנה (הכל)", d: bc.blakstad_26_27_all, hl: "bg-amber-500/10 font-semibold" },
+      { label: "ג'ולי בלקסטאד 26/27 — מגנה (בלי צ'/LCL)", d: bc.blakstad_26_27_excl_che_lcl, hl: "bg-amber-500/15 font-bold" }
+    ].filter(x => x.d);
+    return sortListByCol(base, flankSortCol, flankSortDir, (row, c) => c === "label" ? row.label : row.d[c]);
+  }
+
   function renderSpotlights() {
     const evoTbody = document.getElementById("spotlight-evo-tbody");
     const boardTbody = document.getElementById("spotlight-board-tbody");
+    const flankTbody = document.getElementById("spotlight-flank-tbody");
     const rankBadge = document.getElementById("spotlight-rank-badge");
     if (!evoTbody || !boardTbody || !NILDEN_SPOTLIGHT) return;
 
     updateSortHeaders("spotlight-evo-head", "data-evo-sort", evoSortCol, evoSortDir);
     updateSortHeaders("spotlight-board-head", "data-board-sort", boardSortCol, boardSortDir);
+    updateSortHeaders("spotlight-flank-head", "data-flank-sort", flankSortCol, flankSortDir);
 
     const evoRows = getEvoRows();
     evoTbody.innerHTML = evoRows.map(({ label, d, hl }) => `
@@ -1412,6 +1465,28 @@ lang: he
         </tr>
       `;
     }).join("");
+
+    if (flankTbody) {
+      const flankRows = getFlankRows();
+      flankTbody.innerHTML = flankRows.map(({ label, d, hl }) => `
+        <tr class="${hl} hover:bg-neutral-50 dark:hover:bg-neutral-800/40">
+          <td class="py-2.5 px-3 text-neutral-900 dark:text-white whitespace-nowrap">${label}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.minutes)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums font-bold text-emerald-600 dark:text-emerald-400">${fmtVal(d.avg_rating)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.goals)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.assists)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums font-semibold">${fmtVal(d.xg)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums font-semibold">${fmtVal(d.xa)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.chances_created_p90)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums font-semibold text-amber-700 dark:text-amber-300">${fmtVal(d.touches_opp_box_p90)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.dribbles_succeeded_p90)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.dribbled_past_p90)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.dispossessed_p90)}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.duel_win_pct, "%")}</td>
+          <td class="py-2.5 px-2 font-mono tabular-nums">${fmtVal(d.ground_duel_pct, "%")}</td>
+        </tr>
+      `).join("");
+    }
   }
 
   document.querySelectorAll(".sl-group-btn").forEach(btn => {
@@ -1464,6 +1539,32 @@ lang: he
       }
       renderSpotlights();
     });
+  });
+
+  document.querySelectorAll("#spotlight-flank-head [data-flank-sort]").forEach(th => {
+    th.addEventListener("click", () => {
+      const col = th.getAttribute("data-flank-sort");
+      if (flankSortCol === col) {
+        flankSortDir = flankSortDir === "desc" ? "asc" : "desc";
+      } else {
+        flankSortCol = col;
+        flankSortDir = (LOWER_IS_BETTER.has(col) || col === "label") ? "asc" : "desc";
+      }
+      renderSpotlights();
+    });
+  });
+
+  document.getElementById("copy-flank-md")?.addEventListener("click", async () => {
+    const rows = getFlankRows();
+    const header = "| שחקנית / עמדה | דק' | דירוג | שערים | בישולים | xG | xA | מצבים/90 | רחבה/90 | דריבלים/90 | עברו בדריבל | איבודים | דו-קרב% | קרקע% |";
+    const sep = "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|";
+    const body = rows.map(({ label, d }) =>
+      `| ${label} | ${d.minutes} | ${d.avg_rating} | ${d.goals} | ${d.assists} | ${d.xg} | ${d.xa} | ${d.chances_created_p90} | ${d.touches_opp_box_p90} | ${d.dribbles_succeeded_p90} | ${d.dribbled_past_p90} | ${d.dispossessed_p90} | ${d.duel_win_pct}% | ${d.ground_duel_pct}% |`
+    ).join("\n");
+    await navigator.clipboard.writeText(`${header}\n${sep}\n${body}`);
+    const btn = document.getElementById("copy-flank-md");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק כ-Markdown", 1500);
   });
 
   document.getElementById("copy-nilden-evo-md")?.addEventListener("click", async () => {

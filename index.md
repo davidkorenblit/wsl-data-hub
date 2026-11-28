@@ -187,8 +187,11 @@ alt_url: /en/
       </div>
 
       <div class="flex items-center gap-2 self-start lg:self-end shrink-0">
+        <a href="{{ '/spotlights/amanda-nilden/' | relative_url }}" class="px-3 py-1.5 rounded-lg bg-[#0f2922] dark:bg-[#ecd59f] text-white dark:text-[#0b1f1a] text-xs font-semibold hover:opacity-90 transition-opacity">
+          לקריאת #01 · אמנדה נילדן ←
+        </a>
         <div class="px-3 py-1.5 rounded-lg bg-white/75 dark:bg-black/25 border border-[#b48e42]/30 dark:border-[#d9b976]/25 text-xs font-mono text-[#7c5d1f] dark:text-[#ecd59f] tabular-nums">
-          <span class="text-[#0f2922] dark:text-white font-bold">0</span>
+          <span class="text-[#0f2922] dark:text-white font-bold">1</span>
           <span class="text-[#2d5a4b]/60 dark:text-emerald-200/60 mx-0.5">/</span>
           <span>14</span>
           <span class="text-[#284b40] dark:text-emerald-100/75 font-sans mr-1.5">נחשפו</span>
@@ -198,7 +201,11 @@ alt_url: /en/
 
     <!-- 14 Mystery Club Slots Strip -->
     <div class="grid grid-cols-7 sm:grid-cols-[repeat(14,minmax(0,1fr))] gap-1.5 sm:gap-2" dir="ltr" aria-label="14 פרופילים בהכנה">
-      {% for i in (1..14) %}
+      <a href="{{ '/spotlights/amanda-nilden/' | relative_url }}" class="year-end-slot-live rounded-md py-2 px-1 flex flex-col items-center justify-center text-center" title="#01 טוטנהאם · אמנדה נילדן (פתוח לקריאה)">
+        <span class="text-[10px] font-mono font-bold text-[#0f2922] dark:text-[#ecd59f] leading-none mb-1">01</span>
+        <span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300 leading-none">TOT</span>
+      </a>
+      {% for i in (2..14) %}
       <div class="year-end-slot rounded-md py-2 px-1 flex flex-col items-center justify-center text-center select-none" title="ייחשף בקרוב #{{ i }}">
         <span class="text-[10px] font-mono text-[#8a6823] dark:text-[#d9b976]/70 leading-none mb-1">{% if i < 10 %}0{% endif %}{{ i }}</span>
         <span class="text-[11px] text-[#2d5a4b]/50 dark:text-emerald-100/45 leading-none">✦</span>
