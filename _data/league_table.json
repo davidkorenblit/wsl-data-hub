@@ -188,23 +188,6 @@
   },
   {
     "rk": 12,
-    "squad": "Crystal Palace",
-    "slug": "crystal-palace",
-    "mp": 11,
-    "w": 2,
-    "d": 3,
-    "l": 6,
-    "gf": 12,
-    "ga": 27,
-    "gd": -15,
-    "pts": 9,
-    "season": "2026/2027",
-    "points_per_match": 0.82,
-    "goals_scored_per_match": 1.09,
-    "goals_conceded_per_match": 2.45
-  },
-  {
-    "rk": 13,
     "squad": "Birmingham City",
     "slug": "birmingham-city",
     "mp": 11,
@@ -219,6 +202,23 @@
     "points_per_match": 0.55,
     "goals_scored_per_match": 1.09,
     "goals_conceded_per_match": 2.18
+  },
+  {
+    "rk": 13,
+    "squad": "Crystal Palace",
+    "slug": "crystal-palace",
+    "mp": 11,
+    "w": 2,
+    "d": 3,
+    "l": 6,
+    "gf": 12,
+    "ga": 27,
+    "gd": -15,
+    "pts": 6,
+    "season": "2026/2027",
+    "points_per_match": 0.55,
+    "goals_scored_per_match": 1.09,
+    "goals_conceded_per_match": 2.45
   },
   {
     "rk": 14,
