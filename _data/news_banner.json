@@ -1,9 +1,12 @@
 {
-  "updated_at": "2026-12-01T11:24:07Z",
+  "updated_at": "2026-12-01T11:37:51Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
-    "BBC Sport"
+    "BBC Sport",
+    "The Guardian",
+    "SheKicks",
+    "The Equalizer"
   ],
   "labels": {
     "he": "מבזקים",
@@ -16,6 +19,13 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "published_at": "2026-12-01T10:30:36Z"
+    },
+    {
+      "tag": "USWNT",
+      "text": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
+      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
+      "source": "The Guardian",
+      "published_at": "2026-12-01T10:00:20Z"
     },
     {
       "tag": "BBC SPORT",
@@ -32,6 +42,13 @@
       "published_at": "2026-12-01T07:20:44Z"
     },
     {
+      "tag": "GUARDIAN",
+      "text": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
+      "url": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+      "source": "The Guardian",
+      "published_at": "2026-12-01T07:06:22Z"
+    },
+    {
       "tag": "WORLD CUP",
       "text": "Can Wales shock Grainger in World Cup play-off?",
       "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
@@ -39,25 +56,18 @@
       "published_at": "2026-12-01T04:29:25Z"
     },
     {
-      "tag": "WORLD CUP",
-      "text": "How to follow Women's World Cup play-off qualifiers on BBC",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T17:54:33Z"
+      "tag": "ENGLAND",
+      "text": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
+      "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+      "source": "The Guardian",
+      "published_at": "2026-11-30T19:20:01Z"
     },
     {
-      "tag": "WORLD CUP",
-      "text": "Returning Grainger aims to prolong Wales' World Cup wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T16:42:14Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T11:30:21Z"
+      "tag": "EQUALIZER",
+      "text": "Sarah Gorden inks three-year deal with Denver Summit FC",
+      "url": "https://equalizersoccer.com/2026/11/30/sarah-gorden-inks-three-year-deal-with-denver-summit-fc/",
+      "source": "The Equalizer",
+      "published_at": "2026-11-30T19:05:26Z"
     }
   ]
 }
