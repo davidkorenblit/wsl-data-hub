@@ -56,14 +56,22 @@
   <body class="h-full bg-[#F9FAFB] dark:bg-[#09090B] text-[#111827] dark:text-[#F4F4F5] font-sans flex flex-col min-h-screen transition-colors duration-150">
 
     <!-- Breaking News Ticker Strip (Above Header, All Pages) -->
-    {% assign ticker_data = site.data.ticker[current_lang] %}
-    {% if ticker_data and ticker_data.items.size > 0 %}
-    <div class="border-b border-neutral-200 dark:border-neutral-800/90 bg-neutral-100/95 dark:bg-[#0c0c0f] text-xs transition-colors duration-150" role="region" aria-label="{{ ticker_data.label }}">
+    {% assign news_banner = site.data.news_banner %}
+    {% assign fallback_ticker = site.data.ticker[current_lang] %}
+    {% if news_banner and news_banner.items and news_banner.items.size > 0 %}
+      {% assign ticker_items = news_banner.items %}
+      {% assign ticker_label = news_banner.labels[current_lang] | default: fallback_ticker.label | default: "NEWS" %}
+    {% elsif fallback_ticker and fallback_ticker.items and fallback_ticker.items.size > 0 %}
+      {% assign ticker_items = fallback_ticker.items %}
+      {% assign ticker_label = fallback_ticker.label %}
+    {% endif %}
+    {% if ticker_items and ticker_items.size > 0 %}
+    <div class="border-b border-neutral-200 dark:border-neutral-800/90 bg-neutral-100/95 dark:bg-[#0c0c0f] text-xs transition-colors duration-150" role="region" aria-label="{{ ticker_label }}">
       <div class="max-w-5xl mx-auto px-4 h-8 flex items-center gap-3">
         <!-- Fixed Label Pill -->
         <span class="shrink-0 inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-emerald-600/12 dark:bg-emerald-500/15 border border-emerald-600/25 dark:border-emerald-500/30 text-[10px] font-mono font-bold tracking-wider text-emerald-700 dark:text-emerald-400">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-          <span>{{ ticker_data.label }}</span>
+          <span>{{ ticker_label }}</span>
         </span>
 
         <!-- Scrolling Viewport -->
@@ -71,13 +79,30 @@
           <div class="news-ticker-track">
             {% for pass in (1..2) %}
             <div class="flex items-center shrink-0" {% if pass == 2 %}aria-hidden="true"{% endif %}>
-              {% for item in ticker_data.items %}
+              {% for item in ticker_items %}
+              {% if current_lang == 'he' and item.text_he %}
+                {% assign item_text = item.text_he %}
+                {% assign item_tag = item.tag_he | default: item.tag %}
+              {% else %}
+                {% assign item_text = item.text %}
+                {% assign item_tag = item.tag %}
+              {% endif %}
+              {% assign url_prefix = item.url | slice: 0, 4 %}
               <div class="inline-flex items-center gap-2 whitespace-nowrap px-4">
-                <span class="font-mono text-[10px] font-bold uppercase text-amber-700 dark:text-amber-300/90">{{ item.tag }}</span>
+                <span class="font-mono text-[10px] font-bold uppercase text-amber-700 dark:text-amber-300/90">{{ item_tag }}</span>
                 {% if item.url %}
-                <a href="{{ item.url | relative_url }}" class="text-neutral-700 dark:text-neutral-200 hover:text-neutral-950 dark:hover:text-white hover:underline transition-colors">{{ item.text }}</a>
+                  {% if url_prefix == 'http' %}
+                <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" dir="auto" class="text-neutral-700 dark:text-neutral-200 hover:text-neutral-950 dark:hover:text-white hover:underline transition-colors">{{ item_text }}</a>
+                  {% else %}
+                <a href="{{ item.url | relative_url }}" dir="auto" class="text-neutral-700 dark:text-neutral-200 hover:text-neutral-950 dark:hover:text-white hover:underline transition-colors">{{ item_text }}</a>
+                  {% endif %}
                 {% else %}
-                <span class="text-neutral-700 dark:text-neutral-200">{{ item.text }}</span>
+                <span dir="auto" class="text-neutral-700 dark:text-neutral-200">{{ item_text }}</span>
+                {% endif %}
+                {% assign tag_down = item_tag | downcase %}
+                {% assign source_down = item.source | downcase %}
+                {% if item.source and tag_down != source_down %}
+                <span dir="ltr" class="font-mono text-[10px] text-neutral-400 dark:text-neutral-500">({{ item.source }})</span>
                 {% endif %}
                 <span class="text-neutral-300 dark:text-neutral-700 mx-2 select-none">•</span>
               </div>

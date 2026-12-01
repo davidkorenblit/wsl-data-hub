@@ -1,0 +1,63 @@
+{
+  "updated_at": "2026-12-01T11:24:07Z",
+  "window_hours": 24,
+  "language": "en",
+  "sources": [
+    "BBC Sport"
+  ],
+  "labels": {
+    "he": "מבזקים",
+    "en": "NEWS"
+  },
+  "items": [
+    {
+      "tag": "ARSENAL",
+      "text": "What next for Arsenal after Slegers' departure?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T10:30:36Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "Play or play-off? Conflicting priorities in Ward household",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T08:59:01Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "'I have team-mates whose families are on the front line'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T07:20:44Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Can Wales shock Grainger in World Cup play-off?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T04:29:25Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "How to follow Women's World Cup play-off qualifiers on BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-11-30T17:54:33Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Returning Grainger aims to prolong Wales' World Cup wait",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-11-30T16:42:14Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-11-30T11:30:21Z"
+    }
+  ]
+}

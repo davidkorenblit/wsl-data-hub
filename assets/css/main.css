@@ -218,7 +218,7 @@ html.dark .year-end-slot-live {
   display: flex;
   width: max-content;
   will-change: transform;
-  animation: ticker-scroll-ltr 38s linear infinite;
+  animation: ticker-scroll-ltr 58s linear infinite;
 }
 
 html[dir="rtl"] .news-ticker-track {

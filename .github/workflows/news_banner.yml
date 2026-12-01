@@ -1,0 +1,39 @@
+name: Daily Women's Football News Banner
+
+on:
+  schedule:
+    # Runs daily at 06:15 UTC (08:15 / 09:15 Israel Time)
+    - cron: '15 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news-banner:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch Women's Football RSS Feeds
+        run: |
+          python pipeline/fetch_news_banner.py --hours 24 --max-items 8
+
+      - name: Commit and Push Updated News Banner
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add _data/news_banner.json
+          if git diff --staged --quiet; then
+            echo "No news banner changes detected. Skipping commit."
+          else
+            git commit -m "chore(news): auto-update daily women's football news banner"
+            git push
+          fi
