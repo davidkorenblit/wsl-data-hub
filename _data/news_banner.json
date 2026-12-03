@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:37:51Z",
+  "updated_at": "2026-12-03T07:25:42Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -14,60 +14,60 @@
   },
   "items": [
     {
-      "tag": "ARSENAL",
-      "text": "What next for Arsenal after Slegers' departure?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
+      "tag": "EUROS",
+      "text": "Euros heartbreak and saving lives - O'Sullivan-Jones' return to football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x4k1njnjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-01T10:30:36Z"
-    },
-    {
-      "tag": "USWNT",
-      "text": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
-      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
-      "source": "The Guardian",
-      "published_at": "2026-12-01T10:00:20Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "Play or play-off? Conflicting priorities in Ward household",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T08:59:01Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "'I have team-mates whose families are on the front line'",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T07:20:44Z"
-    },
-    {
-      "tag": "GUARDIAN",
-      "text": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
-      "url": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
-      "source": "The Guardian",
-      "published_at": "2026-12-01T07:06:22Z"
+      "published_at": "2026-12-03T05:08:06Z"
     },
     {
       "tag": "WORLD CUP",
-      "text": "Can Wales shock Grainger in World Cup play-off?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T04:29:25Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
-      "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-      "source": "The Guardian",
-      "published_at": "2026-11-30T19:20:01Z"
+      "text": "El Salvador, Haiti qualify for FIFA Inter-Confederation Playoffs for a chance at ’27 World Cup berth",
+      "url": "https://equalizersoccer.com/2026/12/02/el-salvador-haiti-qualify-for-fifa-inter-confederation-playoffs-for-a-chance-at-27-world-cup-berth/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-03T03:09:28Z"
     },
     {
       "tag": "EQUALIZER",
-      "text": "Sarah Gorden inks three-year deal with Denver Summit FC",
-      "url": "https://equalizersoccer.com/2026/11/30/sarah-gorden-inks-three-year-deal-with-denver-summit-fc/",
+      "text": "Chicago Stars name Milan Ivanovic as club’s new head coach",
+      "url": "https://equalizersoccer.com/2026/12/02/chicago-stars-name-milan-ivanovic-as-clubs-new-head-coach/",
       "source": "The Equalizer",
-      "published_at": "2026-11-30T19:05:26Z"
+      "published_at": "2026-12-02T22:20:25Z"
+    },
+    {
+      "tag": "USWNT",
+      "text": "Breaking down the USWNT’s shock loss to Jamaica",
+      "url": "https://equalizersoccer.com/2026/12/02/breaking-down-the-uswnts-shock-loss-to-jamaica/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-02T20:25:46Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "Putellas and Bronze talk friendship and rivalry",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqb?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-02T17:00:00Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "Australia 1-1 Colombia: second international women’s football friendly – as it happened",
+      "url": "https://www.theguardian.com/football/live/2026/dec/02/australia-matildas-v-colombia-second-womens-international-football-friendly-live",
+      "source": "The Guardian",
+      "published_at": "2026-12-02T11:42:11Z"
+    },
+    {
+      "tag": "ENGLAND",
+      "text": "Next generation can drive Lionesses to glory but expect bumps along the way",
+      "url": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
+      "source": "The Guardian",
+      "published_at": "2026-12-02T11:16:15Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-02T08:07:20Z"
     }
   ]
 }
