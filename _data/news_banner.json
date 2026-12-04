@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T07:25:42Z",
-  "window_hours": 24,
+  "updated_at": "2026-12-04T14:53:52Z",
+  "window_hours": 48,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -14,11 +14,39 @@
   },
   "items": [
     {
-      "tag": "EUROS",
-      "text": "Euros heartbreak and saving lives - O'Sullivan-Jones' return to football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x4k1njnjo?at_medium=RSS&at_campaign=rss",
+      "tag": "ENGLAND",
+      "text": "England unthinkable without 150-cap Bronze",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-03T05:08:06Z"
+      "published_at": "2026-12-04T13:37:14Z"
+    },
+    {
+      "tag": "WSL",
+      "text": "Two WSL players apologise for racist language",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-04T11:39:33Z"
+    },
+    {
+      "tag": "ENGLAND",
+      "text": "Bronze set to hit 150 - but who has most England Women caps?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-04T11:34:05Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "Sexist ‘banter’ and contempt towards women still rife in Australian football",
+      "url": "https://www.theguardian.com/football/2026/dec/03/sexist-banter-contempt-women-rife-australian-football-football-survey-moving-the-goalposts-newsletter",
+      "source": "The Guardian",
+      "published_at": "2026-12-03T11:03:48Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Nicola Docherty breaks leg as Scotland lose World Cup play-off first leg to Sweden",
+      "url": "https://shekicks.net/nicola-docherty-broken-leg-scotland-sweden-play-off/",
+      "source": "SheKicks",
+      "published_at": "2026-12-03T08:28:04Z"
     },
     {
       "tag": "WORLD CUP",
@@ -40,34 +68,6 @@
       "url": "https://equalizersoccer.com/2026/12/02/breaking-down-the-uswnts-shock-loss-to-jamaica/",
       "source": "The Equalizer",
       "published_at": "2026-12-02T20:25:46Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "Putellas and Bronze talk friendship and rivalry",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqb?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-02T17:00:00Z"
-    },
-    {
-      "tag": "GUARDIAN",
-      "text": "Australia 1-1 Colombia: second international women’s football friendly – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/dec/02/australia-matildas-v-colombia-second-womens-international-football-friendly-live",
-      "source": "The Guardian",
-      "published_at": "2026-12-02T11:42:11Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "Next generation can drive Lionesses to glory but expect bumps along the way",
-      "url": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
-      "source": "The Guardian",
-      "published_at": "2026-12-02T11:16:15Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-02T08:07:20Z"
     }
   ]
 }
