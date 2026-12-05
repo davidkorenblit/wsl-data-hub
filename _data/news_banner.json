@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T14:53:52Z",
-  "window_hours": 48,
+  "updated_at": "2026-12-05T15:39:30Z",
+  "window_hours": 24,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -15,59 +15,52 @@
   "items": [
     {
       "tag": "ENGLAND",
-      "text": "England unthinkable without 150-cap Bronze",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-04T13:37:14Z"
+      "text": "Wiegman confirms Lucy Bronze will start against Ukraine to reach 150 England caps",
+      "url": "https://shekicks.net/lucy-bronze-150th-england-cap-ukraine-wembley/",
+      "source": "SheKicks",
+      "published_at": "2026-12-05T13:00:00Z"
     },
     {
-      "tag": "WSL",
-      "text": "Two WSL players apologise for racist language",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+      "tag": "WORLD CUP",
+      "text": "One game from Brazil - can Republic of Ireland reach World Cup?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-04T11:39:33Z"
+      "published_at": "2026-12-05T10:09:37Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Wales eyeing history again in World Cup bid",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-05T10:06:03Z"
     },
     {
       "tag": "ENGLAND",
-      "text": "Bronze set to hit 150 - but who has most England Women caps?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+      "text": "Toone's England comeback a show of character",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-04T11:34:05Z"
+      "published_at": "2026-12-05T08:00:37Z"
     },
     {
-      "tag": "GUARDIAN",
-      "text": "Sexist ‘banter’ and contempt towards women still rife in Australian football",
-      "url": "https://www.theguardian.com/football/2026/dec/03/sexist-banter-contempt-women-rife-australian-football-football-survey-moving-the-goalposts-newsletter",
+      "tag": "WSL",
+      "text": "Who am I? Guess WSL star No 14",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-05T07:31:09Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Wales ready to deliver in World Cup play-off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-04T16:19:28Z"
+    },
+    {
+      "tag": "ENGLAND",
+      "text": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
+      "url": "https://www.theguardian.com/football/2026/dec/04/lucy-bronze-special-150th-england-cap",
       "source": "The Guardian",
-      "published_at": "2026-12-03T11:03:48Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Nicola Docherty breaks leg as Scotland lose World Cup play-off first leg to Sweden",
-      "url": "https://shekicks.net/nicola-docherty-broken-leg-scotland-sweden-play-off/",
-      "source": "SheKicks",
-      "published_at": "2026-12-03T08:28:04Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "El Salvador, Haiti qualify for FIFA Inter-Confederation Playoffs for a chance at ’27 World Cup berth",
-      "url": "https://equalizersoccer.com/2026/12/02/el-salvador-haiti-qualify-for-fifa-inter-confederation-playoffs-for-a-chance-at-27-world-cup-berth/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-03T03:09:28Z"
-    },
-    {
-      "tag": "EQUALIZER",
-      "text": "Chicago Stars name Milan Ivanovic as club’s new head coach",
-      "url": "https://equalizersoccer.com/2026/12/02/chicago-stars-name-milan-ivanovic-as-clubs-new-head-coach/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-02T22:20:25Z"
-    },
-    {
-      "tag": "USWNT",
-      "text": "Breaking down the USWNT’s shock loss to Jamaica",
-      "url": "https://equalizersoccer.com/2026/12/02/breaking-down-the-uswnts-shock-loss-to-jamaica/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-02T20:25:46Z"
+      "published_at": "2026-12-04T16:08:34Z"
     }
   ]
 }
