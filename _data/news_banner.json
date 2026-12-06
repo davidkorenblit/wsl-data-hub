@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:39:30Z",
+  "updated_at": "2026-12-06T11:27:00Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -13,6 +13,33 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "WORLD CUP",
+      "tag_he": "מונדיאל 2027",
+      "text": "29 of 32 teams booked for Brazil 2027: England, Sweden, Netherlands, Italy, Norway, Ireland & first-timers Iceland win UEFA play-offs",
+      "text_he": "29 מ-32 מעפילות לברזיל 2027 כבר נקבעו: אנגליה, שבדיה, הולנד, איטליה, נורווגיה, אירלנד ואיסלנד (העפלה ראשונה בהיסטוריה!) עלו מפלייאוף אירופה",
+      "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027",
+      "source": "FIFA / UEFA",
+      "published_at": "2026-12-06T11:20:00Z"
+    },
+    {
+      "tag": "CONCACAF",
+      "tag_he": "קונקאקף",
+      "text": "Canada win first CONCACAF W Championship since 2010, beating Jamaica 3–1 in the final (Pridham, Olivia Smith, Viens; Bunny Shaw 87')",
+      "text_he": "קנדה אלופת קונקאקף לראשונה מ-2010! ניצחה 1–3 את ג'מייקה בגמר (פרידהאם, אוליביה סמית' וויאן; באני שואו צימקה בדקה ה-87)",
+      "url": "https://www.concacaf.com/w-championship/",
+      "source": "CONCACAF",
+      "published_at": "2026-12-06T11:15:00Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "tag_he": "מונדיאל 2027",
+      "text": "Qualifying shock: Malawi reach Brazil 2027 as Nigeria miss out; Austria, Haiti, Venezuela, South Africa, Ghana & El Salvador head to Feb play-offs",
+      "text_he": "הפתעת המוקדמות: מלאווי בברזיל 2027 וניגריה בחוץ! אוסטריה, האיטי, ונצואלה, דרא\"פ, גאנה ואל סלבדור ייאבקו על 3 הכרטיסים האחרונים בפברואר",
+      "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027",
+      "source": "FIFA",
+      "published_at": "2026-12-06T11:10:00Z"
+    },
     {
       "tag": "ENGLAND",
       "text": "Wiegman confirms Lucy Bronze will start against Ukraine to reach 150 England caps",
