@@ -1814,7 +1814,14 @@ lang: he
   });
 
   // --- SPOTLIGHT #2: OCEANE HURTRE + TELESTRATOR DRAWING STUDIO ---
+  const SITE_BASEURL = "{{ site.baseurl | default: '' }}";
   const HURTRE_SPOTLIGHT = {{ site.data.oceane_hurtre_analysis | jsonify }};
+  function resolveAssetUrl(u) {
+    if (!u) return "";
+    if (/^https?:\/\//.test(u)) return u;
+    if (SITE_BASEURL && u.startsWith(SITE_BASEURL + "/")) return u;
+    return `${SITE_BASEURL}${u.startsWith("/") ? u : "/" + u}`;
+  }
   let activeSpotlight = "nilden"; // nilden | hurtre
   let hwSortCol = "kp_p90";
   let hwSortDir = "desc";
@@ -1966,7 +1973,7 @@ lang: he
       teleBgImage = img;
       redrawTelestrator();
     };
-    img.src = still.url;
+    img.src = resolveAssetUrl(still.url);
     renderHurtreGallery();
   }
 
@@ -2111,7 +2118,7 @@ lang: he
         <button type="button" data-still-id="${s.id}"
           class="hurtre-still-card text-right rounded-lg overflow-hidden border transition-all bg-neutral-50 dark:bg-[#18181d] ${isSelected ? 'border-amber-500 ring-2 ring-amber-500/40' : 'border-neutral-200 dark:border-neutral-800 hover:border-emerald-500/60'}">
           <div class="relative aspect-video bg-black overflow-hidden">
-            <img src="${s.url}" alt="${s.title}" loading="lazy" class="w-full h-full object-cover" />
+            <img src="${resolveAssetUrl(s.url)}" alt="${s.title}" loading="lazy" class="w-full h-full object-cover" />
             ${hasDraw ? '<span class="absolute top-1 left-1 px-1.5 py-0.5 text-[9px] font-bold rounded bg-emerald-600 text-white">🎨 מצויר</span>' : ''}
           </div>
           <div class="p-1.5">
