@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:27:00Z",
+  "updated_at": "2026-12-06T15:41:32Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -15,79 +15,59 @@
   "items": [
     {
       "tag": "WORLD CUP",
-      "tag_he": "מונדיאל 2027",
-      "text": "29 of 32 teams booked for Brazil 2027: England, Sweden, Netherlands, Italy, Norway, Ireland & first-timers Iceland win UEFA play-offs",
-      "text_he": "29 מ-32 מעפילות לברזיל 2027 כבר נקבעו: אנגליה, שבדיה, הולנד, איטליה, נורווגיה, אירלנד ואיסלנד (העפלה ראשונה בהיסטוריה!) עלו מפלייאוף אירופה",
-      "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027",
-      "source": "FIFA / UEFA",
-      "published_at": "2026-12-06T11:20:00Z"
-    },
-    {
-      "tag": "CONCACAF",
-      "tag_he": "קונקאקף",
-      "text": "Canada win first CONCACAF W Championship since 2010, beating Jamaica 3–1 in the final (Pridham, Olivia Smith, Viens; Bunny Shaw 87')",
-      "text_he": "קנדה אלופת קונקאקף לראשונה מ-2010! ניצחה 1–3 את ג'מייקה בגמר (פרידהאם, אוליביה סמית' וויאן; באני שואו צימקה בדקה ה-87)",
-      "url": "https://www.concacaf.com/w-championship/",
-      "source": "CONCACAF",
-      "published_at": "2026-12-06T11:15:00Z"
+      "text": "All you need to know about 2027 Women's World Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T14:08:57Z"
     },
     {
       "tag": "WORLD CUP",
-      "tag_he": "מונדיאל 2027",
-      "text": "Qualifying shock: Malawi reach Brazil 2027 as Nigeria miss out; Austria, Haiti, Venezuela, South Africa, Ghana & El Salvador head to Feb play-offs",
-      "text_he": "הפתעת המוקדמות: מלאווי בברזיל 2027 וניגריה בחוץ! אוסטריה, האיטי, ונצואלה, דרא\"פ, גאנה ואל סלבדור ייאבקו על 3 הכרטיסים האחרונים בפברואר",
-      "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027",
-      "source": "FIFA",
-      "published_at": "2026-12-06T11:10:00Z"
+      "text": "What does missing World Cup mean for women's football in Scotland?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T11:31:32Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Who has qualified for 2027 Women's World Cup?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T09:32:50Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "Wales feel the pain at someone else's party",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T08:22:02Z"
     },
     {
       "tag": "ENGLAND",
-      "text": "Wiegman confirms Lucy Bronze will start against Ukraine to reach 150 England caps",
-      "url": "https://shekicks.net/lucy-bronze-150th-england-cap-ukraine-wembley/",
-      "source": "SheKicks",
-      "published_at": "2026-12-05T13:00:00Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "One game from Brazil - can Republic of Ireland reach World Cup?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-05T10:09:37Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Wales eyeing history again in World Cup bid",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-05T10:06:03Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "Toone's England comeback a show of character",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-05T08:00:37Z"
-    },
-    {
-      "tag": "WSL",
-      "text": "Who am I? Guess WSL star No 14",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-05T07:31:09Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Wales ready to deliver in World Cup play-off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-04T16:19:28Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
-      "url": "https://www.theguardian.com/football/2026/dec/04/lucy-bronze-special-150th-england-cap",
+      "text": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+      "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
       "source": "The Guardian",
-      "published_at": "2026-12-04T16:08:34Z"
+      "published_at": "2026-12-06T08:00:50Z"
+    },
+    {
+      "tag": "EQUALIZER",
+      "text": "Glory for Canada in Concacaf W Championship win",
+      "url": "https://equalizersoccer.com/2026/12/05/glory-for-canada-in-concacaf-w-championship-win/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-06T04:01:53Z"
+    },
+    {
+      "tag": "USWNT",
+      "text": "USWNT takes third in Concacaf W Championship, defeat Mexico 3-1",
+      "url": "https://equalizersoccer.com/2026/12/05/uswnt-takes-third-in-concacaf-w-championship-defeat-mexico-3-1/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-06T00:20:42Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+      "url": "https://www.theguardian.com/football/2026/dec/05/uswnt-mexico-concacaf-w-championship-third-place-evelyn-shores",
+      "source": "The Guardian",
+      "published_at": "2026-12-05T22:28:32Z"
     }
   ]
 }
