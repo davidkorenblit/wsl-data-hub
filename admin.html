@@ -547,8 +547,9 @@ lang: he
             </div>
 
             <div id="tele-text-wrap" class="hidden flex items-center gap-1.5">
-              <input id="tele-text-input" type="text" placeholder="הקלד תווית ולחץ על התמונה..." value="40m שטח פתוח"
-                class="px-2 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#16161b] text-neutral-900 dark:text-white w-44" />
+              <input id="tele-text-input" type="text" dir="auto" placeholder="כתוב כל טקסט שתרצה ולחץ על התמונה..." value=""
+                class="px-2.5 py-1 text-xs rounded-md border border-amber-500/50 bg-white dark:bg-[#16161b] text-neutral-900 dark:text-white w-64 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+              <button id="tele-text-clear" type="button" class="px-1.5 py-1 text-[11px] text-neutral-400 hover:text-neutral-200" title="נקה שדה">✕</button>
             </div>
 
             <span id="tele-save-indicator" class="mr-auto text-[11px] font-mono text-emerald-500 hidden">נשמר אוטומטית ✓</span>
@@ -1924,11 +1925,15 @@ lang: he
     } else if (s.type === "text" && s.text) {
       const fontSize = Math.max(20, (s.width || 4) * 6);
       ctx.font = `bold ${fontSize}px system-ui, -apple-system, sans-serif`;
-      const metrics = ctx.measureText(s.text);
-      const padX = 12, padY = 8;
-      const bw = metrics.width + padX * 2;
-      const bh = fontSize + padY * 2;
-      ctx.fillStyle = "rgba(0,0,0,0.75)";
+      const isRtl = /[\u0590-\u05FF]/.test(s.text);
+      ctx.direction = isRtl ? "rtl" : "ltr";
+      const lines = String(s.text).split("\n");
+      const lineH = fontSize * 1.25;
+      const maxW = Math.max(...lines.map(l => ctx.measureText(l).width));
+      const padX = 14, padY = 10;
+      const bw = maxW + padX * 2;
+      const bh = lines.length * lineH + padY * 2;
+      ctx.fillStyle = "rgba(0,0,0,0.78)";
       ctx.fillRect(s.x1 - bw / 2, s.y1 - bh / 2, bw, bh);
       ctx.strokeStyle = s.color;
       ctx.lineWidth = 2;
@@ -1936,7 +1941,8 @@ lang: he
       ctx.fillStyle = s.color;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.fillText(s.text, s.x1, s.y1);
+      const startY = s.y1 - ((lines.length - 1) * lineH) / 2;
+      lines.forEach((line, idx) => ctx.fillText(line, s.x1, startY + idx * lineH));
     }
     ctx.restore();
   }
@@ -1997,7 +2003,12 @@ lang: he
       e.preventDefault();
       const pt = getCanvasCoords(e, canvas);
       if (teleTool === "text") {
-        const txt = (document.getElementById("tele-text-input")?.value || "").trim();
+        const inp = document.getElementById("tele-text-input");
+        let txt = (inp?.value || "").trim();
+        if (!txt) {
+          const entered = window.prompt("כתוב את הטקסט שתרצה להציב על התמונה:");
+          txt = (entered || "").trim();
+        }
         if (!txt) return;
         teleAnnotations[teleCurrentStill.id] = teleAnnotations[teleCurrentStill.id] || [];
         teleAnnotations[teleCurrentStill.id].push({ type: "text", x1: pt.x, y1: pt.y, color: teleColor, width: teleWidth, text: txt });
@@ -2062,7 +2073,15 @@ lang: he
             : "tele-tool-btn px-2.5 py-1 rounded-md text-neutral-600 dark:text-neutral-300";
         });
         document.getElementById("tele-text-wrap")?.classList.toggle("hidden", teleTool !== "text");
+        if (teleTool === "text") {
+          setTimeout(() => document.getElementById("tele-text-input")?.focus(), 30);
+        }
       });
+    });
+
+    document.getElementById("tele-text-clear")?.addEventListener("click", () => {
+      const inp = document.getElementById("tele-text-input");
+      if (inp) { inp.value = ""; inp.focus(); }
     });
 
     document.querySelectorAll(".tele-color-btn").forEach(btn => {
