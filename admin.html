@@ -522,28 +522,10 @@ lang: he
               <button id="hurtre-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
             </div>
           </div>
-          <div id="hurtre-full-preview" dir="rtl" class="p-5 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-3 max-h-[620px] overflow-y-auto"></div>
+          <div id="hurtre-full-preview" dir="rtl" class="p-5 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-3 max-h-[820px] overflow-y-auto"></div>
           <div id="hurtre-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
             <textarea id="hurtre-full-textarea" rows="20" dir="rtl"
               class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
-          </div>
-        </div>
-
-        <!-- FOCUSED OPEN-SPACE VIDEO MONTAGE (SECTION 2) -->
-        <div class="bg-white dark:bg-[#121215] border border-emerald-500/40 rounded-xl overflow-hidden shadow-sm">
-          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">🎬 סרטון סעיף 2 — ריצה לשטח ו־1 על 1 (38 שניות · HD)</h3>
-              <p class="text-[11px] text-neutral-500">14 הפריימים המצוירים של ארסנל, ברייטון, אברטון וקריסטל פאלאס (ללא כפילות עם הסטילס של סיטי, הקרן וצ'רלטון)</p>
-            </div>
-            <a id="hurtre-video-download" href="{{ site.baseurl }}/assets/videos/hurtre_open_space_montage.mp4" download="hurtre_open_space_montage.mp4"
-              class="px-3 py-1 text-xs font-semibold rounded-md bg-emerald-600 hover:bg-emerald-500 text-white">💾 הורד MP4</a>
-          </div>
-          <div class="p-3 bg-[#09090b] flex justify-center">
-            <video controls playsinline preload="metadata" class="w-full max-w-4xl rounded-lg border border-neutral-800 shadow-lg">
-              <source src="{{ site.baseurl }}/assets/videos/hurtre_open_space_montage.mp4" type="video/mp4" />
-              הדפדפן שלך אינו תומך בנגן וידאו.
-            </video>
           </div>
         </div>
 
@@ -2420,7 +2402,7 @@ lang: he
     setTimeout(() => btn.textContent = "📋 העתק כ-Markdown", 1500);
   });
 
-  const HURTRE_FULL_DRAFT_KEY = "wsl_admin_hurtre_full_column_draft_v1";
+  const HURTRE_FULL_DRAFT_KEY = "wsl_admin_hurtre_full_column_draft_v2";
   let hurtreFullEditing = false;
 
   function getHurtreFullDraftText() {
@@ -2442,14 +2424,58 @@ lang: he
     const out = [];
     let inList = false;
     let inTable = false;
+    let imgBuf = [];
+
+    const flushImgs = () => {
+      if (!imgBuf.length) return;
+      const cols = imgBuf.length === 1 ? "grid-cols-1 max-w-3xl mx-auto" : "grid-cols-1 sm:grid-cols-2";
+      out.push(`<div class="grid ${cols} gap-3 my-3">` + imgBuf.map(({ alt, src }) => `
+        <figure class="rounded-xl overflow-hidden border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-[#0b0b0e] shadow-sm">
+          <a href="${src}" target="_blank" rel="noopener noreferrer" title="לחץ להגדלה במסך מלא" class="block group relative bg-black">
+            <img src="${src}" alt="${esc(alt)}" loading="lazy" class="w-full aspect-video object-cover group-hover:opacity-95 transition-opacity" />
+            <span class="absolute top-2 left-2 px-2 py-0.5 text-[10px] font-semibold rounded bg-black/75 text-white opacity-0 group-hover:opacity-100 transition-opacity">🔍 פתח בגודל מלא</span>
+          </a>
+          <figcaption class="px-3 py-2 text-[11px] text-neutral-600 dark:text-neutral-400 border-t border-neutral-200/70 dark:border-neutral-800/70">${esc(alt)}</figcaption>
+        </figure>`).join("") + `</div>`);
+      imgBuf = [];
+    };
 
     const closeAll = () => {
+      flushImgs();
       if (inList) { out.push("</ul>"); inList = false; }
       if (inTable) { out.push("</tbody></table></div>"); inTable = false; }
     };
 
     for (let i = 0; i < lines.length; i++) {
       const line = lines[i];
+      const imgMatch = line.trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+      if (imgMatch) {
+        if (inList) { out.push("</ul>"); inList = false; }
+        if (inTable) { out.push("</tbody></table></div>"); inTable = false; }
+        imgBuf.push({ alt: imgMatch[1], src: resolveAssetUrl(imgMatch[2]) });
+        continue;
+      }
+      flushImgs();
+
+      const vidMatch = line.trim().match(/^\[\[VIDEO:([^|\]]+)(?:\|([^\]]*))?\]\]$/);
+      if (vidMatch) {
+        closeAll();
+        const vSrc = resolveAssetUrl(vidMatch[1].trim());
+        const vCap = (vidMatch[2] || "סרטון טקטי").trim();
+        out.push(`
+          <figure class="my-4 rounded-xl overflow-hidden border border-emerald-500/40 bg-[#09090b] shadow-md max-w-4xl mx-auto">
+            <video controls playsinline preload="metadata" class="w-full aspect-video bg-black">
+              <source src="${vSrc}" type="video/mp4" />
+              הדפדפן שלך אינו תומך בנגן וידאו.
+            </video>
+            <figcaption class="px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-[11px] text-neutral-300 bg-neutral-900 border-t border-neutral-800">
+              <span>🎬 ${esc(vCap)}</span>
+              <a href="${vSrc}" download class="px-2 py-0.5 rounded bg-emerald-600/20 text-emerald-300 hover:bg-emerald-600/35 border border-emerald-500/30">💾 הורד MP4</a>
+            </figcaption>
+          </figure>`);
+        continue;
+      }
+
       if (/^\|.+\|$/.test(line.trim())) {
         if (inList) { out.push("</ul>"); inList = false; }
         const cells = line.trim().slice(1, -1).split("|").map(c => c.trim());
