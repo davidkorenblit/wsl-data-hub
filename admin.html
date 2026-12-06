@@ -507,6 +507,28 @@ lang: he
           </div>
         </div>
 
+        <!-- FULL COLUMN DRAFT READER & EDITOR -->
+        <div class="bg-white dark:bg-[#121215] border border-sky-500/40 rounded-xl overflow-hidden shadow-sm">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 טיוטת הטור המלאה — אוסאן הורטרה (קריאה + עריכה)</h3>
+              <p class="text-[11px] text-neutral-500">קריאה נוחה בעברית RTL · לחץ "ערוך טקסט" לעריכה ישירה (נשמר אוטומטית בדפדפן)</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="hurtre-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="hurtre-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-sky-600 hover:bg-sky-500 text-white">✏️ ערוך טקסט</button>
+              <button id="hurtre-full-to-writer" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md border border-emerald-500/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/15">📝 פתח בעורך Layer 2</button>
+              <button id="hurtre-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="hurtre-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="hurtre-full-preview" dir="rtl" class="p-5 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-3 max-h-[620px] overflow-y-auto"></div>
+          <div id="hurtre-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="hurtre-full-textarea" rows="20" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+          </div>
+        </div>
+
         <!-- WALKTHROUGH DRAFT STUDIO (7 Match Groups + 22 Annotated ST2 Frames) -->
         <div class="bg-white dark:bg-[#121215] border border-emerald-500/40 rounded-xl overflow-hidden shadow-sm">
           <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
@@ -2247,6 +2269,9 @@ lang: he
       renderHurtreGallery();
     }
 
+    // Full Column Draft Reader & Editor
+    renderHurtreFullDraft();
+
     // Walkthrough Draft Studio (7 match groups + 22 ST2 annotated frames)
     renderHurtreWalkthrough();
 
@@ -2395,6 +2420,135 @@ lang: he
     const btn = document.getElementById("copy-hurtre-teams-md");
     btn.textContent = "הועתק! ✓";
     setTimeout(() => btn.textContent = "📋 העתק כ-Markdown", 1500);
+  });
+
+  const HURTRE_FULL_DRAFT_KEY = "wsl_admin_hurtre_full_column_draft_v1";
+  let hurtreFullEditing = false;
+
+  function getHurtreFullDraftText() {
+    try {
+      const saved = localStorage.getItem(HURTRE_FULL_DRAFT_KEY);
+      if (saved && saved.trim()) return saved;
+    } catch (_) {}
+    return HURTRE_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderSimpleMdHtml(md) {
+    const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const inlineFmt = (s) => esc(s)
+      .replace(/\*\*(.+?)\*\*/g, '<strong class="text-neutral-900 dark:text-white font-bold">$1</strong>')
+      .replace(/\*(.+?)\*/g, '<em class="italic">$1</em>')
+      .replace(/`([^`]+)`/g, '<code class="px-1 py-0.5 rounded bg-neutral-200/80 dark:bg-neutral-800 font-mono text-[12px]">$1</code>');
+
+    const lines = md.split(/\r?\n/);
+    const out = [];
+    let inList = false;
+    let inTable = false;
+
+    const closeAll = () => {
+      if (inList) { out.push("</ul>"); inList = false; }
+      if (inTable) { out.push("</tbody></table></div>"); inTable = false; }
+    };
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      if (/^\|.+\|$/.test(line.trim())) {
+        if (inList) { out.push("</ul>"); inList = false; }
+        const cells = line.trim().slice(1, -1).split("|").map(c => c.trim());
+        if (cells.every(c => /^:?-{2,}:?$/.test(c))) continue;
+        if (!inTable) {
+          out.push('<div class="overflow-x-auto my-2"><table class="w-full text-xs text-right border-collapse border border-neutral-200 dark:border-neutral-800 rounded-lg"><thead class="bg-neutral-100 dark:bg-[#18181c]"><tr>' +
+            cells.map(c => `<th class="px-2.5 py-1.5 border-b border-neutral-200 dark:border-neutral-800 font-semibold">${inlineFmt(c)}</th>`).join("") +
+            '</tr></thead><tbody class="divide-y divide-neutral-200 dark:divide-neutral-800/70">');
+          inTable = true;
+        } else {
+          out.push('<tr>' + cells.map(c => `<td class="px-2.5 py-1.5">${inlineFmt(c)}</td>`).join("") + '</tr>');
+        }
+        continue;
+      }
+      if (inTable) { out.push("</tbody></table></div>"); inTable = false; }
+
+      if (/^---+$/.test(line.trim())) { closeAll(); out.push('<hr class="border-neutral-200 dark:border-neutral-800 my-3" />'); continue; }
+      if (/^# /.test(line)) { closeAll(); out.push(`<h1 class="text-xl font-bold text-neutral-900 dark:text-white mt-1">${inlineFmt(line.slice(2))}</h1>`); continue; }
+      if (/^## /.test(line)) { closeAll(); out.push(`<h2 class="text-base font-bold text-emerald-700 dark:text-emerald-400 pt-2 border-t border-neutral-200/70 dark:border-neutral-800/70">${inlineFmt(line.slice(3))}</h2>`); continue; }
+      if (/^### /.test(line)) { closeAll(); out.push(`<h3 class="text-sm font-bold text-sky-700 dark:text-sky-300 pt-1">${inlineFmt(line.slice(4))}</h3>`); continue; }
+      if (/^> /.test(line)) { closeAll(); out.push(`<blockquote class="pr-3 border-r-2 border-amber-500/70 bg-amber-500/5 py-1.5 px-2.5 rounded-l text-xs text-neutral-700 dark:text-amber-100/90">${inlineFmt(line.slice(2))}</blockquote>`); continue; }
+      if (/^\* /.test(line) || /^- /.test(line)) {
+        if (!inList) { out.push('<ul class="list-disc pr-5 space-y-1">'); inList = true; }
+        out.push(`<li>${inlineFmt(line.slice(2))}</li>`);
+        continue;
+      }
+      if (!line.trim()) { closeAll(); continue; }
+      closeAll();
+      out.push(`<p>${inlineFmt(line)}</p>`);
+    }
+    closeAll();
+    return out.join("\n");
+  }
+
+  function renderHurtreFullDraft() {
+    const prev = document.getElementById("hurtre-full-preview");
+    const ta = document.getElementById("hurtre-full-textarea");
+    const txt = getHurtreFullDraftText();
+    if (prev) prev.innerHTML = renderSimpleMdHtml(txt);
+    if (ta && !hurtreFullEditing) ta.value = txt;
+  }
+
+  document.getElementById("hurtre-full-toggle-edit")?.addEventListener("click", () => {
+    hurtreFullEditing = !hurtreFullEditing;
+    const prev = document.getElementById("hurtre-full-preview");
+    const wrap = document.getElementById("hurtre-full-editor-wrap");
+    const ta = document.getElementById("hurtre-full-textarea");
+    const btn = document.getElementById("hurtre-full-toggle-edit");
+    if (hurtreFullEditing) {
+      if (ta) ta.value = getHurtreFullDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      btn.textContent = "👁 חזור לתצוגת קריאה";
+    } else {
+      renderHurtreFullDraft();
+      wrap?.classList.add("hidden");
+      prev?.classList.remove("hidden");
+      btn.textContent = "✏️ ערוך טקסט";
+    }
+  });
+
+  document.getElementById("hurtre-full-textarea")?.addEventListener("input", (e) => {
+    try { localStorage.setItem(HURTRE_FULL_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("hurtre-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("hurtre-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getHurtreFullDraftText());
+    const btn = document.getElementById("hurtre-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("hurtre-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getHurtreFullDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "oceane_hurtre_column_draft.md";
+    a.click();
+  });
+
+  document.getElementById("hurtre-full-to-writer")?.addEventListener("click", () => {
+    const panel = document.getElementById("writer-panel");
+    const editor = document.getElementById("writer-editor");
+    const titleInp = document.getElementById("writer-title");
+    if (panel) panel.classList.remove("hidden");
+    if (titleInp) titleInp.value = "אוסאן הורטרה: ההפתעה הכי גדולה של העונה — ואיזו קבוצת צמרת באמת בנויה בשבילה?";
+    if (editor) {
+      editor.value = getHurtreFullDraftText();
+      editor.dispatchEvent(new Event("input"));
+      panel?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   });
 
   const HURTRE_DRAFT_KEY = "wsl_admin_hurtre_walkthrough_draft_v1";
