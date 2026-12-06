@@ -517,7 +517,8 @@ lang: he
             <div class="flex flex-wrap items-center gap-1.5">
               <button id="tele-undo-btn" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">↩ בטל</button>
               <button id="tele-clear-btn" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:text-red-500">🗑 נקה</button>
-              <button id="tele-export-btn" type="button" class="px-3 py-1 text-xs font-semibold rounded-md bg-emerald-600 hover:bg-emerald-500 text-white">💾 הורד תמונה מצוירת (PNG)</button>
+              <button id="tele-export-btn" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md border border-emerald-500/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/15">💾 הורד תמונה זו</button>
+              <button id="tele-export-all-btn" type="button" class="px-3 py-1 text-xs font-semibold rounded-md bg-emerald-600 hover:bg-emerald-500 text-white">📂 שמור את כל המצוירות לתיקייה</button>
             </div>
           </div>
 
@@ -565,10 +566,10 @@ lang: he
           <div class="p-4 border-t border-neutral-200 dark:border-neutral-800 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="inline-flex flex-wrap gap-1.5">
-                <button type="button" data-still-cat="all" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-emerald-600 text-white font-medium">הכל (31)</button>
+                <button type="button" data-still-cat="all" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-emerald-600 text-white font-medium">הכל (28)</button>
                 <button type="button" data-still-cat="wsl_open" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">שערי WSL פתוח (17)</button>
                 <button type="button" data-still-cat="set_piece" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">קרן (3)</button>
-                <button type="button" data-still-cat="assists" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">בישולים (6)</button>
+                <button type="button" data-still-cat="assists" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">בישולים (3)</button>
                 <button type="button" data-still-cat="tight_space" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">מגרש צפוף — צ'רלטון (2)</button>
                 <button type="button" data-still-cat="facup" class="still-cat-btn px-2.5 py-1 text-xs rounded-md bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">גביע 25/26 — צ'טהאם (3)</button>
               </div>
@@ -2123,6 +2124,69 @@ lang: he
       link.download = `${teleCurrentStill.id}_annotated.png`;
       link.href = canvas.toDataURL("image/png");
       link.click();
+    });
+
+    document.getElementById("tele-export-all-btn")?.addEventListener("click", async () => {
+      const btn = document.getElementById("tele-export-all-btn");
+      const drawnStills = (HURTRE_SPOTLIGHT?.stills || []).filter(s => (teleAnnotations[s.id] || []).length > 0);
+      if (!drawnStills.length) {
+        alert("עדיין אין תמונות מצוירות לשמירה.");
+        return;
+      }
+
+      const renderStillBlob = (still) => new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.onload = () => {
+          const off = document.createElement("canvas");
+          off.width = img.naturalWidth || 1280;
+          off.height = img.naturalHeight || 720;
+          const octx = off.getContext("2d");
+          octx.drawImage(img, 0, 0, off.width, off.height);
+          (teleAnnotations[still.id] || []).forEach(sh => drawTeleShape(octx, sh));
+          off.toBlob(blob => blob ? resolve(blob) : reject(new Error("toBlob failed")), "image/png");
+        };
+        img.onerror = () => reject(new Error(`Failed to load ${still.url}`));
+        img.src = resolveAssetUrl(still.url);
+      });
+
+      const origText = btn.textContent;
+      try {
+        if (typeof window.showDirectoryPicker === "function") {
+          const dirHandle = await window.showDirectoryPicker({ mode: "readwrite" });
+          btn.disabled = true;
+          let saved = 0;
+          for (const s of drawnStills) {
+            btn.textContent = `שומר ${saved + 1}/${drawnStills.length}...`;
+            const blob = await renderStillBlob(s);
+            const fh = await dirHandle.getFileHandle(`${s.id}_annotated.png`, { create: true });
+            const writable = await fh.createWritable();
+            await writable.write(blob);
+            await writable.close();
+            saved++;
+          }
+          btn.textContent = `נשמרו ${saved} תמונות לתיקייה ✓`;
+          setTimeout(() => { btn.textContent = origText; btn.disabled = false; }, 2500);
+        } else {
+          btn.disabled = true;
+          for (let i = 0; i < drawnStills.length; i++) {
+            const s = drawnStills[i];
+            btn.textContent = `מוריד ${i + 1}/${drawnStills.length}...`;
+            const blob = await renderStillBlob(s);
+            const a = document.createElement("a");
+            a.href = URL.createObjectURL(blob);
+            a.download = `${s.id}_annotated.png`;
+            a.click();
+            await new Promise(r => setTimeout(r, 250));
+          }
+          btn.textContent = `הורדו ${drawnStills.length} תמונות ✓`;
+          setTimeout(() => { btn.textContent = origText; btn.disabled = false; }, 2500);
+        }
+      } catch (err) {
+        if (err && err.name !== "AbortError") alert("שגיאה בשמירה: " + err.message);
+        btn.textContent = origText;
+        btn.disabled = false;
+      }
     });
   }
 
