@@ -507,6 +507,23 @@ lang: he
           </div>
         </div>
 
+        <!-- WALKTHROUGH DRAFT STUDIO (7 Match Groups + 22 Annotated ST2 Frames) -->
+        <div class="bg-white dark:bg-[#121215] border border-emerald-500/40 rounded-xl overflow-hidden shadow-sm">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📝 טיוטת הטור + 22 הפריימים המצוירים (ST2) — לעריכה ישירה</h3>
+              <p class="text-[11px] text-neutral-500">כל שינוי נשמר אוטומטית בדפדפן · לחץ על תמונה להגדלה · אפשר לשלוח ישר לעורך הטור (Layer 2)</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="hurtre-draft-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="hurtre-send-to-writer" type="button" class="px-3 py-1 text-xs font-semibold rounded-md bg-emerald-600 hover:bg-emerald-500 text-white">📝 שלח לעורך הטור (Layer 2)</button>
+              <button id="hurtre-copy-draft-md" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק טיוטה כ-Markdown</button>
+              <button id="hurtre-reset-draft" type="button" class="px-2 py-1 text-xs rounded-md text-neutral-400 hover:text-red-500" title="אפס טיוטה לגרסת המקור">↺ אפס</button>
+            </div>
+          </div>
+          <div id="hurtre-walkthrough-list" class="divide-y divide-neutral-200 dark:divide-neutral-800"></div>
+        </div>
+
         <!-- TELESTRATOR DRAWING STUDIO + 31 HD STILLS GALLERY -->
         <div class="bg-white dark:bg-[#121215] border border-amber-500/35 rounded-xl overflow-hidden">
           <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
@@ -2230,6 +2247,9 @@ lang: he
       renderHurtreGallery();
     }
 
+    // Walkthrough Draft Studio (7 match groups + 22 ST2 annotated frames)
+    renderHurtreWalkthrough();
+
     // Table 1: Goals & Assists
     const gTbody = document.getElementById("hurtre-goals-tbody");
     if (gTbody) {
@@ -2375,6 +2395,95 @@ lang: he
     const btn = document.getElementById("copy-hurtre-teams-md");
     btn.textContent = "הועתק! ✓";
     setTimeout(() => btn.textContent = "📋 העתק כ-Markdown", 1500);
+  });
+
+  const HURTRE_DRAFT_KEY = "wsl_admin_hurtre_walkthrough_draft_v1";
+  let hurtreDraftEdits = {};
+  try { hurtreDraftEdits = JSON.parse(localStorage.getItem(HURTRE_DRAFT_KEY) || "{}"); } catch (_) { hurtreDraftEdits = {}; }
+
+  function buildHurtreDraftMarkdown() {
+    const sections = HURTRE_SPOTLIGHT?.walkthrough_draft || [];
+    const lines = [
+      "# אוסאן הורטרה (ברמינגהאם סיטי) — ניתוח דאטה ווידאו (WSL 26/27)",
+      "",
+    ];
+    sections.forEach(sec => {
+      const txt = (hurtreDraftEdits[sec.id] !== undefined) ? hurtreDraftEdits[sec.id] : sec.text;
+      lines.push(`## ${sec.title}`);
+      lines.push("");
+      (sec.images || []).forEach(img => {
+        lines.push(`![${sec.title}](${resolveAssetUrl(img)})`);
+      });
+      lines.push("");
+      lines.push(txt);
+      lines.push("");
+    });
+    return lines.join("\n");
+  }
+
+  function renderHurtreWalkthrough() {
+    const wrap = document.getElementById("hurtre-walkthrough-list");
+    if (!wrap || !HURTRE_SPOTLIGHT?.walkthrough_draft) return;
+    wrap.innerHTML = HURTRE_SPOTLIGHT.walkthrough_draft.map(sec => {
+      const val = (hurtreDraftEdits[sec.id] !== undefined) ? hurtreDraftEdits[sec.id] : sec.text;
+      const imgsHtml = (sec.images || []).map(img => `
+        <a href="${resolveAssetUrl(img)}" target="_blank" rel="noopener noreferrer" class="block rounded-lg overflow-hidden border border-neutral-200 dark:border-neutral-800 hover:border-amber-500 transition-colors bg-black">
+          <img src="${resolveAssetUrl(img)}" alt="${sec.title}" loading="lazy" class="w-full aspect-video object-cover" />
+        </a>`).join("");
+      return `
+        <div class="p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h4 class="text-sm font-bold text-neutral-900 dark:text-white">${sec.title}</h4>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">${sec.badge}</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+            ${imgsHtml}
+          </div>
+          <textarea data-draft-sec="${sec.id}" rows="4" dir="rtl"
+            class="hurtre-draft-textarea w-full p-2.5 text-xs leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-[#09090B] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500">${val}</textarea>
+        </div>`;
+    }).join("");
+
+    wrap.querySelectorAll(".hurtre-draft-textarea").forEach(ta => {
+      ta.addEventListener("input", () => {
+        hurtreDraftEdits[ta.dataset.draftSec] = ta.value;
+        try { localStorage.setItem(HURTRE_DRAFT_KEY, JSON.stringify(hurtreDraftEdits)); } catch (_) {}
+        const b = document.getElementById("hurtre-draft-saved");
+        if (b) {
+          b.classList.remove("hidden");
+          clearTimeout(b._t);
+          b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+        }
+      });
+    });
+  }
+
+  document.getElementById("hurtre-copy-draft-md")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(buildHurtreDraftMarkdown());
+    const btn = document.getElementById("hurtre-copy-draft-md");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק טיוטה כ-Markdown", 1500);
+  });
+
+  document.getElementById("hurtre-send-to-writer")?.addEventListener("click", () => {
+    const md = buildHurtreDraftMarkdown();
+    const panel = document.getElementById("writer-panel");
+    const editor = document.getElementById("writer-editor");
+    const titleInp = document.getElementById("writer-title");
+    if (panel) panel.classList.remove("hidden");
+    if (titleInp && !titleInp.value.trim()) titleInp.value = "אוסאן הורטרה: מלכת המגרש הפתוח — ואיזו קבוצת צמרת באמת מתאימה לה?";
+    if (editor) {
+      editor.value = md;
+      editor.dispatchEvent(new Event("input"));
+      panel?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+
+  document.getElementById("hurtre-reset-draft")?.addEventListener("click", () => {
+    if (!confirm("לאפס את כל עריכות הטיוטה לגרסת המקור?")) return;
+    hurtreDraftEdits = {};
+    try { localStorage.removeItem(HURTRE_DRAFT_KEY); } catch (_) {}
+    renderHurtreWalkthrough();
   });
 
   loadDraftLocal();
