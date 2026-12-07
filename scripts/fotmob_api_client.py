@@ -10,6 +10,7 @@ Includes predefined WSL team IDs and season mappings:
 """
 
 import json
+import re
 import logging
 import argparse
 from pathlib import Path
@@ -35,10 +36,19 @@ logging.basicConfig(
 logger = logging.getLogger("FotMobClient")
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "application/json",
     "Referer": "https://www.fotmob.com/"
 }
+
+HTML_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": "https://www.fotmob.com/"
+}
+
+NEXT_DATA_RE = re.compile(r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 # Standard Team ID to Slug Mapping for Jekyll Routing
 TEAM_ID_TO_SLUG = {
@@ -109,24 +119,73 @@ class FotMobAPIClient:
     def _get(self, url: str) -> Optional[Dict[str, Any]]:
         try:
             res = self.session.get(url, timeout=self.timeout)
-            res.raise_for_status()
+            if res.status_code != 200:
+                logger.warning(f"API HTTP {res.status_code} for {url}")
+                return None
             return res.json()
         except Exception as e:
             logger.error(f"Request failed for {url}: {e}")
             return None
 
+    def _fetch_next_data(self, page_url: str) -> Optional[Dict[str, Any]]:
+        """Fallback: fetch public FotMob HTML page and extract Next.js __NEXT_DATA__ pageProps."""
+        try:
+            res = self.session.get(page_url, headers=HTML_HEADERS, timeout=max(self.timeout, 25))
+            if res.status_code != 200:
+                logger.warning(f"HTML fallback HTTP {res.status_code} for {page_url}")
+                return None
+            match = NEXT_DATA_RE.search(res.text)
+            if not match:
+                logger.warning(f"HTML fallback: no __NEXT_DATA__ found at {page_url}")
+                return None
+            nd = json.loads(match.group(1))
+            return nd.get("props", {}).get("pageProps") or None
+        except Exception as e:
+            logger.error(f"HTML fallback failed for {page_url}: {e}")
+            return None
+
     def fetch_team_raw(self, team_id: int) -> Optional[Dict[str, Any]]:
         url = f"https://www.fotmob.com/api/data/teams?id={team_id}"
-        return self._get(url)
+        data = self._get(url)
+        if data:
+            return data
+        logger.info(f"Falling back to HTML __NEXT_DATA__ for team {team_id}...")
+        pp = self._fetch_next_data(f"https://www.fotmob.com/teams/{team_id}/overview/team")
+        if not pp:
+            return None
+        fallback = pp.get("fallback") or {}
+        if f"team-{team_id}" in fallback:
+            return fallback[f"team-{team_id}"]
+        for v in fallback.values():
+            if isinstance(v, dict) and ("details" in v or "overview" in v):
+                return v
+        return pp.get("data") or pp
 
     def fetch_player_raw(self, player_id: int) -> Optional[Dict[str, Any]]:
         url = f"https://www.fotmob.com/api/data/playerData?id={player_id}"
-        return self._get(url)
+        data = self._get(url)
+        if data:
+            return data
+        logger.info(f"Falling back to HTML __NEXT_DATA__ for player {player_id}...")
+        pp = self._fetch_next_data(f"https://www.fotmob.com/players/{player_id}/player")
+        return (pp.get("data") or pp) if pp else None
 
     def fetch_match_details(self, match_id: int) -> Optional[Dict[str, Any]]:
         """Fetch full matchDetails JSON (playerStats, shotmap, lineups, events)."""
         url = f"https://www.fotmob.com/api/data/matchDetails?matchId={match_id}"
-        return self._get(url)
+        data = self._get(url)
+        if data:
+            return data
+        logger.info(f"Falling back to HTML __NEXT_DATA__ for match {match_id}...")
+        pp = self._fetch_next_data(f"https://www.fotmob.com/match/{match_id}")
+        if not pp:
+            return None
+        if "content" in pp or "general" in pp:
+            return pp
+        for v in (pp.get("fallback") or {}).values():
+            if isinstance(v, dict) and ("content" in v or "general" in v):
+                return v
+        return pp.get("data") or None
 
     def fetch_league_topstats(self, league_id: int, season_id: int) -> Optional[Dict[str, Any]]:
         url = f"https://data.fotmob.com/stats/{league_id}/season/{season_id}/topstats.json"
@@ -138,7 +197,44 @@ class FotMobAPIClient:
         if season:
             from urllib.parse import quote
             url += f"&season={quote(season)}"
-        return self._get(url)
+        data = self._get(url)
+        if data:
+            return data
+
+        logger.info(f"Falling back to HTML __NEXT_DATA__ for league {league_id} (season={season})...")
+        season_qs = ""
+        if season:
+            from urllib.parse import quote
+            season_qs = f"?season={quote(season)}"
+        pp = self._fetch_next_data(f"https://www.fotmob.com/leagues/{league_id}/overview/league{season_qs}")
+        if not pp:
+            return None
+
+        payload = None
+        fallback = pp.get("fallback") or {}
+        for v in fallback.values():
+            if isinstance(v, dict) and ("table" in v or "fixtures" in v or "matches" in v or "details" in v):
+                payload = dict(v)
+                break
+        if payload is None:
+            payload = dict(pp.get("data") or pp)
+
+        # Ensure fixtures.allMatches is present (sometimes overview only has table; matches tab has full fixture list)
+        all_matches = (payload.get("fixtures") or {}).get("allMatches") or (payload.get("matches") or {}).get("allMatches")
+        if not all_matches:
+            pp_m = self._fetch_next_data(f"https://www.fotmob.com/leagues/{league_id}/matches/league{season_qs}")
+            if pp_m:
+                m_payload = None
+                for v in (pp_m.get("fallback") or {}).values():
+                    if isinstance(v, dict) and ("fixtures" in v or "matches" in v):
+                        m_payload = v
+                        break
+                m_payload = m_payload or pp_m.get("data") or pp_m
+                if m_payload.get("fixtures"):
+                    payload["fixtures"] = m_payload["fixtures"]
+                elif m_payload.get("matches"):
+                    payload["matches"] = m_payload["matches"]
+        return payload
 
     def parse_league_table(self, raw_league_data: Dict[str, Any]) -> List[Dict[str, Any]]:
         """Extract and normalize league table standings for WSL Data Hub."""
