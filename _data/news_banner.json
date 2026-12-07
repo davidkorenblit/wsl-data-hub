@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:41:32Z",
+  "updated_at": "2026-12-07T19:37:27Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -14,60 +14,60 @@
   },
   "items": [
     {
-      "tag": "WORLD CUP",
-      "text": "All you need to know about 2027 Women's World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T14:08:57Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "What does missing World Cup mean for women's football in Scotland?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T11:31:32Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Who has qualified for 2027 Women's World Cup?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T09:32:50Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "Wales feel the pain at someone else's party",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T08:22:02Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-      "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-      "source": "The Guardian",
-      "published_at": "2026-12-06T08:00:50Z"
-    },
-    {
       "tag": "EQUALIZER",
-      "text": "Glory for Canada in Concacaf W Championship win",
-      "url": "https://equalizersoccer.com/2026/12/05/glory-for-canada-in-concacaf-w-championship-win/",
+      "text": "Angel City FC announces Dario Vidošić as new head coach",
+      "url": "https://equalizersoccer.com/2026/12/07/angel-city-fc-announces-dario-vidosic-as-new-head-coach/",
       "source": "The Equalizer",
-      "published_at": "2026-12-06T04:01:53Z"
-    },
-    {
-      "tag": "USWNT",
-      "text": "USWNT takes third in Concacaf W Championship, defeat Mexico 3-1",
-      "url": "https://equalizersoccer.com/2026/12/05/uswnt-takes-third-in-concacaf-w-championship-defeat-mexico-3-1/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-06T00:20:42Z"
+      "published_at": "2026-12-07T18:58:43Z"
     },
     {
       "tag": "GUARDIAN",
-      "text": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
-      "url": "https://www.theguardian.com/football/2026/dec/05/uswnt-mexico-concacaf-w-championship-third-place-evelyn-shores",
+      "text": "Coroner apologises to family of Maddy Cusack after further delay to inquest",
+      "url": "https://www.theguardian.com/football/2026/dec/07/coroner-apologises-family-maddy-cusack-sheffield-united-delay-inquest",
       "source": "The Guardian",
-      "published_at": "2026-12-05T22:28:32Z"
+      "published_at": "2026-12-07T15:46:00Z"
+    },
+    {
+      "tag": "EQUALIZER",
+      "text": "Angel City FC announces end of Leif Smerud’s coaching term",
+      "url": "https://equalizersoccer.com/2026/12/07/angel-city-fc-announces-end-of-leif-smeruds-coaching-term/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-07T15:11:28Z"
+    },
+    {
+      "tag": "ENGLAND",
+      "text": "Keira Walsh says everyone expects England to win the World Cup in Brazil",
+      "url": "https://shekicks.net/keira-walsh-england-expected-win-world-cup-brazil/",
+      "source": "SheKicks",
+      "published_at": "2026-12-07T14:30:00Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "How the Guardian ranked the 100 best female footballers in the world 2026",
+      "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+      "source": "The Guardian",
+      "published_at": "2026-12-07T13:00:24Z"
+    },
+    {
+      "tag": "EQUALIZER",
+      "text": "Columbus Flight reveal name, crest and colors",
+      "url": "https://equalizersoccer.com/2026/12/07/columbus-flight-reveal-name-crest-and-colors/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-07T12:45:00Z"
+    },
+    {
+      "tag": "ENGLAND",
+      "text": "The young Lionesses with a point to prove before Brazil 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-07T09:56:51Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+      "url": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
+      "source": "The Guardian",
+      "published_at": "2026-12-07T09:00:31Z"
     }
   ]
 }
