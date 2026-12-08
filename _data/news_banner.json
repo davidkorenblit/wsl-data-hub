@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:37:27Z",
+  "updated_at": "2026-12-08T18:30:33Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -14,60 +14,60 @@
   },
   "items": [
     {
+      "tag": "TRANSFERS",
+      "text": "Kansas City Current sign midfielder Hal Hershfelt through 2030",
+      "url": "https://equalizersoccer.com/2026/12/08/kansas-city-current-sign-midfielder-hal-hershfelt-through-2030/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-08T16:32:19Z"
+    },
+    {
+      "tag": "SHEKICKS",
+      "text": "Sonia García Majarín’s late goal sinks Valencia as Levante Badalona win 3-2",
+      "url": "https://shekicks.net/sonia-garcia-majarins-late-goal-sinks-valencia-as-levante-badalona-win-3-2/",
+      "source": "SheKicks",
+      "published_at": "2026-12-08T15:49:00Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T14:00:41Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
+      "url": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T12:14:00Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "When is the Women's World Cup draw and how does it work?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-08T11:33:47Z"
+    },
+    {
+      "tag": "ENGLAND",
+      "text": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T10:58:16Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "The 100 best female footballers in the world 2026 – Nos 100-71",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T08:00:54Z"
+    },
+    {
       "tag": "EQUALIZER",
       "text": "Angel City FC announces Dario Vidošić as new head coach",
       "url": "https://equalizersoccer.com/2026/12/07/angel-city-fc-announces-dario-vidosic-as-new-head-coach/",
       "source": "The Equalizer",
       "published_at": "2026-12-07T18:58:43Z"
-    },
-    {
-      "tag": "GUARDIAN",
-      "text": "Coroner apologises to family of Maddy Cusack after further delay to inquest",
-      "url": "https://www.theguardian.com/football/2026/dec/07/coroner-apologises-family-maddy-cusack-sheffield-united-delay-inquest",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T15:46:00Z"
-    },
-    {
-      "tag": "EQUALIZER",
-      "text": "Angel City FC announces end of Leif Smerud’s coaching term",
-      "url": "https://equalizersoccer.com/2026/12/07/angel-city-fc-announces-end-of-leif-smeruds-coaching-term/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-07T15:11:28Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "Keira Walsh says everyone expects England to win the World Cup in Brazil",
-      "url": "https://shekicks.net/keira-walsh-england-expected-win-world-cup-brazil/",
-      "source": "SheKicks",
-      "published_at": "2026-12-07T14:30:00Z"
-    },
-    {
-      "tag": "GUARDIAN",
-      "text": "How the Guardian ranked the 100 best female footballers in the world 2026",
-      "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T13:00:24Z"
-    },
-    {
-      "tag": "EQUALIZER",
-      "text": "Columbus Flight reveal name, crest and colors",
-      "url": "https://equalizersoccer.com/2026/12/07/columbus-flight-reveal-name-crest-and-colors/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-07T12:45:00Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "The young Lionesses with a point to prove before Brazil 2027",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T09:56:51Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-      "url": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T09:00:31Z"
     }
   ]
 }
