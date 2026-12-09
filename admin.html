@@ -321,8 +321,11 @@ lang: he
           <button type="button" data-spotlight="hurtre" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-amber-500/20">
             #2 ברמינגהאם · אוסאן הורטרה 🎨
           </button>
+          <button type="button" data-spotlight="goodwin" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-amber-500/20">
+            #3 לונדון סיטי · איזי גודווין 🕸️
+          </button>
           <span class="px-2.5 py-1.5 text-[11px] font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800/80 text-neutral-500 dark:text-neutral-400">
-            +12 קבוצות בהכנה
+            +11 קבוצות בהכנה
           </span>
         </div>
       </div>
@@ -695,6 +698,123 @@ lang: he
         </div>
 
       </div> <!-- /spotlight-view-hurtre -->
+
+      <!-- SPOTLIGHT #3: ISOBEL GOODWIN (LONDON CITY LIONESSES) + SPIDER RADAR -->
+      <div id="spotlight-view-goodwin" class="hidden space-y-5">
+
+        <!-- Narrative & Context Card -->
+        <div class="bg-amber-50/70 dark:bg-[#1f1a0e]/70 border border-amber-500/35 rounded-xl p-4 text-xs leading-relaxed text-neutral-700 dark:text-amber-100/90 space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="font-bold text-amber-900 dark:text-amber-300 text-sm">🕸️ פרק #3: איזי גודווין (לונדון סיטי ליונסס) — "באני שואו פחות מסיבית ויותר ורסטילית"</div>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">WSL 26/27 · 27 חלוצות (250+ דק')</span>
+          </div>
+          <p>• <strong>התפוצצות במדגם קצר (309 דק'):</strong> לא פתחה את העונה (ישבה על הספסל ב־4 מ־7 המחזורים הראשונים), אבל ברגע שנכנסה להרכב העמידה <strong>1.17 שערים/90</strong>, <strong>0.93 npxG/90</strong> ו־<strong>8.74 נגיעות ברחבה/90</strong> — ממש צמוד לבאני שואו (1.28 / 1.05 / 9.54).</p>
+          <p>• <strong>איפה היא עוברת גם את שואו וגם את רוסו:</strong> דיוק מסירה <strong>80.0%</strong> (מול 73.7% שואו ו־77.3% רוסו), <strong>1.46 דריבלים/90</strong>, <strong>0.20 xA/90</strong> (יותר מכפול משתיהן) ו־<strong>2.91 פעולות הגנה/90</strong>.</p>
+          <p>• <strong>השלמות הבאות בתור:</strong> מישל אגיימאנג (בסיס טרום-ACL מהריפו: 2.81 עבירות/90, 4.22 לחץ/90) + שליפה חיצונית של <strong>אווה פאיוור</strong> (ברצלונה) ו<strong>קרוליין גרהם הנסן</strong>.</p>
+        </div>
+
+        <!-- SPIDER / RADAR CHART STUDIO -->
+        <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl overflow-hidden">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">🕸️ גרף עכביש (Radar) — השוואת 8 תכונות חלוצה באחוזוני WSL (250+ דק')</h3>
+              <p class="text-[11px] text-neutral-500">הטבעות מייצגות אחוזון 25% / 50% / 75% / 100% מול כל 27 חלוצות ה־WSL · סמן/הסר שחקניות או הוסף חלוצה רביעית</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-amber-500/15 border border-amber-500/40 cursor-pointer">
+                <input type="checkbox" class="gw-radar-chk accent-amber-500" value="1228965" checked />
+                <span class="font-semibold text-amber-700 dark:text-amber-300">איזי גודווין</span>
+              </label>
+              <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sky-500/15 border border-sky-500/40 cursor-pointer">
+                <input type="checkbox" class="gw-radar-chk accent-sky-500" value="971405" checked />
+                <span class="font-semibold text-sky-700 dark:text-sky-300">באני שואו</span>
+              </label>
+              <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-red-500/15 border border-red-500/40 cursor-pointer">
+                <input type="checkbox" class="gw-radar-chk accent-red-500" value="1185212" checked />
+                <span class="font-semibold text-red-700 dark:text-red-300">אלסיה רוסו</span>
+              </label>
+              <select id="gw-radar-extra" class="px-2 py-1 text-xs rounded-md border border-emerald-500/40 bg-neutral-50 dark:bg-[#09090B] text-neutral-900 dark:text-white">
+                <option value="">+ הוסף חלוצה רביעית...</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 p-4 items-center">
+            <div class="lg:col-span-7 flex justify-center">
+              <svg id="goodwin-radar-svg" viewBox="0 0 560 480" class="w-full max-w-[540px] h-auto select-none"></svg>
+            </div>
+            <div class="lg:col-span-5 space-y-2.5">
+              <div class="text-xs font-bold text-neutral-900 dark:text-white pb-1 border-b border-neutral-200 dark:border-neutral-800">פירוט ערכים מדויקים (ל־90 דק' + אחוזון):</div>
+              <div id="goodwin-radar-legend" class="overflow-x-auto"></div>
+              <div class="p-2.5 rounded-lg bg-neutral-50 dark:bg-[#0b0b0e] border border-neutral-200 dark:border-neutral-800 text-[11px] text-neutral-500 dark:text-neutral-400">
+                <strong class="text-neutral-700 dark:text-neutral-200">הערת מדגם:</strong> גודווין עומדת על <strong>309 דק'</strong> (לעומת 915 דק' לשואו ו־983 דק' לרוסו).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Table 1: All 27 WSL Strikers Comparison -->
+        <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl overflow-hidden">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">1. טבלת השוואה — כל 27 חלוצות ה־WSL (סף 250+ דק')</h3>
+              <p class="text-[11px] text-neutral-500">לחץ על כותרת עמודה למיון · מודגשות: גודווין (כתום), שואו (תכלת), רוסו (אדום)</p>
+            </div>
+            <button id="copy-goodwin-strikers-md" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק Top-12 כ-Markdown</button>
+          </div>
+          <div class="overflow-x-auto max-h-[460px]">
+            <table class="w-full text-xs text-right border-collapse">
+              <thead class="sticky top-0 z-10 bg-neutral-100 dark:bg-[#18181c] text-neutral-600 dark:text-neutral-300 border-b border-neutral-200 dark:border-neutral-800">
+                <tr id="goodwin-strikers-head">
+                  <th class="px-2.5 py-2">#</th>
+                  <th data-gw-sort="player_name" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">שחקנית</th>
+                  <th data-gw-sort="team_name" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">קבוצה</th>
+                  <th data-gw-sort="mins" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">דק'</th>
+                  <th data-gw-sort="goals_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">G/90</th>
+                  <th data-gw-sort="npxg_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">npxG/90</th>
+                  <th data-gw-sort="box_touches_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">רחבה/90</th>
+                  <th data-gw-sort="xa_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">xA/90</th>
+                  <th data-gw-sort="kp_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">מצבים/90</th>
+                  <th data-gw-sort="pass_acc_pct" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">מסירות%</th>
+                  <th data-gw-sort="drib_succ_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">דריבל/90</th>
+                  <th data-gw-sort="aer_won_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">אוויר/90</th>
+                  <th data-gw-sort="aer_pct" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">אוויר%</th>
+                  <th data-gw-sort="def_act_p90" class="px-2.5 py-2 cursor-pointer hover:text-emerald-500">הגנה/90</th>
+                </tr>
+              </thead>
+              <tbody id="goodwin-strikers-tbody" class="divide-y divide-neutral-200 dark:divide-neutral-800/70"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Table 2: Goodwin Match-by-Match Ramp-Up -->
+        <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl overflow-hidden">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800">
+            <h3 class="text-sm font-bold text-neutral-900 dark:text-white">2. ציר הזמן של גודווין העונה ("לא פתחה את העונה" ← כניסה להרכב)</h3>
+            <p class="text-[11px] text-neutral-500">מחזורים 2–11 · 4 פתיחות, 2 כניסות מהספסל, 4 משחקים על הספסל</p>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-right border-collapse">
+              <thead class="bg-neutral-100 dark:bg-[#18181c] text-neutral-600 dark:text-neutral-300 border-b border-neutral-200 dark:border-neutral-800">
+                <tr>
+                  <th class="px-3 py-2">מחזור</th>
+                  <th class="px-3 py-2">יריבה</th>
+                  <th class="px-3 py-2">תוצאה</th>
+                  <th class="px-3 py-2">דקות</th>
+                  <th class="px-3 py-2">דירוג</th>
+                  <th class="px-3 py-2">שערים</th>
+                  <th class="px-3 py-2">בישולים</th>
+                  <th class="px-3 py-2">xG</th>
+                  <th class="px-3 py-2">xA</th>
+                  <th class="px-3 py-2">נגיעות ברחבה</th>
+                </tr>
+              </thead>
+              <tbody id="goodwin-matches-tbody" class="divide-y divide-neutral-200 dark:divide-neutral-800/70"></tbody>
+            </table>
+          </div>
+        </div>
+
+      </div> <!-- /spotlight-view-goodwin -->
     </div>
 
     <!-- DATA TABLE (Players & Shots tabs) -->
@@ -1876,7 +1996,9 @@ lang: he
     });
     document.getElementById("spotlight-view-nilden")?.classList.toggle("hidden", name !== "nilden");
     document.getElementById("spotlight-view-hurtre")?.classList.toggle("hidden", name !== "hurtre");
+    document.getElementById("spotlight-view-goodwin")?.classList.toggle("hidden", name !== "goodwin");
     if (name === "hurtre") renderHurtreSpotlight();
+    if (name === "goodwin") renderGoodwinSpotlight();
   }
 
   document.querySelectorAll(".spotlight-switch-btn").forEach(btn => {
@@ -2573,6 +2695,192 @@ lang: he
       editor.dispatchEvent(new Event("input"));
       panel?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
+  });
+
+  // --- SPOTLIGHT #3: ISOBEL GOODWIN + SPIDER RADAR CHART ---
+  const GOODWIN_SPOTLIGHT = {{ site.data.isobel_goodwin_analysis | jsonify }};
+  let gwSortCol = "npxg_p90";
+  let gwSortDir = "desc";
+  let gwDropdownInit = false;
+
+  const GW_COLORS = {
+    1228965: { stroke: "#f59e0b", fill: "rgba(245, 158, 11, 0.24)", label: "איזי גודווין" },
+    971405:  { stroke: "#38bdf8", fill: "rgba(56, 189, 248, 0.20)", label: "באני שואו" },
+    1185212: { stroke: "#ef4444", fill: "rgba(239, 68, 68, 0.18)", label: "אלסיה רוסו" },
+    extra:   { stroke: "#10b981", fill: "rgba(16, 185, 129, 0.20)", label: "נוספת" },
+  };
+
+  function getSelectedGoodwinRadarPlayers() {
+    if (!GOODWIN_SPOTLIGHT?.strikers) return [];
+    const ids = [];
+    document.querySelectorAll(".gw-radar-chk:checked").forEach(chk => ids.push(Number(chk.value)));
+    const extraId = Number(document.getElementById("gw-radar-extra")?.value || 0);
+    if (extraId && !ids.includes(extraId)) ids.push(extraId);
+    return ids.map(id => {
+      const p = GOODWIN_SPOTLIGHT.strikers.find(x => x.player_id === id);
+      if (!p) return null;
+      const style = GW_COLORS[id] || GW_COLORS.extra;
+      return { p, stroke: style.stroke, fill: style.fill };
+    }).filter(Boolean);
+  }
+
+  function renderGoodwinRadar() {
+    const svg = document.getElementById("goodwin-radar-svg");
+    const leg = document.getElementById("goodwin-radar-legend");
+    if (!svg || !GOODWIN_SPOTLIGHT?.radar_axes) return;
+
+    const axes = GOODWIN_SPOTLIGHT.radar_axes;
+    const n = axes.length;
+    const cx = 280, cy = 240, maxR = 165;
+    const angleFor = (i) => (-Math.PI / 2) + (i * 2 * Math.PI / n);
+    const pt = (i, pct) => {
+      const r = (Math.max(0, Math.min(100, pct)) / 100) * maxR;
+      const a = angleFor(i);
+      return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+    };
+
+    const parts = [];
+    // Concentric web rings (25, 50, 75, 100)
+    [25, 50, 75, 100].forEach(ring => {
+      const polyPts = axes.map((_, i) => pt(i, ring).map(v => v.toFixed(1)).join(",")).join(" ");
+      parts.push(`<polygon points="${polyPts}" fill="none" stroke="currentColor" stroke-opacity="${ring === 100 ? '0.32' : '0.15'}" stroke-width="${ring === 100 ? '1.5' : '1'}" />`);
+      parts.push(`<text x="${cx + 6}" y="${(cy - (ring / 100) * maxR + 4).toFixed(1)}" font-size="10" fill="currentColor" opacity="0.45" font-family="monospace">${ring}%</text>`);
+    });
+
+    // Axis spokes & labels
+    axes.forEach((ax, i) => {
+      const [x2, y2] = pt(i, 100);
+      parts.push(`<line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="currentColor" stroke-opacity="0.18" stroke-width="1" />`);
+      const [lx, ly] = pt(i, 120);
+      const anchor = Math.abs(lx - cx) < 12 ? "middle" : (lx > cx ? "start" : "end");
+      parts.push(`<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${anchor}" font-size="12" font-weight="700" fill="currentColor" opacity="0.9">${ax.label}</text>`);
+    });
+
+    // Player polygons
+    const selected = getSelectedGoodwinRadarPlayers();
+    selected.forEach(({ p, stroke, fill }) => {
+      const polyPts = axes.map((ax, i) => pt(i, p.radar_pct?.[ax.key] || 0).map(v => v.toFixed(1)).join(",")).join(" ");
+      parts.push(`<polygon points="${polyPts}" fill="${fill}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round" />`);
+      axes.forEach((ax, i) => {
+        const pct = p.radar_pct?.[ax.key] || 0;
+        const [px, py] = pt(i, pct);
+        parts.push(`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4" fill="${stroke}" stroke="#09090b" stroke-width="1.2"><title>${p.player_name} — ${ax.label}: ${p[ax.key]} (אחוזון ${pct}%)</title></circle>`);
+      });
+    });
+
+    svg.innerHTML = parts.join("\n");
+
+    // Side-by-side exact values table
+    if (leg) {
+      if (!selected.length) {
+        leg.innerHTML = '<div class="text-xs text-neutral-500">בחר לפחות שחקנית אחת למעלה.</div>';
+        return;
+      }
+      const headCols = selected.map(({ p, stroke }) =>
+        `<th class="px-2 py-1.5 text-center" style="color:${stroke}">${p.player_name.split(" ").slice(-1)[0]}</th>`
+      ).join("");
+      const bodyRows = axes.map(ax => {
+        const vals = selected.map(({ p }) => {
+          const v = p[ax.key];
+          const suf = ax.key.endsWith("_pct") ? "%" : "";
+          const pct = Math.round(p.radar_pct?.[ax.key] || 0);
+          return `<td class="px-2 py-1 text-center font-mono">${v}${suf} <span class="text-[10px] text-neutral-400">(${pct}%)</span></td>`;
+        }).join("");
+        return `<tr class="border-t border-neutral-200/70 dark:border-neutral-800/70"><td class="px-2 py-1 font-medium text-neutral-700 dark:text-neutral-300">${ax.label}</td>${vals}</tr>`;
+      }).join("");
+      leg.innerHTML = `<table class="w-full text-xs text-right border-collapse"><thead><tr><th class="px-2 py-1.5 text-neutral-500">תכונה</th>${headCols}</tr></thead><tbody>${bodyRows}</tbody></table>`;
+    }
+  }
+
+  function renderGoodwinSpotlight() {
+    if (!GOODWIN_SPOTLIGHT) return;
+    if (!gwDropdownInit) {
+      gwDropdownInit = true;
+      const sel = document.getElementById("gw-radar-extra");
+      if (sel) {
+        const skip = new Set([1228965, 971405, 1185212]);
+        GOODWIN_SPOTLIGHT.strikers.filter(s => !skip.has(s.player_id)).forEach(s => {
+          const opt = document.createElement("option");
+          opt.value = s.player_id;
+          opt.textContent = `${s.player_name} (${s.team_name.replace(" Women", "")})`;
+          sel.appendChild(opt);
+        });
+        sel.addEventListener("change", renderGoodwinRadar);
+      }
+      document.querySelectorAll(".gw-radar-chk").forEach(chk => chk.addEventListener("change", renderGoodwinRadar));
+    }
+
+    renderGoodwinRadar();
+
+    // Table 1: All 27 WSL Strikers
+    const sTbody = document.getElementById("goodwin-strikers-tbody");
+    if (sTbody) {
+      const sorted = sortListByCol(GOODWIN_SPOTLIGHT.strikers || [], gwSortCol, gwSortDir, (r, c) => r[c]);
+      updateSortHeaders("goodwin-strikers-head", "data-gw-sort", gwSortCol, gwSortDir);
+      sTbody.innerHTML = sorted.map((s, idx) => {
+        let rowCls = "hover:bg-neutral-50 dark:hover:bg-neutral-900/50";
+        if (s.player_id === 1228965) rowCls = "bg-amber-500/15 font-semibold";
+        else if (s.player_id === 971405) rowCls = "bg-sky-500/10 font-medium";
+        else if (s.player_id === 1185212) rowCls = "bg-red-500/10 font-medium";
+        return `
+          <tr class="${rowCls}">
+            <td class="px-2.5 py-1.5 font-mono text-neutral-400">${idx + 1}</td>
+            <td class="px-2.5 py-1.5 text-neutral-900 dark:text-white">${s.player_name}${s.player_id === 1228965 ? " ★" : ""}</td>
+            <td class="px-2.5 py-1.5 text-neutral-500">${s.team_name}</td>
+            <td class="px-2.5 py-1.5 font-mono">${Math.round(s.mins)}</td>
+            <td class="px-2.5 py-1.5 font-mono text-emerald-600 dark:text-emerald-400 font-semibold">${s.goals_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono font-semibold">${s.npxg_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.box_touches_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.xa_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.kp_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.pass_acc_pct}%</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.drib_succ_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.aer_won_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.aer_pct}%</td>
+            <td class="px-2.5 py-1.5 font-mono text-sky-600 dark:text-sky-400">${s.def_act_p90}</td>
+          </tr>`;
+      }).join("");
+    }
+
+    // Table 2: Goodwin Match-by-Match
+    const mTbody = document.getElementById("goodwin-matches-tbody");
+    if (mTbody) {
+      mTbody.innerHTML = (GOODWIN_SPOTLIGHT.goodwin_matches || []).map(m => `
+        <tr class="${m.mins >= 60 ? 'bg-amber-500/10' : 'opacity-65'}">
+          <td class="px-3 py-1.5 font-mono font-semibold">MW${m.round}</td>
+          <td class="px-3 py-1.5 text-neutral-900 dark:text-white">${m.opponent} (${m.venue})</td>
+          <td class="px-3 py-1.5 font-mono">${m.score}</td>
+          <td class="px-3 py-1.5 font-mono font-semibold">${m.mins}'</td>
+          <td class="px-3 py-1.5 font-mono">${m.rating ?? "-"}</td>
+          <td class="px-3 py-1.5 font-mono text-emerald-600 dark:text-emerald-400 font-bold">${m.goals}</td>
+          <td class="px-3 py-1.5 font-mono">${m.assists}</td>
+          <td class="px-3 py-1.5 font-mono">${m.xg}</td>
+          <td class="px-3 py-1.5 font-mono">${m.xa}</td>
+          <td class="px-3 py-1.5 font-mono">${m.box_touches}</td>
+        </tr>`).join("");
+    }
+  }
+
+  document.querySelectorAll("#goodwin-strikers-head [data-gw-sort]").forEach(th => {
+    th.addEventListener("click", () => {
+      const col = th.getAttribute("data-gw-sort");
+      if (gwSortCol === col) gwSortDir = gwSortDir === "desc" ? "asc" : "desc";
+      else { gwSortCol = col; gwSortDir = (col === "player_name" || col === "team_name") ? "asc" : "desc"; }
+      renderGoodwinSpotlight();
+    });
+  });
+
+  document.getElementById("copy-goodwin-strikers-md")?.addEventListener("click", async () => {
+    const rows = sortListByCol(GOODWIN_SPOTLIGHT?.strikers || [], gwSortCol, gwSortDir, (r, c) => r[c]).slice(0, 12);
+    const header = "| # | שחקנית | קבוצה | דק' | G/90 | npxG/90 | רחבה/90 | xA/90 | מצבים/90 | מסירות% | דריבל/90 | אוויר/90 | אוויר% | הגנה/90 |";
+    const sep = "|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|";
+    const body = rows.map((s, i) =>
+      `| ${i + 1} | ${s.player_name} | ${s.team_name} | ${Math.round(s.mins)} | ${s.goals_p90} | ${s.npxg_p90} | ${s.box_touches_p90} | ${s.xa_p90} | ${s.kp_p90} | ${s.pass_acc_pct}% | ${s.drib_succ_p90} | ${s.aer_won_p90} | ${s.aer_pct}% | ${s.def_act_p90} |`
+    ).join("\n");
+    await navigator.clipboard.writeText(`${header}\n${sep}\n${body}`);
+    const btn = document.getElementById("copy-goodwin-strikers-md");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק Top-12 כ-Markdown", 1500);
   });
 
   loadDraftLocal();
