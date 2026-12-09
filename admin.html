@@ -702,6 +702,27 @@ lang: he
       <!-- SPOTLIGHT #3: ISOBEL GOODWIN (LONDON CITY LIONESSES) + SPIDER RADAR -->
       <div id="spotlight-view-goodwin" class="hidden space-y-5">
 
+        <!-- FULL COLUMN DRAFT READER & EDITOR (GOODWIN) -->
+        <div class="bg-white dark:bg-[#121215] border border-amber-500/40 rounded-xl overflow-hidden shadow-sm">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 טיוטת הטור — איזי גודווין (קריאה + עריכה)</h3>
+              <p class="text-[11px] text-neutral-500">הטקסט שלך עם תיקוני כתיב ומספרים בלבד · לחץ "ערוך טקסט" לעריכה ישירה (נשמר אוטומטית בדפדפן)</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="goodwin-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="goodwin-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-amber-600 hover:bg-amber-500 text-white">✏️ ערוך טקסט</button>
+              <button id="goodwin-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="goodwin-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="goodwin-full-preview" dir="rtl" class="p-5 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-3 max-h-[600px] overflow-y-auto"></div>
+          <div id="goodwin-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="goodwin-full-textarea" rows="18" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+          </div>
+        </div>
+
         <!-- Narrative & Context Card -->
         <div class="bg-amber-50/70 dark:bg-[#1f1a0e]/70 border border-amber-500/35 rounded-xl p-4 text-xs leading-relaxed text-neutral-700 dark:text-amber-100/90 space-y-1.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -2899,6 +2920,7 @@ lang: he
       document.querySelectorAll(".gw-radar-chk").forEach(chk => chk.addEventListener("change", renderGoodwinRadar));
     }
 
+    renderGoodwinFullDraft();
     renderGoodwinRadar();
     renderGoodwinHeatmaps();
 
@@ -3006,6 +3028,69 @@ lang: he
     const btn = document.getElementById("copy-goodwin-speed-md");
     btn.textContent = "הועתק! ✓";
     setTimeout(() => btn.textContent = "📋 העתק כ-Markdown", 1500);
+  });
+
+  const GOODWIN_FULL_DRAFT_KEY = "wsl_admin_goodwin_full_column_draft_v1";
+  let goodwinFullEditing = false;
+
+  function getGoodwinFullDraftText() {
+    try {
+      const saved = localStorage.getItem(GOODWIN_FULL_DRAFT_KEY);
+      if (saved && saved.trim()) return saved;
+    } catch (_) {}
+    return GOODWIN_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderGoodwinFullDraft() {
+    const prev = document.getElementById("goodwin-full-preview");
+    const ta = document.getElementById("goodwin-full-textarea");
+    const txt = getGoodwinFullDraftText();
+    if (prev) prev.innerHTML = renderSimpleMdHtml(txt);
+    if (ta && !goodwinFullEditing) ta.value = txt;
+  }
+
+  document.getElementById("goodwin-full-toggle-edit")?.addEventListener("click", () => {
+    goodwinFullEditing = !goodwinFullEditing;
+    const prev = document.getElementById("goodwin-full-preview");
+    const wrap = document.getElementById("goodwin-full-editor-wrap");
+    const ta = document.getElementById("goodwin-full-textarea");
+    const btn = document.getElementById("goodwin-full-toggle-edit");
+    if (goodwinFullEditing) {
+      if (ta) ta.value = getGoodwinFullDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      btn.textContent = "👁 חזור לתצוגת קריאה";
+    } else {
+      renderGoodwinFullDraft();
+      wrap?.classList.add("hidden");
+      prev?.classList.remove("hidden");
+      btn.textContent = "✏️ ערוך טקסט";
+    }
+  });
+
+  document.getElementById("goodwin-full-textarea")?.addEventListener("input", (e) => {
+    try { localStorage.setItem(GOODWIN_FULL_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("goodwin-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("goodwin-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getGoodwinFullDraftText());
+    const btn = document.getElementById("goodwin-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("goodwin-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getGoodwinFullDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "isobel_goodwin_column_draft.md";
+    a.click();
   });
 
   loadDraftLocal();
