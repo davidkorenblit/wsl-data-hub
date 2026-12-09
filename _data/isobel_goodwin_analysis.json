@@ -7347,5 +7347,67 @@
   "speed_notes": {
     "pajor_uwcl": "בדוחות הטכניים של UEFA UWCL (מבוססי Tracking/SkillCorner), פאיוור בולטת בנפח ריצה בעצימות גבוהה (HSR מעל 1,196 מ' למשחק) והאצות חוזרות מאחורי קו ההגנה — יותר מאשר שיא מהירות גולמי (שבו מובילות צ'אווינגה ודומורנה סביב 31–33 קמ\"ש).",
     "wsl_gap": "ל-WSL אין מאגר Tracking פתוח (SkillCorner/Second Spectrum סגורים למועדונים). מקורות מהירות זמינים: (1) דוחות טכניים של UEFA/FIFA (UWCL/יורו/מונדיאל), (2) פרוקסי דאטה — דריבלים/90, עבירות שנעשו עליה/90 (fouled_p90) ו-Progressive Carries מ-FBref, (3) מדידת מהירות מקליפ וידאו (ffmpeg 30fps על פסי הדשא / אורך רחבה 16.5 מ')."
-  }
+  },
+  "speed_proxy_table": [
+    {
+      "player_id": 1228965,
+      "name": "איזי גודווין",
+      "club": "London City Lionesses",
+      "mins": 309,
+      "drib_p90": 1.46,
+      "fouled_p90": 0.87,
+      "won_f3_p90": 0.58,
+      "rec_p90": 1.75,
+      "wide_pct": 36.7,
+      "note": "גובה 1.80 מ' · אין UWCL/יורו"
+    },
+    {
+      "player_id": 971405,
+      "name": "באני שואו",
+      "club": "Manchester City",
+      "mins": 915,
+      "drib_p90": 0.98,
+      "fouled_p90": 1.28,
+      "won_f3_p90": 0.98,
+      "rec_p90": 1.87,
+      "wide_pct": 23.2,
+      "note": "גובה 1.80 מ' · פרופיל מרכזי"
+    },
+    {
+      "player_id": 1185212,
+      "name": "אלסיה רוסו",
+      "club": "Arsenal",
+      "mins": 983,
+      "drib_p90": 1.01,
+      "fouled_p90": 1.74,
+      "won_f3_p90": 1.28,
+      "rec_p90": 2.47,
+      "wide_pct": 29.6,
+      "note": "שיא מרחק UWCL: 12.0 ק\"מ במשחק"
+    },
+    {
+      "player_id": 887471,
+      "name": "מלווין מלרד",
+      "club": "Chelsea",
+      "mins": 486,
+      "drib_p90": 1.3,
+      "fouled_p90": 0.93,
+      "won_f3_p90": 1.48,
+      "rec_p90": 2.22,
+      "wide_pct": 34.8,
+      "note": "תאומת מפת נגיעות של גודווין"
+    },
+    {
+      "player_id": 734720,
+      "name": "אווה פאיוור",
+      "club": "Barcelona (Liga F)",
+      "mins": 860,
+      "drib_p90": 0.21,
+      "fouled_p90": 0.1,
+      "won_f3_p90": 0.42,
+      "rec_p90": 1.26,
+      "wide_pct": null,
+      "note": "UWCL: >1,196 מ' ריצה בעצימות גבוהה (HSR)"
+    }
+  ]
 }

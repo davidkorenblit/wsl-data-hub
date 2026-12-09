@@ -773,11 +773,33 @@ lang: he
           <div id="goodwin-heatmaps-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 p-4"></div>
         </div>
 
-        <!-- SPEED & PHYSICAL DATA SOURCES NOTE -->
-        <div class="bg-neutral-50 dark:bg-[#0e1116] border border-neutral-200 dark:border-neutral-800 rounded-xl p-4 text-xs leading-relaxed text-neutral-700 dark:text-neutral-300 space-y-1.5">
-          <div class="font-bold text-neutral-900 dark:text-white">⚡ מדדי מהירות, האצה ונפח ריצה (אווה פאיוור ומקורות אפשריים)</div>
-          <p>• <strong>אווה פאיוור (UWCL / SkillCorner):</strong> בדוחות הטכניים של UEFA, פאיוור בולטת ב<strong>נפח ריצה בעצימות גבוהה (HSR מעל 1,196 מ' למשחק)</strong> והאצות חוזרות מאחורי קו ההגנה — יותר משיא מהירות גולמי (שבו מובילות צ'אווינגה ודומורנה ב־31–33 קמ"ש).</p>
-          <p>• <strong>מקורות למדדי מהירות ל־WSL:</strong> אין מאגר Tracking פתוח (SkillCorner / Second Spectrum סגורים למועדונים). חלופות אמינות: (1) דוחות טכניים של UEFA/FIFA (UWCL/יורו), (2) פרוקסי דאטה (דריבלים/90, עבירות שנעשו עליה/90 ו־Progressive Carries מ־FBref), (3) מדידת ספרינט מווידאו ב־30fps על פסי דשא/רחבה (16.5 מ').</p>
+        <!-- SPEED PROXY STACK TABLE (TRANSPARENT NO-TRACKING DISCLAIMER) -->
+        <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl overflow-hidden">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">⚡ מדדי פרוקסי למהירות והאצה — 5 החלוצות (כולל קונטקסט פיזי)</h3>
+              <p class="text-[11px] text-amber-700 dark:text-amber-300/90"><strong>שקיפות מתודולוגית:</strong> אין לנו דרך פומבית למדוד מהירות שיא (km/h) ב־WSL (דאטת Tracking סגורה למועדונים), ולכן הנתונים כאן הם מדדי פרוקסי מאומתים + קונטקסט UWCL.</p>
+            </div>
+            <button id="copy-goodwin-speed-md" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק כ-Markdown</button>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-right border-collapse">
+              <thead class="bg-neutral-100 dark:bg-[#18181c] text-neutral-600 dark:text-neutral-300 border-b border-neutral-200 dark:border-neutral-800">
+                <tr>
+                  <th class="px-3 py-2">שחקנית</th>
+                  <th class="px-3 py-2">קבוצה</th>
+                  <th class="px-3 py-2">דק'</th>
+                  <th class="px-3 py-2">דריבל/90</th>
+                  <th class="px-3 py-2">עבירות עליה/90</th>
+                  <th class="px-3 py-2">זכיות שליש אחרון/90</th>
+                  <th class="px-3 py-2">חילוצים/90</th>
+                  <th class="px-3 py-2">% נגיעות באגפים</th>
+                  <th class="px-3 py-2">קונטקסט פיזי / UWCL</th>
+                </tr>
+              </thead>
+              <tbody id="goodwin-speed-tbody" class="divide-y divide-neutral-200 dark:divide-neutral-800/70"></tbody>
+            </table>
+          </div>
         </div>
 
         <!-- Table 1: All 27 WSL Strikers Comparison -->
@@ -2880,6 +2902,26 @@ lang: he
     renderGoodwinRadar();
     renderGoodwinHeatmaps();
 
+    // Speed Proxy Table
+    const spTbody = document.getElementById("goodwin-speed-tbody");
+    if (spTbody) {
+      spTbody.innerHTML = (GOODWIN_SPOTLIGHT.speed_proxy_table || []).map(r => {
+        const cls = r.player_id === 1228965 ? "bg-amber-500/15 font-semibold" : "hover:bg-neutral-50 dark:hover:bg-neutral-900/50";
+        return `
+          <tr class="${cls}">
+            <td class="px-3 py-2 text-neutral-900 dark:text-white">${r.name}</td>
+            <td class="px-3 py-2 text-neutral-500">${r.club}</td>
+            <td class="px-3 py-2 font-mono">${r.mins}</td>
+            <td class="px-3 py-2 font-mono font-semibold text-emerald-600 dark:text-emerald-400">${r.drib_p90 ?? "-"}</td>
+            <td class="px-3 py-2 font-mono">${r.fouled_p90 ?? "-"}</td>
+            <td class="px-3 py-2 font-mono">${r.won_f3_p90 ?? "-"}</td>
+            <td class="px-3 py-2 font-mono">${r.rec_p90 ?? "-"}</td>
+            <td class="px-3 py-2 font-mono font-semibold">${r.wide_pct != null ? r.wide_pct + "%" : "-"}</td>
+            <td class="px-3 py-2 text-[11px] text-neutral-600 dark:text-neutral-300">${r.note}</td>
+          </tr>`;
+      }).join("");
+    }
+
     // Table 1: All 27 WSL Strikers
     const sTbody = document.getElementById("goodwin-strikers-tbody");
     if (sTbody) {
@@ -2951,6 +2993,19 @@ lang: he
     const btn = document.getElementById("copy-goodwin-strikers-md");
     btn.textContent = "הועתק! ✓";
     setTimeout(() => btn.textContent = "📋 העתק Top-12 כ-Markdown", 1500);
+  });
+
+  document.getElementById("copy-goodwin-speed-md")?.addEventListener("click", async () => {
+    const rows = GOODWIN_SPOTLIGHT?.speed_proxy_table || [];
+    const header = "| שחקנית | קבוצה | דק' | דריבל/90 | עבירות עליה/90 | זכיות שליש אחרון/90 | חילוצים/90 | % אגפים | קונטקסט פיזי |";
+    const sep = "|---|---|---:|---:|---:|---:|---:|---:|---|";
+    const body = rows.map(r =>
+      `| ${r.name} | ${r.club} | ${r.mins} | ${r.drib_p90 ?? "-"} | ${r.fouled_p90 ?? "-"} | ${r.won_f3_p90 ?? "-"} | ${r.rec_p90 ?? "-"} | ${r.wide_pct != null ? r.wide_pct + "%" : "-"} | ${r.note} |`
+    ).join("\n");
+    await navigator.clipboard.writeText(`${header}\n${sep}\n${body}`);
+    const btn = document.getElementById("copy-goodwin-speed-md");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק כ-Markdown", 1500);
   });
 
   loadDraftLocal();
