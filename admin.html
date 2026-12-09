@@ -733,8 +733,16 @@ lang: he
                 <input type="checkbox" class="gw-radar-chk accent-red-500" value="1185212" checked />
                 <span class="font-semibold text-red-700 dark:text-red-300">אלסיה רוסו</span>
               </label>
+              <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-purple-500/15 border border-purple-500/40 cursor-pointer">
+                <input type="checkbox" class="gw-radar-chk accent-purple-500" value="887471" checked />
+                <span class="font-semibold text-purple-700 dark:text-purple-300">מלווין מלרד</span>
+              </label>
+              <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-pink-500/15 border border-pink-500/40 cursor-pointer">
+                <input type="checkbox" class="gw-radar-chk accent-pink-500" value="734720" />
+                <span class="font-semibold text-pink-700 dark:text-pink-300">אווה פאיוור (בארסה)</span>
+              </label>
               <select id="gw-radar-extra" class="px-2 py-1 text-xs rounded-md border border-emerald-500/40 bg-neutral-50 dark:bg-[#09090B] text-neutral-900 dark:text-white">
-                <option value="">+ הוסף חלוצה רביעית...</option>
+                <option value="">+ הוסף חלוצה נוספת...</option>
               </select>
             </div>
           </div>
@@ -751,6 +759,25 @@ lang: he
               </div>
             </div>
           </div>
+        </div>
+
+        <!-- 4 SIDE-BY-SIDE TOUCHMAPS / HEATMAPS (FotMob 26/27) -->
+        <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl overflow-hidden">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">🗺️ מפות נגיעות (Touchmaps) — גודווין מול שואו, רוסו ומלרד (WSL 26/27)</h3>
+              <p class="text-[11px] text-neutral-500">כיוון ההתקפה: משמאל לימין → · מדגיש את הדמיון של גודווין למלרד באגפים (36.7% / 34.8%) מול שואו המרכזית (23.2%)</p>
+            </div>
+            <span class="text-[11px] font-mono text-neutral-400">FotMob 105×68m · ללא Liga F (אין מפות חום לליגה הספרדית)</span>
+          </div>
+          <div id="goodwin-heatmaps-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 p-4"></div>
+        </div>
+
+        <!-- SPEED & PHYSICAL DATA SOURCES NOTE -->
+        <div class="bg-neutral-50 dark:bg-[#0e1116] border border-neutral-200 dark:border-neutral-800 rounded-xl p-4 text-xs leading-relaxed text-neutral-700 dark:text-neutral-300 space-y-1.5">
+          <div class="font-bold text-neutral-900 dark:text-white">⚡ מדדי מהירות, האצה ונפח ריצה (אווה פאיוור ומקורות אפשריים)</div>
+          <p>• <strong>אווה פאיוור (UWCL / SkillCorner):</strong> בדוחות הטכניים של UEFA, פאיוור בולטת ב<strong>נפח ריצה בעצימות גבוהה (HSR מעל 1,196 מ' למשחק)</strong> והאצות חוזרות מאחורי קו ההגנה — יותר משיא מהירות גולמי (שבו מובילות צ'אווינגה ודומורנה ב־31–33 קמ"ש).</p>
+          <p>• <strong>מקורות למדדי מהירות ל־WSL:</strong> אין מאגר Tracking פתוח (SkillCorner / Second Spectrum סגורים למועדונים). חלופות אמינות: (1) דוחות טכניים של UEFA/FIFA (UWCL/יורו), (2) פרוקסי דאטה (דריבלים/90, עבירות שנעשו עליה/90 ו־Progressive Carries מ־FBref), (3) מדידת ספרינט מווידאו ב־30fps על פסי דשא/רחבה (16.5 מ').</p>
         </div>
 
         <!-- Table 1: All 27 WSL Strikers Comparison -->
@@ -2707,6 +2734,8 @@ lang: he
     1228965: { stroke: "#f59e0b", fill: "rgba(245, 158, 11, 0.24)", label: "איזי גודווין" },
     971405:  { stroke: "#38bdf8", fill: "rgba(56, 189, 248, 0.20)", label: "באני שואו" },
     1185212: { stroke: "#ef4444", fill: "rgba(239, 68, 68, 0.18)", label: "אלסיה רוסו" },
+    887471:  { stroke: "#a855f7", fill: "rgba(168, 85, 247, 0.20)", label: "מלווין מלרד" },
+    734720:  { stroke: "#ec4899", fill: "rgba(236, 72, 153, 0.20)", label: "אווה פאיוור" },
     extra:   { stroke: "#10b981", fill: "rgba(16, 185, 129, 0.20)", label: "נוספת" },
   };
 
@@ -2792,13 +2821,51 @@ lang: he
     }
   }
 
+  function renderGoodwinHeatmaps() {
+    const grid = document.getElementById("goodwin-heatmaps-grid");
+    if (!grid || !GOODWIN_SPOTLIGHT?.heatmaps) return;
+    grid.innerHTML = GOODWIN_SPOTLIGHT.heatmaps.map(hm => {
+      const dots = (hm.points || []).map(([x, y]) => {
+        const px = (x / 105) * 210;
+        const py = (y / 68) * 136;
+        return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="5.5" fill="${hm.color}" fill-opacity="0.16" /><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="1.8" fill="${hm.color}" fill-opacity="0.72" />`;
+      }).join("");
+      return `
+        <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-[#0b0b0e] overflow-hidden">
+          <div class="px-3 py-2 flex items-center justify-between border-b border-neutral-200/70 dark:border-neutral-800/70">
+            <div>
+              <div class="text-xs font-bold" style="color:${hm.color}">${hm.name}</div>
+              <div class="text-[10px] text-neutral-500">${hm.club} · ${hm.total_touches} נגיעות</div>
+            </div>
+            <span class="text-[10px] font-mono text-neutral-400">→ תוקפת ימינה</span>
+          </div>
+          <div class="p-2 bg-[#0d1f17]">
+            <svg viewBox="0 0 210 136" class="w-full h-auto rounded">
+              <rect x="1" y="1" width="208" height="134" fill="#0f291e" stroke="#2f5e48" stroke-width="1.2" />
+              <line x1="105" y1="1" x2="105" y2="135" stroke="#2f5e48" stroke-width="1" />
+              <circle cx="105" cy="68" r="18" fill="none" stroke="#2f5e48" stroke-width="1" />
+              <rect x="1" y="28" width="33" height="80" fill="none" stroke="#2f5e48" stroke-width="1" />
+              <rect x="176" y="28" width="33" height="80" fill="none" stroke="#2f5e48" stroke-width="1" />
+              <rect x="199" y="50" width="10" height="36" fill="none" stroke="#2f5e48" stroke-width="1" />
+              ${dots}
+            </svg>
+          </div>
+          <div class="px-2.5 py-2 grid grid-cols-3 gap-1 text-center text-[10px] font-mono border-t border-neutral-200/70 dark:border-neutral-800/70">
+            <div><span class="block text-neutral-400">רחבה</span><strong class="text-neutral-900 dark:text-white">${hm.box_pct}%</strong></div>
+            <div><span class="block text-neutral-400">אגפים</span><strong style="color:${hm.color}">${hm.wide_pct}%</strong></div>
+            <div><span class="block text-neutral-400">עומק</span><strong class="text-neutral-900 dark:text-white">${hm.deep_pct}%</strong></div>
+          </div>
+        </div>`;
+    }).join("");
+  }
+
   function renderGoodwinSpotlight() {
     if (!GOODWIN_SPOTLIGHT) return;
     if (!gwDropdownInit) {
       gwDropdownInit = true;
       const sel = document.getElementById("gw-radar-extra");
       if (sel) {
-        const skip = new Set([1228965, 971405, 1185212]);
+        const skip = new Set([1228965, 971405, 1185212, 887471, 734720]);
         GOODWIN_SPOTLIGHT.strikers.filter(s => !skip.has(s.player_id)).forEach(s => {
           const opt = document.createElement("option");
           opt.value = s.player_id;
@@ -2811,6 +2878,7 @@ lang: he
     }
 
     renderGoodwinRadar();
+    renderGoodwinHeatmaps();
 
     // Table 1: All 27 WSL Strikers
     const sTbody = document.getElementById("goodwin-strikers-tbody");
@@ -2822,6 +2890,8 @@ lang: he
         if (s.player_id === 1228965) rowCls = "bg-amber-500/15 font-semibold";
         else if (s.player_id === 971405) rowCls = "bg-sky-500/10 font-medium";
         else if (s.player_id === 1185212) rowCls = "bg-red-500/10 font-medium";
+        else if (s.player_id === 887471) rowCls = "bg-purple-500/10 font-medium";
+        else if (s.player_id === 734720) rowCls = "bg-pink-500/10 font-medium";
         return `
           <tr class="${rowCls}">
             <td class="px-2.5 py-1.5 font-mono text-neutral-400">${idx + 1}</td>
@@ -2829,9 +2899,9 @@ lang: he
             <td class="px-2.5 py-1.5 text-neutral-500">${s.team_name}</td>
             <td class="px-2.5 py-1.5 font-mono">${Math.round(s.mins)}</td>
             <td class="px-2.5 py-1.5 font-mono text-emerald-600 dark:text-emerald-400 font-semibold">${s.goals_p90}</td>
-            <td class="px-2.5 py-1.5 font-mono font-semibold">${s.npxg_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono font-semibold">${s.npxg_p90 ?? "-"}</td>
             <td class="px-2.5 py-1.5 font-mono">${s.box_touches_p90}</td>
-            <td class="px-2.5 py-1.5 font-mono">${s.xa_p90}</td>
+            <td class="px-2.5 py-1.5 font-mono">${s.xa_p90 ?? "-"}</td>
             <td class="px-2.5 py-1.5 font-mono">${s.kp_p90}</td>
             <td class="px-2.5 py-1.5 font-mono">${s.pass_acc_pct}%</td>
             <td class="px-2.5 py-1.5 font-mono">${s.drib_succ_p90}</td>
