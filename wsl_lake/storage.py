@@ -134,3 +134,45 @@ class DataLakeStorage:
         self.s3_client.delete_object(Bucket=target_bucket, Key=key)
         logger.info(f"Deleted object {target_bucket}/{key}")
         return True
+
+    def upload_bytes(
+        self,
+        data: bytes,
+        key: str,
+        content_type: str = "application/octet-stream",
+        bucket: Optional[str] = None,
+    ) -> str:
+        """Upload raw binary payload (images, audio, CSV, etc.) into the Data Lake."""
+        target_bucket = self._get_bucket(bucket)
+        self.s3_client.put_object(
+            Bucket=target_bucket,
+            Key=key,
+            Body=data,
+            ContentType=content_type,
+        )
+        logger.info(f"Successfully uploaded bytes to {target_bucket}/{key} ({len(data)} bytes)")
+        return f"s3://{target_bucket}/{key}"
+
+    def upload_to_quarantine(
+        self,
+        source: str,
+        run_id: str,
+        qa_report: Dict[str, Any],
+        payload_bytes: Optional[bytes] = None,
+        payload_name: str = "rejected_payload.json",
+        payload_content_type: str = "application/json",
+        bucket: Optional[str] = None,
+    ) -> Dict[str, str]:
+        """Route failed payloads and their structured QA report into quarantine/."""
+        prefix = f"quarantine/source={source}/run_id={run_id}"
+        uris = {
+            "report_uri": self.upload_json(qa_report, key=f"{prefix}/qa_report.json", bucket=bucket)
+        }
+        if payload_bytes is not None:
+            uris["payload_uri"] = self.upload_bytes(
+                payload_bytes,
+                key=f"{prefix}/{payload_name}",
+                content_type=payload_content_type,
+                bucket=bucket,
+            )
+        return uris
