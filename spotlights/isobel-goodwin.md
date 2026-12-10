@@ -4,7 +4,7 @@ title: "איזי גודווין | מהדורת סוף השנה #03 · WSL Data H
 description: "זרקור סוף השנה #03 (לונדון סיטי ליונסס): איזי גודווין — 309 דקות, גרף עכביש מול שואו, רוסו, מלרד ופאיוור, מפות נגיעות והזהות האנגלית של המועדון."
 permalink: /spotlights/isobel-goodwin/
 lang: he
-alt_url: /en/
+alt_url: /en/spotlights/isobel-goodwin/
 ---
 
 <article class="max-w-4xl mx-auto" dir="rtl">

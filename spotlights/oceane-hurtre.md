@@ -4,7 +4,7 @@ title: "אוסאן הורטרה | מהדורת סוף השנה #02 · WSL Data H
 description: "זרקור סוף השנה #02 (ברמינגהאם סיטי): אוסאן הורטרה היא ההפתעה הכי גדולה של העונה ב-WSL — ניתוח וידאו ודאטה על מלכת המגרש הפתוח ושאלת ההתאמה לצמרת."
 permalink: /spotlights/oceane-hurtre/
 lang: he
-alt_url: /en/
+alt_url: /en/spotlights/oceane-hurtre/
 ---
 
 <article class="max-w-3xl mx-auto" dir="rtl">
