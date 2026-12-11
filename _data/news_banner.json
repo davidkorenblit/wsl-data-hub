@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:48:17Z",
+  "updated_at": "2026-12-11T23:34:13Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -15,59 +15,59 @@
   "items": [
     {
       "tag": "WORLD CUP",
-      "text": "What to know ahead of the 2027 World Cup draw",
-      "url": "https://equalizersoccer.com/2026/12/10/what-to-know-ahead-of-the-2027-world-cup-draw/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-10T21:31:07Z"
-    },
-    {
-      "tag": "EQUALIZER",
-      "text": "Bev Yanez departs from Racing Louisville; named Atlanta City FC head coach",
-      "url": "https://equalizersoccer.com/2026/12/10/bev-yanez-departs-from-racing-louisville-set-to-join-atlanta-city-fc-as-clubs-first-coach/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-10T19:26:55Z"
-    },
-    {
-      "tag": "NWSL",
-      "text": "NWSL expansion side Atlanta City to hire Bev Yanez as first head coach",
-      "url": "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach",
+      "text": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
       "source": "The Guardian",
-      "published_at": "2026-12-10T18:01:08Z"
+      "published_at": "2026-12-11T22:42:40Z"
     },
     {
-      "tag": "WORLD CUP",
-      "text": "Six sides discover Women's World Cup play-off fate",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss",
+      "tag": "BBC SPORT",
+      "text": "BBC Women's Football Weekly",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-10T15:43:52Z"
+      "published_at": "2026-12-11T22:08:00Z"
+    },
+    {
+      "tag": "ARSENAL",
+      "text": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
+      "source": "The Guardian",
+      "published_at": "2026-12-11T21:42:21Z"
     },
     {
       "tag": "WORLD CUP",
-      "text": "‘Falling short’: Matildas star calls out unequal 2027 Women’s World Cup prize money",
-      "url": "https://www.theguardian.com/football/2026/dec/10/falling-short-matildas-star-calls-out-unequal-2027-womens-world-cup-prize-money",
+      "text": "Matildas draw reigning champions Spain and Argentina in World Cup group",
+      "url": "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group",
       "source": "The Guardian",
-      "published_at": "2026-12-10T14:00:29Z"
+      "published_at": "2026-12-11T20:30:34Z"
+    },
+    {
+      "tag": "USWNT",
+      "text": "USWNT learned World Cup group opponents, now what?",
+      "url": "https://equalizersoccer.com/2026/12/11/uswnt-learned-world-cup-group-opponents-now-what/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-11T20:22:47Z"
+    },
+    {
+      "tag": "GERMANY",
+      "text": "Bayern Munich make it 11 wins from 11 by beating Nürnberg 5-0",
+      "url": "https://shekicks.net/bayern-munich-make-it-11-wins-from-11-by-beating-nurnberg-5-0/",
+      "source": "SheKicks",
+      "published_at": "2026-12-11T19:48:26Z"
     },
     {
       "tag": "ENGLAND",
-      "text": "Leah Williamson relishing England’s World Cup 2027 trip and backroom boost",
-      "url": "https://www.theguardian.com/football/2026/dec/10/leah-williamson-world-cup-2027-draw-ionesses-brazil",
-      "source": "The Guardian",
-      "published_at": "2026-12-10T12:00:28Z"
+      "text": "England drawn with Colombia for 2027 Women's World Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-11T17:44:45Z"
     },
     {
-      "tag": "GUARDIAN",
-      "text": "‘I couldn’t even lift the kettle’: Zara Musker’s journey from injury to European champion",
-      "url": "https://www.theguardian.com/football/2026/dec/10/zara-musker-womens-deaf-futsal-captain-european-champion-injury",
-      "source": "The Guardian",
-      "published_at": "2026-12-10T11:50:26Z"
-    },
-    {
-      "tag": "LIGA F",
-      "text": "Laura Pérez Martín goal gives Sevilla narrow Liga F win over Granada",
-      "url": "https://shekicks.net/laura-perez-martin-goal-gives-sevilla-narrow-liga-f-win-over-granada/",
+      "tag": "ASTON VILLA",
+      "text": "West Ham vs Aston Villa Betting Tips: Our WSL Prediction",
+      "url": "https://shekicks.net/west-ham-vs-aston-villa-betting-tips-our-wsl-prediction/",
       "source": "SheKicks",
-      "published_at": "2026-12-10T09:52:13Z"
+      "published_at": "2026-12-11T14:20:15Z"
     }
   ]
 }
