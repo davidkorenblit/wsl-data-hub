@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:34:13Z",
+  "updated_at": "2026-12-12T22:13:38Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -15,59 +15,59 @@
   "items": [
     {
       "tag": "WORLD CUP",
-      "text": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
-      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T22:42:40Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "BBC Women's Football Weekly",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T22:08:00Z"
-    },
-    {
-      "tag": "ARSENAL",
-      "text": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
-      "url": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T21:42:21Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Matildas draw reigning champions Spain and Argentina in World Cup group",
-      "url": "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T20:30:34Z"
-    },
-    {
-      "tag": "USWNT",
-      "text": "USWNT learned World Cup group opponents, now what?",
-      "url": "https://equalizersoccer.com/2026/12/11/uswnt-learned-world-cup-group-opponents-now-what/",
+      "text": "Easiest Group? Group of Death? How Concacaf teams fared in the World Cup draw",
+      "url": "https://equalizersoccer.com/2026/12/12/easiest-group-group-of-death-how-concacaf-teams-fared-in-the-world-cup-draw/",
       "source": "The Equalizer",
-      "published_at": "2026-12-11T20:22:47Z"
+      "published_at": "2026-12-12T21:48:36Z"
     },
     {
-      "tag": "GERMANY",
-      "text": "Bayern Munich make it 11 wins from 11 by beating Nürnberg 5-0",
-      "url": "https://shekicks.net/bayern-munich-make-it-11-wins-from-11-by-beating-nurnberg-5-0/",
+      "tag": "CHELSEA",
+      "text": "Bronze provides two assists as Chelsea thrash London City Lionesses 5-1",
+      "url": "https://shekicks.net/bronze-provides-two-assists-as-chelsea-thrash-london-city-lionesses-5-1/",
       "source": "SheKicks",
-      "published_at": "2026-12-11T19:48:26Z"
+      "published_at": "2026-12-12T16:48:24Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Chelsea ensure London remains royal blue",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-12T16:36:17Z"
     },
     {
       "tag": "ENGLAND",
-      "text": "England drawn with Colombia for 2027 Women's World Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T17:44:45Z"
+      "text": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T16:23:43Z"
     },
     {
-      "tag": "ASTON VILLA",
-      "text": "West Ham vs Aston Villa Betting Tips: Our WSL Prediction",
-      "url": "https://shekicks.net/west-ham-vs-aston-villa-betting-tips-our-wsl-prediction/",
-      "source": "SheKicks",
-      "published_at": "2026-12-11T14:20:15Z"
+      "tag": "CHELSEA",
+      "text": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-12T15:45:29Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Chelsea's five-star statement win against London City",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-12T15:28:40Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Chelsea 5-1 London City Lionesses: Women’s Super League – as it happened",
+      "url": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T14:59:34Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
+      "url": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T14:55:38Z"
     }
   ]
 }
