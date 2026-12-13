@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:13:38Z",
+  "updated_at": "2026-12-13T21:40:23Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -14,60 +14,60 @@
   },
   "items": [
     {
+      "tag": "LIVERPOOL",
+      "text": "Olsson scores four in 16 minutes as Liverpool beat Birmingham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T19:59:55Z"
+    },
+    {
+      "tag": "ASTON VILLA",
+      "text": "Gago scores twice as West Ham win against Aston Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckz74zqeze8qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T19:56:35Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "Chawinga voted BBC Women's Footballer of the Year",
+      "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T18:35:22Z"
+    },
+    {
+      "tag": "EQUALIZER",
+      "text": "Vicky Jepson makes history as Washington Spirit’s first female head coach",
+      "url": "https://equalizersoccer.com/2026/12/13/vicky-jepson-makes-history-as-washington-spirits-first-female-head-coach/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-13T18:08:25Z"
+    },
+    {
+      "tag": "MAN UTD",
+      "text": "Le Tissier scores at both ends as Man Utd held by Brighton",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T18:04:34Z"
+    },
+    {
+      "tag": "MAN CITY",
+      "text": "WSL roundup: Manchester City falter again and Olsson hits four in 16 minutes for Liverpool",
+      "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl",
+      "source": "The Guardian",
+      "published_at": "2026-12-13T14:31:19Z"
+    },
+    {
+      "tag": "SHEKICKS",
+      "text": "Cristóbal strikes late as Real Madrid come from behind to win 3-2 at Alavés",
+      "url": "https://shekicks.net/cristobal-strikes-late-as-real-madrid-come-from-behind-to-win-3-2-at-alaves/",
+      "source": "SheKicks",
+      "published_at": "2026-12-13T13:49:18Z"
+    },
+    {
       "tag": "WORLD CUP",
       "text": "Easiest Group? Group of Death? How Concacaf teams fared in the World Cup draw",
       "url": "https://equalizersoccer.com/2026/12/12/easiest-group-group-of-death-how-concacaf-teams-fared-in-the-world-cup-draw/",
       "source": "The Equalizer",
       "published_at": "2026-12-12T21:48:36Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Bronze provides two assists as Chelsea thrash London City Lionesses 5-1",
-      "url": "https://shekicks.net/bronze-provides-two-assists-as-chelsea-thrash-london-city-lionesses-5-1/",
-      "source": "SheKicks",
-      "published_at": "2026-12-12T16:48:24Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Chelsea ensure London remains royal blue",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-12T16:36:17Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "England to follow Tuchel template at Women’s World Cup base in Brazil",
-      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T16:23:43Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-12T15:45:29Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Chelsea's five-star statement win against London City",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-12T15:28:40Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Chelsea 5-1 London City Lionesses: Women’s Super League – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T14:59:34Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
-      "url": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T14:55:38Z"
     }
   ]
 }
