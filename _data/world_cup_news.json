@@ -1,0 +1,34 @@
+{
+  "updated_at": null,
+  "window_days": 14,
+  "news_sources": [],
+  "podcast_sources": [],
+  "featured_shows": [
+    {
+      "name": "BBC Women's Football Weekly",
+      "host": "Ben Haines & Ellen White",
+      "tag": "BBC PODCAST",
+      "url": "https://www.bbc.co.uk/programmes/p0bynvcn"
+    },
+    {
+      "name": "The Women's Game",
+      "host": "Sam Mewis (Men in Blazers)",
+      "tag": "THE WOMEN'S GAME",
+      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1728408643"
+    },
+    {
+      "name": "The Guardian Women's Football Weekly",
+      "host": "Faye Carruthers & Suzy Wrack",
+      "tag": "GUARDIAN POD",
+      "url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly"
+    },
+    {
+      "name": "Full Time (The Athletic)",
+      "host": "The Athletic Women's Soccer",
+      "tag": "FULL TIME",
+      "url": "https://shows.acast.com/6818801871c041c8cc75b143"
+    }
+  ],
+  "news": [],
+  "podcasts": []
+}

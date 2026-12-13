@@ -49,6 +49,7 @@ def load_lake_to_raw_db(season: str = "2026/2027"):
         ("matches", f"bronze/matches/season={season_safe}/matches.parquet", True),
         ("match_player_stats", f"bronze/match_player_stats/season={season_safe}/match_player_stats.parquet", False),
         ("shots", f"bronze/shots/season={season_safe}/shots.parquet", False),
+        ("player_heatmap_summary", f"bronze/player_heatmap_summary/season={season_safe}/player_heatmap_summary.parquet", False),
     ]
 
     loaded_dfs = {}

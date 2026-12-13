@@ -22,18 +22,18 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch Women's Football RSS Feeds
+      - name: Fetch Women's Football RSS Feeds & World Cup Podcasts
         run: |
-          python pipeline/fetch_news_banner.py --hours 24 --max-items 8
+          python pipeline/fetch_news_banner.py --hours 24 --max-items 8 --world-cup-output _data/world_cup_news.json
 
       - name: Commit and Push Updated News Banner
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add _data/news_banner.json
+          git add _data/news_banner.json _data/world_cup_news.json
           if git diff --staged --quiet; then
             echo "No news banner changes detected. Skipping commit."
           else
-            git commit -m "chore(news): auto-update daily women's football news banner"
+            git commit -m "chore(news): auto-update daily women's football news banner & world cup feed"
             git push
           fi

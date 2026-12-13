@@ -133,3 +133,22 @@ class ShotRecord(BaseModel):
     is_from_inside_box: bool = Field(False)
     is_own_goal: bool = Field(False)
     season: str = Field(..., description="Season slug, e.g. 2026/2027")
+
+
+class PlayerHeatmapSummaryRecord(BaseModel):
+    """Schema contract for a player's seasonal spatial heatmap summary from FotMob playerData."""
+    player_id: int = Field(..., description="Unique FotMob player identifier")
+    player_name: str = Field(..., description="Player display name")
+    team_id: Optional[int] = Field(None, description="Team unique identifier")
+    team_name: Optional[str] = Field(None, description="Team display name")
+    season: str = Field(..., description="Season slug, e.g. 2026/2027")
+    touch_points: int = Field(0, ge=0, description="Total heatmap coordinate points")
+    avg_x: Optional[float] = Field(None, description="Mean pitch X coordinate (0-105)")
+    avg_y: Optional[float] = Field(None, description="Mean pitch Y coordinate (0-68)")
+    pct_def_third: float = Field(0.0, ge=0.0, le=100.0, description="Share of touches in defensive third (x < 35)")
+    pct_mid_third: float = Field(0.0, ge=0.0, le=100.0, description="Share of touches in middle third (35 <= x < 70)")
+    pct_att_third: float = Field(0.0, ge=0.0, le=100.0, description="Share of touches in attacking third (x >= 70)")
+    pct_left_flank: float = Field(0.0, ge=0.0, le=100.0, description="Share of touches in left flank (y >= 45.33)")
+    pct_central: float = Field(0.0, ge=0.0, le=100.0, description="Share of touches in central corridor (22.67 <= y < 45.33)")
+    pct_right_flank: float = Field(0.0, ge=0.0, le=100.0, description="Share of touches in right flank (y < 22.67)")
+    ingested_at_utc: str = Field(..., description="ISO 8601 UTC ingestion timestamp")

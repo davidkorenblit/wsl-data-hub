@@ -1,6 +1,7 @@
 {% assign is_en = false %}
 {% if page.lang == 'en' %}{% assign is_en = true %}{% endif %}
 {% assign wc = site.data.world_cup_2027 %}
+{% assign wc_feed = site.data.world_cup_news %}
 
 <div class="space-y-8" dir="{% if is_en %}ltr{% else %}rtl{% endif %}">
 
@@ -100,6 +101,141 @@
         </ul>
       </button>
       {% endfor %}
+    </div>
+  </section>
+
+  <!-- World Cup News & Podcasts Hub -->
+  <section id="wc-news-podcasts" class="space-y-4">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <div>
+        <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-bold">
+          {% if is_en %}DAILY DIGEST · NEWS &amp; PODCASTS{% else %}עדכון יומי אוטומטי · חדשות ופודקאסטים{% endif %}
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 dark:text-white">
+          {% if is_en %}World Cup News &amp; Audio{% else %}חדשות המונדיאל ושווה האזנה{% endif %}
+        </h2>
+      </div>
+      <div class="text-[11px] font-mono text-neutral-500 dark:text-neutral-400">
+        {% if wc_feed.updated_at %}
+          {% if is_en %}Updated{% else %}עודכן{% endif %}: <span dir="ltr">{{ wc_feed.updated_at | slice: 0, 10 }}</span>
+        {% else %}
+          {% if is_en %}Auto-updates daily at 06:15 UTC{% else %}מתעדכן אוטומטית מדי בוקר{% endif %}
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <!-- News Column -->
+      <div class="lg:col-span-7 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-[#121215] p-4 sm:p-5 flex flex-col gap-3">
+        <div class="flex items-center justify-between pb-2.5 border-b border-neutral-100 dark:border-neutral-800">
+          <h3 class="text-sm sm:text-base font-bold text-neutral-900 dark:text-white flex items-center gap-2">
+            <span>📰</span>
+            <span>{% if is_en %}Latest World Cup Headlines{% else %}כותרות אחרונות מגביע העולם{% endif %}</span>
+          </h3>
+          <span class="text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">
+            RSS · {{ wc_feed.window_days | default: 14 }}d
+          </span>
+        </div>
+
+        {% if wc_feed.news and wc_feed.news.size > 0 %}
+        <ul class="divide-y divide-neutral-100 dark:divide-neutral-800/80">
+          {% for item in wc_feed.news limit:6 %}
+          <li class="py-3 first:pt-1 last:pb-1">
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="group block space-y-1">
+              <div class="flex flex-wrap items-center gap-2 text-[10px] font-mono">
+                <span class="px-1.5 py-0.5 rounded font-bold {% if item.relevance == 'world_cup' %}bg-amber-500/15 text-amber-700 dark:text-amber-300{% else %}bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300{% endif %}">
+                  {{ item.tag }}
+                </span>
+                <span class="text-neutral-500 dark:text-neutral-400">{{ item.source }}</span>
+                <span class="text-neutral-400 dark:text-neutral-500" dir="ltr">{{ item.date }}</span>
+              </div>
+              <div dir="ltr" class="text-xs sm:text-sm font-semibold text-neutral-900 dark:text-neutral-100 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors leading-snug text-start">
+                {{ item.title }} ↗
+              </div>
+              {% if item.summary and item.summary != '' %}
+              <p dir="ltr" class="text-[11px] text-neutral-500 dark:text-neutral-400 line-clamp-2 leading-relaxed text-start">
+                {{ item.summary }}
+              </p>
+              {% endif %}
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <div class="py-8 text-center text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 rounded-lg border border-dashed border-neutral-200 dark:border-neutral-800">
+          {% if is_en %}
+            World Cup headlines from BBC Sport, The Guardian, The Equalizer &amp; more will appear here after the next daily sync.
+          {% else %}
+            כותרות מונדיאל 2027 מ-BBC Sport, The Guardian, The Equalizer ועוד יופיעו כאן אוטומטית בסנכרון היומי הבא.
+          {% endif %}
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- Podcasts Column -->
+      <div class="lg:col-span-5 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-[#121215] p-4 sm:p-5 flex flex-col justify-between gap-4">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between pb-2.5 border-b border-neutral-100 dark:border-neutral-800">
+            <h3 class="text-sm sm:text-base font-bold text-neutral-900 dark:text-white flex items-center gap-2">
+              <span>🎙️</span>
+              <span>{% if is_en %}Podcasts to Follow{% else %}פודקאסטים מומלצים{% endif %}</span>
+            </h3>
+            <span class="text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/20">
+              AUDIO
+            </span>
+          </div>
+
+          {% if wc_feed.podcasts and wc_feed.podcasts.size > 0 %}
+          <ul class="space-y-3">
+            {% for ep in wc_feed.podcasts limit:5 %}
+            <li class="rounded-lg border border-neutral-100 dark:border-neutral-800/90 bg-neutral-50/70 dark:bg-white/[0.02] p-3 hover:border-emerald-500/50 transition-colors">
+              <a href="{{ ep.url }}" target="_blank" rel="noopener noreferrer" class="group block space-y-1">
+                <div class="flex flex-wrap items-center justify-between gap-1.5 text-[10px] font-mono">
+                  <span class="font-bold text-emerald-700 dark:text-emerald-400">{{ ep.source }}</span>
+                  <div class="flex items-center gap-1.5 text-neutral-400" dir="ltr">
+                    {% if ep.duration and ep.duration != '' %}
+                    <span class="px-1.5 py-0.5 rounded bg-neutral-200/70 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">{{ ep.duration }}</span>
+                    {% endif %}
+                    <span>{{ ep.date }}</span>
+                  </div>
+                </div>
+                <div dir="ltr" class="text-xs sm:text-sm font-semibold text-neutral-900 dark:text-neutral-100 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors leading-snug text-start">
+                  ▶ {{ ep.title }}
+                </div>
+              </a>
+            </li>
+            {% endfor %}
+          </ul>
+          {% else %}
+          <div class="py-5 text-center text-xs text-neutral-500 dark:text-neutral-400 rounded-lg border border-dashed border-neutral-200 dark:border-neutral-800">
+            {% if is_en %}
+              Latest World Cup &amp; draw episodes will populate automatically on the next daily run.
+            {% else %}
+              פרקי מונדיאל והגרלות אחרונים יישלפו לכאן אוטומטית בריצה היומית הבאה.
+            {% endif %}
+          </div>
+          {% endif %}
+        </div>
+
+        <!-- Direct Podcast Show Links -->
+        {% if wc_feed.featured_shows and wc_feed.featured_shows.size > 0 %}
+        <div class="pt-3 border-t border-neutral-100 dark:border-neutral-800 space-y-2">
+          <div class="text-[10px] font-mono uppercase tracking-wider text-neutral-400">
+            {% if is_en %}Direct Show Feeds{% else %}גישה ישירה לפודקאסטים{% endif %}
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            {% for show in wc_feed.featured_shows %}
+            <a href="{{ show.url }}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-medium border border-neutral-200 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 hover:border-emerald-500/60 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+               title="{{ show.host }}">
+              <span>🎧</span>
+              <span>{{ show.name }}</span>
+            </a>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+      </div>
     </div>
   </section>
 

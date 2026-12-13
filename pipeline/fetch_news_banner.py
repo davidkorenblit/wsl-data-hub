@@ -35,6 +35,7 @@ from typing import Dict, List, Optional, Sequence, Tuple
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUTPUT_PATH = PROJECT_ROOT / "_data" / "news_banner.json"
+DEFAULT_WORLD_CUP_OUTPUT_PATH = PROJECT_ROOT / "_data" / "world_cup_news.json"
 
 logging.basicConfig(
     level=logging.INFO,
@@ -71,6 +72,53 @@ RSS_FEEDS: List[Dict[str, str]] = [
         "url": "https://herfootballhub.com/feed/",
     },
 ]
+
+# Curated women's football podcast RSS feeds for the World Cup Hub
+PODCAST_FEEDS: List[Dict[str, str]] = [
+    {
+        "source": "BBC Women's Football Weekly",
+        "short_tag": "BBC PODCAST",
+        "host": "Ben Haines & Ellen White",
+        "url": "https://podcasts.files.bbci.co.uk/p0bynvcn.rss",
+        "show_url": "https://www.bbc.co.uk/programmes/p0bynvcn",
+    },
+    {
+        "source": "The Women's Game",
+        "short_tag": "THE WOMEN'S GAME",
+        "host": "Sam Mewis (Men in Blazers)",
+        "url": "https://rss.art19.com/the-womens-game",
+        "show_url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1728408643",
+    },
+    {
+        "source": "The Guardian Women's Football Weekly",
+        "short_tag": "GUARDIAN POD",
+        "host": "Faye Carruthers & Suzy Wrack",
+        "url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly/podcast.xml",
+        "show_url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly",
+    },
+    {
+        "source": "Full Time (The Athletic)",
+        "short_tag": "FULL TIME",
+        "host": "The Athletic Women's Soccer",
+        "url": "https://feeds.acast.com/public/shows/6818801871c041c8cc75b143",
+        "show_url": "https://shows.acast.com/6818801871c041c8cc75b143",
+    },
+]
+
+# World Cup 2027 relevance patterns: primary (explicit tournament/draw) and secondary (international football)
+WC_PRIMARY_RE = re.compile(
+    r"\b(?:world\s*cup|wwc|brazil\s*2027|brasil\s*2027|2027\s*draw|world\s*cup\s*draw|"
+    r"group\s*[a-h]\b.*(?:world\s*cup|brazil|2027)|inter-?confederation\s*play-?off|"
+    r"fifa\s*women|maracan[aã])\b",
+    flags=re.IGNORECASE,
+)
+WC_SECONDARY_RE = re.compile(
+    r"\b(?:lionesses|uswnt|matildas|nadeshiko|la\s*roja|sele[cç][aã]o|marta|"
+    r"world\s*cup\s*qualif|play-?offs?|international\s*break|national\s*team|"
+    r"england\s*women|brazil\s*women|spain\s*women|france\s*women|germany\s*women|"
+    r"japan\s*women|australia\s*women|sarina\s*wiegman|emma\s*hayes)\b",
+    flags=re.IGNORECASE,
+)
 
 # Lightweight keyword -> badge tag rules (checked in order, case-insensitive)
 TAG_RULES: List[Tuple[str, str]] = [
@@ -118,6 +166,9 @@ class NewsItem:
     default_tag: str
     published_at: datetime
     feed_priority: int
+    description: str = ""
+    duration: str = ""
+    kind: str = "article"
 
     @property
     def tag(self) -> str:
@@ -236,11 +287,44 @@ def _find_atom_link(elem: ET.Element) -> str:
     return fallback
 
 
+def _find_enclosure_url(elem: ET.Element) -> str:
+    """Extract media enclosure URL (common in podcast RSS items)."""
+    for child in elem:
+        local = child.tag.split("}", 1)[-1].lower()
+        if local == "enclosure":
+            url = (child.attrib.get("url") or "").strip()
+            if url.startswith(("http://", "https://")):
+                return url
+    return ""
+
+
+def format_duration(raw: str) -> str:
+    """Normalize itunes:duration (seconds or HH:MM:SS) to a compact readable label."""
+    value = (raw or "").strip()
+    if not value:
+        return ""
+    if value.isdigit():
+        total_sec = int(value)
+        mins = max(1, round(total_sec / 60))
+        if mins >= 60:
+            return f"{mins // 60}h {mins % 60:02d}m"
+        return f"{mins} min"
+    parts = [p for p in value.split(":") if p.isdigit()]
+    if len(parts) == 3:
+        h, m = int(parts[0]), int(parts[1])
+        return f"{h}h {m:02d}m" if h > 0 else f"{m} min"
+    if len(parts) == 2:
+        return f"{int(parts[0])} min"
+    return value[:16]
+
+
 def parse_feed_xml(
     xml_bytes: bytes,
     source: str,
     short_tag: str,
     feed_priority: int,
+    kind: str = "article",
+    fallback_url: str = "",
 ) -> List[NewsItem]:
     """Parse RSS 2.0 or Atom XML bytes into a list of NewsItem objects."""
     root = ET.fromstring(xml_bytes)
@@ -252,10 +336,17 @@ def parse_feed_xml(
         for el in rss_items:
             title = truncate_headline(clean_text(_find_child_text(el, ("title",))))
             link = _find_child_text(el, ("link", "guid"))
+            if not link.startswith(("http://", "https://")):
+                link = _find_enclosure_url(el) or fallback_url
             pub_raw = _find_child_text(el, ("pubdate", "date", "published", "updated"))
             pub_dt = parse_datetime(pub_raw)
             if not title or not link or not link.startswith(("http://", "https://")) or pub_dt is None:
                 continue
+            desc = truncate_headline(
+                clean_text(_find_child_text(el, ("description", "summary", "subtitle"))),
+                max_len=190,
+            )
+            dur = format_duration(_find_child_text(el, ("duration",))) if kind == "podcast" else ""
             items.append(
                 NewsItem(
                     title=title,
@@ -264,6 +355,9 @@ def parse_feed_xml(
                     default_tag=short_tag,
                     published_at=pub_dt,
                     feed_priority=feed_priority,
+                    description=desc,
+                    duration=dur,
+                    kind=kind,
                 )
             )
         return items
@@ -272,11 +366,15 @@ def parse_feed_xml(
     atom_entries = [el for el in root.iter() if el.tag.split("}", 1)[-1].lower() == "entry"]
     for el in atom_entries:
         title = truncate_headline(clean_text(_find_child_text(el, ("title",))))
-        link = _find_atom_link(el)
+        link = _find_atom_link(el) or fallback_url
         pub_raw = _find_child_text(el, ("published", "updated"))
         pub_dt = parse_datetime(pub_raw)
         if not title or not link or not link.startswith(("http://", "https://")) or pub_dt is None:
             continue
+        desc = truncate_headline(
+            clean_text(_find_child_text(el, ("summary", "content"))),
+            max_len=190,
+        )
         items.append(
             NewsItem(
                 title=title,
@@ -285,6 +383,8 @@ def parse_feed_xml(
                 default_tag=short_tag,
                 published_at=pub_dt,
                 feed_priority=feed_priority,
+                description=desc,
+                kind=kind,
             )
         )
     return items
@@ -295,6 +395,7 @@ def fetch_feed(
     feed_priority: int,
     ssl_context: ssl.SSLContext,
     timeout: int = 12,
+    kind: str = "article",
 ) -> List[NewsItem]:
     """Download and parse a single RSS/Atom feed, returning [] on error."""
     source = feed["source"]
@@ -313,8 +414,15 @@ def fetch_feed(
             if "text/html" in content_type and b"<rss" not in raw_bytes[:500].lower() and b"<feed" not in raw_bytes[:500].lower():
                 logger.warning("Skipping %s: received HTML instead of RSS/XML (possibly blocked/redirected).", source)
                 return []
-            items = parse_feed_xml(raw_bytes, source, feed["short_tag"], feed_priority)
-            logger.info("Fetched %d items from %s.", len(items), source)
+            items = parse_feed_xml(
+                raw_bytes,
+                source,
+                feed["short_tag"],
+                feed_priority,
+                kind=kind,
+                fallback_url=feed.get("show_url", ""),
+            )
+            logger.info("Fetched %d %s items from %s.", len(items), kind, source)
             return items
     except (urllib.error.URLError, TimeoutError, ET.ParseError, OSError) as exc:
         logger.warning("Failed to fetch %s (%s): %s", source, url, exc)
@@ -429,12 +537,131 @@ def build_payload(
     }
 
 
+def world_cup_relevance(item: NewsItem) -> int:
+    """Return 2 for explicit World Cup 2027/draw mentions, 1 for international football, 0 otherwise."""
+    blob = f"{item.title} {item.description}"
+    if WC_PRIMARY_RE.search(blob):
+        return 2
+    if WC_SECONDARY_RE.search(blob):
+        return 1
+    return 0
+
+
+def select_world_cup_items(
+    items: Sequence[NewsItem],
+    now: datetime,
+    window_days: int = 14,
+    max_items: int = 8,
+    pad_with_latest: bool = False,
+) -> Tuple[List[Tuple[NewsItem, int]], int]:
+    """
+    Filter items relevant to FIFA Women's World Cup 2027 within `window_days`
+    (widening to 30 days if fewer than 3 matches exist).
+    Optionally pads with freshest general items (e.g. latest podcast episodes).
+    """
+    deduped = deduplicate_items(items)
+    if not deduped:
+        return [], window_days
+
+    scored = [(item, world_cup_relevance(item)) for item in deduped]
+    relevant = [(item, score) for item, score in scored if score > 0]
+
+    used_days = window_days
+    pool: List[Tuple[NewsItem, int]] = []
+    for days in (window_days, max(window_days, 30)):
+        cutoff = now - timedelta(days=days)
+        candidate = [(item, score) for item, score in relevant if item.published_at >= cutoff]
+        used_days = days
+        pool = candidate
+        if len(pool) >= 3:
+            break
+
+    # Sort primarily by World Cup relevance (explicit WWC first), then newest first
+    pool.sort(key=lambda pair: (-pair[1], -pair[0].published_at.timestamp(), pair[0].feed_priority))
+    selected = pool[:max_items]
+
+    if pad_with_latest and len(selected) < min(4, max_items):
+        chosen_urls = {canonicalize_url(item.url) for item, _ in selected}
+        cutoff = now - timedelta(days=used_days)
+        for item, score in scored:
+            if len(selected) >= min(4, max_items):
+                break
+            if item.published_at < cutoff:
+                continue
+            c_url = canonicalize_url(item.url)
+            if c_url not in chosen_urls:
+                selected.append((item, score))
+                chosen_urls.add(c_url)
+
+    return selected, used_days
+
+
+def build_world_cup_payload(
+    news_pairs: Sequence[Tuple[NewsItem, int]],
+    podcast_pairs: Sequence[Tuple[NewsItem, int]],
+    now: datetime,
+    window_days: int,
+    active_news_sources: Sequence[str],
+    active_podcast_sources: Sequence[str],
+) -> Dict[str, object]:
+    """Construct `_data/world_cup_news.json` consumed by `_includes/world_cup_page.html`."""
+    return {
+        "updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "window_days": window_days,
+        "news_sources": list(active_news_sources),
+        "podcast_sources": list(active_podcast_sources),
+        "featured_shows": [
+            {
+                "name": p["source"],
+                "host": p["host"],
+                "tag": p["short_tag"],
+                "url": p["show_url"],
+            }
+            for p in PODCAST_FEEDS
+        ],
+        "news": [
+            {
+                "tag": "WORLD CUP" if score == 2 else item.tag,
+                "title": item.title,
+                "summary": item.description,
+                "url": item.url,
+                "source": item.source,
+                "published_at": item.published_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "date": item.published_at.strftime("%Y-%m-%d"),
+                "relevance": "world_cup" if score == 2 else "international",
+            }
+            for item, score in news_pairs
+        ],
+        "podcasts": [
+            {
+                "tag": "WORLD CUP" if score == 2 else ("INTL" if score == 1 else item.default_tag),
+                "title": item.title,
+                "summary": item.description,
+                "url": item.url,
+                "source": item.source,
+                "duration": item.duration,
+                "published_at": item.published_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "date": item.published_at.strftime("%Y-%m-%d"),
+                "relevance": "world_cup" if score == 2 else ("international" if score == 1 else "general"),
+            }
+            for item, score in podcast_pairs
+        ],
+    }
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Fetch daily women's football news for the site banner.")
     parser.add_argument("--hours", type=int, default=24, help="Primary lookback window in hours (default: 24)")
     parser.add_argument("--min-items", type=int, default=5, help="Minimum items before widening lookback window (default: 5)")
     parser.add_argument("--max-items", type=int, default=8, help="Maximum items to include in the banner (default: 8)")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT_PATH, help="Output JSON path")
+    parser.add_argument(
+        "--world-cup-output",
+        type=Path,
+        default=None,
+        help="Optional output JSON path for World Cup 2027 news & podcasts (e.g. _data/world_cup_news.json)",
+    )
+    parser.add_argument("--wc-days", type=int, default=14, help="Lookback window in days for World Cup feed (default: 14)")
     parser.add_argument("--dry-run", action="store_true", help="Print resulting JSON without writing to disk")
     args = parser.parse_args(argv)
 
@@ -445,7 +672,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     active_sources: List[str] = []
 
     for idx, feed in enumerate(RSS_FEEDS):
-        feed_items = fetch_feed(feed, feed_priority=idx, ssl_context=ssl_ctx)
+        feed_items = fetch_feed(feed, feed_priority=idx, ssl_context=ssl_ctx, kind="article")
         if feed_items:
             all_items.extend(feed_items)
             active_sources.append(feed["source"])
@@ -467,17 +694,54 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     if args.dry_run:
         print(rendered)
-        return 0
+    else:
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(rendered, encoding="utf-8")
+        logger.info(
+            "Wrote %d news items (window=%dh, sources=%s) to %s",
+            len(selected),
+            used_window,
+            ", ".join(active_sources),
+            args.output,
+        )
 
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(rendered, encoding="utf-8")
-    logger.info(
-        "Wrote %d news items (window=%dh, sources=%s) to %s",
-        len(selected),
-        used_window,
-        ", ".join(active_sources),
-        args.output,
-    )
+    # Optional World Cup 2027 News & Podcasts digest
+    if args.world_cup_output is not None:
+        all_podcasts: List[NewsItem] = []
+        active_podcast_sources: List[str] = []
+        for idx, pfeed in enumerate(PODCAST_FEEDS):
+            p_items = fetch_feed(pfeed, feed_priority=idx, ssl_context=ssl_ctx, kind="podcast")
+            if p_items:
+                all_podcasts.extend(p_items)
+                active_podcast_sources.append(pfeed["source"])
+
+        wc_news, wc_news_days = select_world_cup_items(
+            all_items, now=now, window_days=args.wc_days, max_items=8, pad_with_latest=False
+        )
+        wc_pods, wc_pod_days = select_world_cup_items(
+            all_podcasts, now=now, window_days=args.wc_days, max_items=6, pad_with_latest=True
+        )
+        wc_payload = build_world_cup_payload(
+            news_pairs=wc_news,
+            podcast_pairs=wc_pods,
+            now=now,
+            window_days=max(wc_news_days, wc_pod_days),
+            active_news_sources=active_sources,
+            active_podcast_sources=active_podcast_sources,
+        )
+        wc_rendered = json.dumps(wc_payload, ensure_ascii=False, indent=2) + "\n"
+        if args.dry_run:
+            print(wc_rendered)
+        else:
+            args.world_cup_output.parent.mkdir(parents=True, exist_ok=True)
+            args.world_cup_output.write_text(wc_rendered, encoding="utf-8")
+            logger.info(
+                "Wrote World Cup digest (%d news, %d podcasts) to %s",
+                len(wc_news),
+                len(wc_pods),
+                args.world_cup_output,
+            )
+
     return 0
 
 
