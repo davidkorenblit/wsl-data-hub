@@ -63,7 +63,10 @@ lang: he
         </div>
         <p id="user-badge" class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5"></p>
       </div>
-      <div class="flex items-center gap-2">
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="toggle-traffic-btn" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white transition-colors">
+          📊 תנועה באתר
+        </button>
         <button id="toggle-writer-btn" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white transition-colors">
           📝 פתח עורך טור
         </button>
@@ -96,6 +99,34 @@ lang: he
       <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl p-4">
         <div id="kpi-avg-label" class="text-xs text-neutral-500 dark:text-neutral-400">ממוצע דירוג</div>
         <div id="kpi-avg" class="text-2xl font-mono font-bold mt-1 text-neutral-900 dark:text-white">-</div>
+      </div>
+    </div>
+
+    <!-- SITE TRAFFIC / UMAMI ANALYTICS PANEL -->
+    <div id="traffic-panel" class="hidden bg-white dark:bg-[#121215] border border-indigo-500/40 rounded-xl p-4 space-y-3 shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-neutral-200 dark:border-neutral-800">
+        <div class="flex items-center gap-2">
+          <span class="text-sm font-bold text-neutral-900 dark:text-white">📊 תנועה ומבקרים באתר (Umami Live)</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button id="toggle-self-ignore-btn" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors">
+            החרג את הכניסות שלי
+          </button>
+          <button id="reload-traffic-btn" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors">
+            רענן
+          </button>
+          <a href="https://cloud.umami.is/share/p0fivqyxgWHtQtWH" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 text-xs rounded-md bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 border border-indigo-500/30 hover:bg-indigo-500/25 transition-colors">
+            פתח בחלון חדש ↗
+          </a>
+        </div>
+      </div>
+      <div class="w-full rounded-lg overflow-hidden border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-[#09090B]">
+        <iframe
+          id="umami-iframe"
+          data-src="https://cloud.umami.is/share/p0fivqyxgWHtQtWH"
+          class="w-full h-[760px] border-0"
+          loading="lazy"
+          title="WSL Data Hub — Umami Analytics"></iframe>
       </div>
     </div>
 
@@ -2011,6 +2042,46 @@ lang: he
   document.getElementById("toggle-writer-btn").addEventListener("click", () => {
     const hidden = writerPanel.classList.toggle("hidden");
     document.getElementById("toggle-writer-btn").textContent = hidden ? "📝 פתח עורך טור" : "📝 סגור עורך טור";
+  });
+
+  // Site Traffic (Umami Analytics) Panel
+  const trafficPanel = document.getElementById("traffic-panel");
+  const toggleTrafficBtn = document.getElementById("toggle-traffic-btn");
+  const umamiIframe = document.getElementById("umami-iframe");
+  const reloadTrafficBtn = document.getElementById("reload-traffic-btn");
+  const toggleSelfIgnoreBtn = document.getElementById("toggle-self-ignore-btn");
+
+  function syncSelfIgnoreBtn() {
+    if (!toggleSelfIgnoreBtn) return;
+    const disabled = localStorage.getItem("umami.disabled") === "1";
+    toggleSelfIgnoreBtn.textContent = disabled ? "✓ הכניסות שלי מוחרגות" : "החרג את הכניסות שלי";
+    toggleSelfIgnoreBtn.classList.toggle("text-emerald-600", disabled);
+    toggleSelfIgnoreBtn.classList.toggle("dark:text-emerald-400", disabled);
+    toggleSelfIgnoreBtn.classList.toggle("border-emerald-500/40", disabled);
+  }
+  syncSelfIgnoreBtn();
+
+  toggleTrafficBtn?.addEventListener("click", () => {
+    const hidden = trafficPanel.classList.toggle("hidden");
+    toggleTrafficBtn.textContent = hidden ? "📊 תנועה באתר" : "📊 סגור תנועה";
+    if (!hidden && umamiIframe && !umamiIframe.src) {
+      umamiIframe.src = umamiIframe.dataset.src;
+    }
+  });
+
+  reloadTrafficBtn?.addEventListener("click", () => {
+    if (umamiIframe) {
+      umamiIframe.src = umamiIframe.dataset.src;
+    }
+  });
+
+  toggleSelfIgnoreBtn?.addEventListener("click", () => {
+    if (localStorage.getItem("umami.disabled") === "1") {
+      localStorage.removeItem("umami.disabled");
+    } else {
+      localStorage.setItem("umami.disabled", "1");
+    }
+    syncSelfIgnoreBtn();
   });
 
   [writerTitle, writerRound, writerEditor].forEach(el => {
