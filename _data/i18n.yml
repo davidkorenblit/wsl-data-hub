@@ -4,6 +4,7 @@ he:
   nav:
     league_table: "טבלת הליגה"
     weekly: "הטור השבועי"
+    world_cup: "מונדיאל 2027"
     methodology: "מתודולוגיה"
     metrics: "מדדים"
     about: "אודות"
@@ -38,6 +39,7 @@ en:
   nav:
     league_table: "League Table"
     weekly: "Weekly Column"
+    world_cup: "World Cup 2027"
     methodology: "Methodology"
     metrics: "Metrics"
     about: "About"

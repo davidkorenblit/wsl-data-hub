@@ -316,3 +316,5 @@ alt_url: /en/
     </a>
   </div>
 </div>
+
+{% include world_cup_banner.html %}

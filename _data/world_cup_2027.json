@@ -1,0 +1,215 @@
+{
+  "tournament": {
+    "name_he": "גביע העולם לנשים ברזיל 2027",
+    "name_en": "FIFA Women's World Cup Brazil 2027",
+    "kickoff_iso": "2027-06-24T19:00:00Z",
+    "dates_he": "24 ביוני – 25 ביולי 2027",
+    "dates_en": "June 24 – July 25, 2027",
+    "opening_he": "ברזיל נגד ניו זילנד · המרקאנה, ריו דה ז'ניירו",
+    "opening_en": "Brazil vs. New Zealand · Estádio do Maracanã, Rio de Janeiro"
+  },
+  "stars": [
+    {
+      "id": "marta",
+      "name_he": "מרתה",
+      "name_en": "Marta",
+      "country_he": "ברזיל",
+      "country_en": "Brazil",
+      "flag": "🇧🇷",
+      "group": "A",
+      "image": "/assets/images/world_cup/marta.jpg"
+    },
+    {
+      "id": "lucy_bronze",
+      "name_he": "לוסי ברונז",
+      "name_en": "Lucy Bronze",
+      "country_he": "אנגליה",
+      "country_en": "England",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "group": "B",
+      "image": "/assets/images/world_cup/lucy_bronze.jpg"
+    },
+    {
+      "id": "alexia_putellas",
+      "name_he": "אלכסיה פוטייאס",
+      "name_en": "Alexia Putellas",
+      "country_he": "ספרד",
+      "country_en": "Spain",
+      "flag": "🇪🇸",
+      "group": "C",
+      "image": "/assets/images/world_cup/alexia_putellas.jpg"
+    },
+    {
+      "id": "sam_kerr",
+      "name_he": "סם קאר",
+      "name_en": "Sam Kerr",
+      "country_he": "אוסטרליה",
+      "country_en": "Australia",
+      "flag": "🇦🇺",
+      "group": "C",
+      "image": "/assets/images/world_cup/sam_kerr.jpg"
+    },
+    {
+      "id": "maika_hamano",
+      "name_he": "מייקה המנו",
+      "name_en": "Maika Hamano",
+      "country_he": "יפן",
+      "country_en": "Japan",
+      "flag": "🇯🇵",
+      "group": "G",
+      "image": "/assets/images/world_cup/maika_hamano.jpg"
+    },
+    {
+      "id": "trinity_rodman",
+      "name_he": "טריניטי רודמן",
+      "name_en": "Trinity Rodman",
+      "country_he": "ארה\"ב",
+      "country_en": "USA",
+      "flag": "🇺🇸",
+      "group": "H",
+      "image": "/assets/images/world_cup/trinity_rodman.jpg"
+    }
+  ],
+  "groups": [
+    {
+      "id": "A",
+      "name_he": "בית א'",
+      "name_en": "Group A",
+      "teams": [
+        { "code": "BRA", "name_he": "ברזיל", "name_en": "Brazil", "flag": "🇧🇷", "note_he": "מארחת", "note_en": "Hosts" },
+        { "code": "NZL", "name_he": "ניו זילנד", "name_en": "New Zealand", "flag": "🇳🇿" },
+        { "code": "PRK", "name_he": "צפון קוריאה", "name_en": "DPR Korea", "flag": "🇰🇵" },
+        { "code": "PO1", "name_he": "מנצחת פלייאוף 1 (אוסטריה / אל סלבדור)", "name_en": "Play-off Path 1 (Austria / El Salvador)", "flag": "🏳️" }
+      ]
+    },
+    {
+      "id": "B",
+      "name_he": "בית ב'",
+      "name_en": "Group B",
+      "teams": [
+        { "code": "ENG", "name_he": "אנגליה", "name_en": "England", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿" },
+        { "code": "MAR", "name_he": "מרוקו", "name_en": "Morocco", "flag": "🇲🇦" },
+        { "code": "COL", "name_he": "קולומביה", "name_en": "Colombia", "flag": "🇨🇴" },
+        { "code": "DEN", "name_he": "דנמרק", "name_en": "Denmark", "flag": "🇩🇰" }
+      ]
+    },
+    {
+      "id": "C",
+      "name_he": "בית ג'",
+      "name_en": "Group C",
+      "teams": [
+        { "code": "ESP", "name_he": "ספרד", "name_en": "Spain", "flag": "🇪🇸", "note_he": "אלופת העולם", "note_en": "Holders" },
+        { "code": "AUS", "name_he": "אוסטרליה", "name_en": "Australia", "flag": "🇦🇺" },
+        { "code": "MWI", "name_he": "מלאווי", "name_en": "Malawi", "flag": "🇲🇼", "note_he": "בכורה", "note_en": "Debut" },
+        { "code": "ARG", "name_he": "ארגנטינה", "name_en": "Argentina", "flag": "🇦🇷" }
+      ]
+    },
+    {
+      "id": "D",
+      "name_he": "בית ד'",
+      "name_en": "Group D",
+      "teams": [
+        { "code": "CAN", "name_he": "קנדה", "name_en": "Canada", "flag": "🇨🇦" },
+        { "code": "CHN", "name_he": "סין", "name_en": "China PR", "flag": "🇨🇳" },
+        { "code": "ITA", "name_he": "איטליה", "name_en": "Italy", "flag": "🇮🇹" },
+        { "code": "PO2", "name_he": "מנצחת פלייאוף 2 (ונצואלה / דרא\"פ)", "name_en": "Play-off Path 2 (Venezuela / South Africa)", "flag": "🏳️" }
+      ]
+    },
+    {
+      "id": "E",
+      "name_he": "בית ה'",
+      "name_en": "Group E",
+      "teams": [
+        { "code": "GER", "name_he": "גרמניה", "name_en": "Germany", "flag": "🇩🇪" },
+        { "code": "PO3", "name_he": "מנצחת פלייאוף 3 (האיטי / גאנה)", "name_en": "Play-off Path 3 (Haiti / Ghana)", "flag": "🏳️" },
+        { "code": "KOR", "name_he": "דרום קוריאה", "name_en": "Korea Republic", "flag": "🇰🇷" },
+        { "code": "NOR", "name_he": "נורווגיה", "name_en": "Norway", "flag": "🇳🇴" }
+      ]
+    },
+    {
+      "id": "F",
+      "name_he": "בית ו'",
+      "name_en": "Group F",
+      "teams": [
+        { "code": "FRA", "name_he": "צרפת", "name_en": "France", "flag": "🇫🇷" },
+        { "code": "ISL", "name_he": "איסלנד", "name_en": "Iceland", "flag": "🇮🇸" },
+        { "code": "CMR", "name_he": "קמרון", "name_en": "Cameroon", "flag": "🇨🇲" },
+        { "code": "JAM", "name_he": "ג'מייקה", "name_en": "Jamaica", "flag": "🇯🇲" }
+      ]
+    },
+    {
+      "id": "G",
+      "name_he": "בית ז'",
+      "name_en": "Group G",
+      "teams": [
+        { "code": "JPN", "name_he": "יפן", "name_en": "Japan", "flag": "🇯🇵" },
+        { "code": "MEX", "name_he": "מקסיקו", "name_en": "Mexico", "flag": "🇲🇽" },
+        { "code": "NED", "name_he": "הולנד", "name_en": "Netherlands", "flag": "🇳🇱" },
+        { "code": "ALG", "name_he": "אלג'יריה", "name_en": "Algeria", "flag": "🇩🇿" }
+      ]
+    },
+    {
+      "id": "H",
+      "name_he": "בית ח'",
+      "name_en": "Group H",
+      "teams": [
+        { "code": "USA", "name_he": "ארצות הברית", "name_en": "United States", "flag": "🇺🇸" },
+        { "code": "PHI", "name_he": "פיליפינים", "name_en": "Philippines", "flag": "🇵🇭" },
+        { "code": "IRL", "name_he": "אירלנד", "name_en": "Republic of Ireland", "flag": "🇮🇪" },
+        { "code": "SWE", "name_he": "שוודיה", "name_en": "Sweden", "flag": "🇸🇪" }
+      ]
+    }
+  ],
+  "matches": [
+    { "group": "A", "md": 1, "date": "2027-06-24", "home_he": "ברזיל", "home_en": "Brazil", "home_flag": "🇧🇷", "away_he": "ניו זילנד", "away_en": "New Zealand", "away_flag": "🇳🇿", "venue_he": "המרקאנה, ריו דה ז'ניירו", "venue_en": "Estádio do Maracanã, Rio de Janeiro", "highlight": true },
+    { "group": "A", "md": 1, "date": "2027-06-25", "home_he": "צפון קוריאה", "home_en": "DPR Korea", "home_flag": "🇰🇵", "away_he": "פלייאוף 1", "away_en": "Play-off Path 1", "away_flag": "🏳️", "venue_he": "ארנה פונטה נובה, סלבדור", "venue_en": "Arena Fonte Nova, Salvador" },
+    { "group": "B", "md": 1, "date": "2027-06-25", "home_he": "אנגליה", "home_en": "England", "home_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "away_he": "מרוקו", "away_en": "Morocco", "away_flag": "🇲🇦", "venue_he": "נאו קימיקה ארנה, סאו פאולו", "venue_en": "Neo Química Arena, São Paulo" },
+    { "group": "B", "md": 1, "date": "2027-06-25", "home_he": "קולומביה", "home_en": "Colombia", "home_flag": "🇨🇴", "away_he": "דנמרק", "away_en": "Denmark", "away_flag": "🇩🇰", "venue_he": "אסטאדיו נסיונאל, ברזיליה", "venue_en": "Estádio Nacional, Brasília" },
+    { "group": "C", "md": 1, "date": "2027-06-26", "home_he": "ספרד", "home_en": "Spain", "home_flag": "🇪🇸", "away_he": "אוסטרליה", "away_en": "Australia", "away_flag": "🇦🇺", "venue_he": "מינייראו, בלו הוריזונטה", "venue_en": "Estádio Mineirão, Belo Horizonte", "highlight": true },
+    { "group": "C", "md": 1, "date": "2027-06-26", "home_he": "מלאווי", "home_en": "Malawi", "home_flag": "🇲🇼", "away_he": "ארגנטינה", "away_en": "Argentina", "away_flag": "🇦🇷", "venue_he": "ביירה-ריו, פורטו אלגרה", "venue_en": "Estádio Beira-Rio, Porto Alegre" },
+    { "group": "D", "md": 1, "date": "2027-06-26", "home_he": "איטליה", "home_en": "Italy", "home_flag": "🇮🇹", "away_he": "פלייאוף 2", "away_en": "Play-off Path 2", "away_flag": "🏳️", "venue_he": "ארנה קסטלאו, פורטלזה", "venue_en": "Arena Castelão, Fortaleza" },
+    { "group": "D", "md": 1, "date": "2027-06-27", "home_he": "קנדה", "home_en": "Canada", "home_flag": "🇨🇦", "away_he": "סין", "away_en": "China PR", "away_flag": "🇨🇳", "venue_he": "המרקאנה, ריו דה ז'ניירו", "venue_en": "Estádio do Maracanã, Rio de Janeiro" },
+    { "group": "E", "md": 1, "date": "2027-06-27", "home_he": "גרמניה", "home_en": "Germany", "home_flag": "🇩🇪", "away_he": "פלייאוף 3", "away_en": "Play-off Path 3", "away_flag": "🏳️", "venue_he": "ארנה פרנמבוקו, רסיפה", "venue_en": "Arena de Pernambuco, Recife" },
+    { "group": "E", "md": 1, "date": "2027-06-27", "home_he": "דרום קוריאה", "home_en": "Korea Republic", "home_flag": "🇰🇷", "away_he": "נורווגיה", "away_en": "Norway", "away_flag": "🇳🇴", "venue_he": "אסטאדיו נסיונאל, ברזיליה", "venue_en": "Estádio Nacional, Brasília" },
+    { "group": "F", "md": 1, "date": "2027-06-27", "home_he": "צרפת", "home_en": "France", "home_flag": "🇫🇷", "away_he": "איסלנד", "away_en": "Iceland", "away_flag": "🇮🇸", "venue_he": "ארנה פונטה נובה, סלבדור", "venue_en": "Arena Fonte Nova, Salvador" },
+    { "group": "F", "md": 1, "date": "2027-06-27", "home_he": "קמרון", "home_en": "Cameroon", "home_flag": "🇨🇲", "away_he": "ג'מייקה", "away_en": "Jamaica", "away_flag": "🇯🇲", "venue_he": "נאו קימיקה ארנה, סאו פאולו", "venue_en": "Neo Química Arena, São Paulo" },
+    { "group": "G", "md": 1, "date": "2027-06-28", "home_he": "יפן", "home_en": "Japan", "home_flag": "🇯🇵", "away_he": "מקסיקו", "away_en": "Mexico", "away_flag": "🇲🇽", "venue_he": "מינייראו, בלו הוריזונטה", "venue_en": "Estádio Mineirão, Belo Horizonte" },
+    { "group": "G", "md": 1, "date": "2027-06-28", "home_he": "הולנד", "home_en": "Netherlands", "home_flag": "🇳🇱", "away_he": "אלג'יריה", "away_en": "Algeria", "away_flag": "🇩🇿", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "H", "md": 1, "date": "2027-06-28", "home_he": "ארצות הברית", "home_en": "United States", "home_flag": "🇺🇸", "away_he": "פיליפינים", "away_en": "Philippines", "away_flag": "🇵🇭", "venue_he": "ביירה-ריו, פורטו אלגרה", "venue_en": "Estádio Beira-Rio, Porto Alegre" },
+    { "group": "H", "md": 1, "date": "2027-06-28", "home_he": "אירלנד", "home_en": "Republic of Ireland", "home_flag": "🇮🇪", "away_he": "שוודיה", "away_en": "Sweden", "away_flag": "🇸🇪", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+
+    { "group": "A", "md": 2, "date": "2027-06-29", "home_he": "פלייאוף 1", "home_en": "Play-off Path 1", "home_flag": "🏳️", "away_he": "ניו זילנד", "away_en": "New Zealand", "away_flag": "🇳🇿", "venue_he": "ארנה פרנמבוקו, רסיפה", "venue_en": "Arena de Pernambuco, Recife" },
+    { "group": "A", "md": 2, "date": "2027-06-29", "home_he": "ברזיל", "home_en": "Brazil", "home_flag": "🇧🇷", "away_he": "צפון קוריאה", "away_en": "DPR Korea", "away_flag": "🇰🇵", "venue_he": "נאו קימיקה ארנה, סאו פאולו", "venue_en": "Neo Química Arena, São Paulo" },
+    { "group": "B", "md": 2, "date": "2027-06-30", "home_he": "אנגליה", "home_en": "England", "home_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "away_he": "קולומביה", "away_en": "Colombia", "away_flag": "🇨🇴", "venue_he": "מינייראו, בלו הוריזונטה", "venue_en": "Estádio Mineirão, Belo Horizonte", "highlight": true },
+    { "group": "B", "md": 2, "date": "2027-06-30", "home_he": "דנמרק", "home_en": "Denmark", "home_flag": "🇩🇰", "away_he": "מרוקו", "away_en": "Morocco", "away_flag": "🇲🇦", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "C", "md": 2, "date": "2027-07-01", "home_he": "ארגנטינה", "home_en": "Argentina", "home_flag": "🇦🇷", "away_he": "אוסטרליה", "away_en": "Australia", "away_flag": "🇦🇺", "venue_he": "המרקאנה, ריו דה ז'ניירו", "venue_en": "Estádio do Maracanã, Rio de Janeiro" },
+    { "group": "C", "md": 2, "date": "2027-07-01", "home_he": "ספרד", "home_en": "Spain", "home_flag": "🇪🇸", "away_he": "מלאווי", "away_en": "Malawi", "away_flag": "🇲🇼", "venue_he": "אסטאדיו נסיונאל, ברזיליה", "venue_en": "Estádio Nacional, Brasília" },
+    { "group": "D", "md": 2, "date": "2027-07-01", "home_he": "קנדה", "home_en": "Canada", "home_flag": "🇨🇦", "away_he": "איטליה", "away_en": "Italy", "away_flag": "🇮🇹", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "D", "md": 2, "date": "2027-07-01", "home_he": "סין", "home_en": "China PR", "home_flag": "🇨🇳", "away_he": "פלייאוף 2", "away_en": "Play-off Path 2", "away_flag": "🏳️", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "E", "md": 2, "date": "2027-07-02", "home_he": "גרמניה", "home_en": "Germany", "home_flag": "🇩🇪", "away_he": "דרום קוריאה", "away_en": "Korea Republic", "away_flag": "🇰🇷", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "E", "md": 2, "date": "2027-07-02", "home_he": "נורווגיה", "home_en": "Norway", "home_flag": "🇳🇴", "away_he": "פלייאוף 3", "away_en": "Play-off Path 3", "away_flag": "🏳️", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "F", "md": 2, "date": "2027-07-03", "home_he": "צרפת", "home_en": "France", "home_flag": "🇫🇷", "away_he": "קמרון", "away_en": "Cameroon", "away_flag": "🇨🇲", "venue_he": "ביירה-ריו, פורטו אלגרה", "venue_en": "Estádio Beira-Rio, Porto Alegre" },
+    { "group": "F", "md": 2, "date": "2027-07-03", "home_he": "ג'מייקה", "home_en": "Jamaica", "home_flag": "🇯🇲", "away_he": "איסלנד", "away_en": "Iceland", "away_flag": "🇮🇸", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "G", "md": 2, "date": "2027-07-03", "home_he": "יפן", "home_en": "Japan", "home_flag": "🇯🇵", "away_he": "הולנד", "away_en": "Netherlands", "away_flag": "🇳🇱", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)", "highlight": true },
+    { "group": "G", "md": 2, "date": "2027-07-03", "home_he": "אלג'יריה", "home_en": "Algeria", "home_flag": "🇩🇿", "away_he": "מקסיקו", "away_en": "Mexico", "away_flag": "🇲🇽", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "H", "md": 2, "date": "2027-07-04", "home_he": "ארצות הברית", "home_en": "United States", "home_flag": "🇺🇸", "away_he": "אירלנד", "away_en": "Republic of Ireland", "away_flag": "🇮🇪", "venue_he": "נאו קימיקה ארנה, סאו פאולו", "venue_en": "Neo Química Arena, São Paulo" },
+    { "group": "H", "md": 2, "date": "2027-07-04", "home_he": "שוודיה", "home_en": "Sweden", "home_flag": "🇸🇪", "away_he": "פיליפינים", "away_en": "Philippines", "away_flag": "🇵🇭", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+
+    { "group": "A", "md": 3, "date": "2027-07-04", "home_he": "פלייאוף 1", "home_en": "Play-off Path 1", "home_flag": "🏳️", "away_he": "ברזיל", "away_en": "Brazil", "away_flag": "🇧🇷", "venue_he": "אסטאדיו נסיונאל, ברזיליה", "venue_en": "Estádio Nacional, Brasília" },
+    { "group": "A", "md": 3, "date": "2027-07-04", "home_he": "ניו זילנד", "home_en": "New Zealand", "home_flag": "🇳🇿", "away_he": "צפון קוריאה", "away_en": "DPR Korea", "away_flag": "🇰🇵", "venue_he": "ארנה פונטה נובה, סלבדור", "venue_en": "Arena Fonte Nova, Salvador" },
+    { "group": "B", "md": 3, "date": "2027-07-05", "home_he": "דנמרק", "home_en": "Denmark", "home_flag": "🇩🇰", "away_he": "אנגליה", "away_en": "England", "away_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "venue_he": "המרקאנה, ריו דה ז'ניירו", "venue_en": "Estádio do Maracanã, Rio de Janeiro" },
+    { "group": "B", "md": 3, "date": "2027-07-05", "home_he": "מרוקו", "home_en": "Morocco", "home_flag": "🇲🇦", "away_he": "קולומביה", "away_en": "Colombia", "away_flag": "🇨🇴", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "C", "md": 3, "date": "2027-07-05", "home_he": "אוסטרליה", "home_en": "Australia", "home_flag": "🇦🇺", "away_he": "מלאווי", "away_en": "Malawi", "away_flag": "🇲🇼", "venue_he": "ביירה-ריו, פורטו אלגרה", "venue_en": "Estádio Beira-Rio, Porto Alegre" },
+    { "group": "C", "md": 3, "date": "2027-07-05", "home_he": "ארגנטינה", "home_en": "Argentina", "home_flag": "🇦🇷", "away_he": "ספרד", "away_en": "Spain", "away_flag": "🇪🇸", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "D", "md": 3, "date": "2027-07-06", "home_he": "פלייאוף 2", "home_en": "Play-off Path 2", "home_flag": "🏳️", "away_he": "קנדה", "away_en": "Canada", "away_flag": "🇨🇦", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "D", "md": 3, "date": "2027-07-06", "home_he": "איטליה", "home_en": "Italy", "home_flag": "🇮🇹", "away_he": "סין", "away_en": "China PR", "away_flag": "🇨🇳", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "E", "md": 3, "date": "2027-07-07", "home_he": "נורווגיה", "home_en": "Norway", "home_flag": "🇳🇴", "away_he": "גרמניה", "away_en": "Germany", "away_flag": "🇩🇪", "venue_he": "ארנה פרנמבוקו, רסיפה", "venue_en": "Arena de Pernambuco, Recife", "highlight": true },
+    { "group": "E", "md": 3, "date": "2027-07-07", "home_he": "דרום קוריאה", "home_en": "Korea Republic", "home_flag": "🇰🇷", "away_he": "פלייאוף 3", "away_en": "Play-off Path 3", "away_flag": "🏳️", "venue_he": "אסטאדיו נסיונאל, ברזיליה", "venue_en": "Estádio Nacional, Brasília" },
+    { "group": "F", "md": 3, "date": "2027-07-07", "home_he": "ג'מייקה", "home_en": "Jamaica", "home_flag": "🇯🇲", "away_he": "צרפת", "away_en": "France", "away_flag": "🇫🇷", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "F", "md": 3, "date": "2027-07-07", "home_he": "איסלנד", "home_en": "Iceland", "home_flag": "🇮🇸", "away_he": "קמרון", "away_en": "Cameroon", "away_flag": "🇨🇲", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "G", "md": 3, "date": "2027-07-08", "home_he": "אלג'יריה", "home_en": "Algeria", "home_flag": "🇩🇿", "away_he": "יפן", "away_en": "Japan", "away_flag": "🇯🇵", "venue_he": "נאו קימיקה ארנה, סאו פאולו", "venue_en": "Neo Química Arena, São Paulo" },
+    { "group": "G", "md": 3, "date": "2027-07-08", "home_he": "מקסיקו", "home_en": "Mexico", "home_flag": "🇲🇽", "away_he": "הולנד", "away_en": "Netherlands", "away_flag": "🇳🇱", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" },
+    { "group": "H", "md": 3, "date": "2027-07-08", "home_he": "שוודיה", "home_en": "Sweden", "home_flag": "🇸🇪", "away_he": "ארצות הברית", "away_en": "United States", "away_flag": "🇺🇸", "venue_he": "אסטאדיו נסיונאל, ברזיליה", "venue_en": "Estádio Nacional, Brasília", "highlight": true },
+    { "group": "H", "md": 3, "date": "2027-07-08", "home_he": "פיליפינים", "home_en": "Philippines", "home_flag": "🇵🇭", "away_he": "אירלנד", "away_en": "Republic of Ireland", "away_flag": "🇮🇪", "venue_he": "ברזיל (אצטדיון יפורסם)", "venue_en": "Brazil (Venue TBC)" }
+  ]
+}

@@ -1,0 +1,309 @@
+{% assign is_en = false %}
+{% if page.lang == 'en' %}{% assign is_en = true %}{% endif %}
+{% assign wc = site.data.world_cup_2027 %}
+
+<div class="space-y-8" dir="{% if is_en %}ltr{% else %}rtl{% endif %}">
+
+  <!-- Hero + Live Countdown -->
+  <section class="relative overflow-hidden rounded-xl border border-emerald-500/30 bg-gradient-to-br from-[#071a14] via-[#0b1320] to-[#121215] text-white p-6 sm:p-8 shadow-lg">
+    <div class="absolute -top-24 -left-24 w-64 h-64 rounded-full bg-emerald-500/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -right-24 w-64 h-64 rounded-full bg-amber-400/15 blur-3xl pointer-events-none"></div>
+
+    <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+      <div class="space-y-2 max-w-xl">
+        <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-mono font-bold uppercase tracking-wider bg-amber-400/15 text-amber-300 border border-amber-400/30">
+          <span>🇧🇷</span>
+          <span>FIFA Women's World Cup 2027</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white">
+          {% if is_en %}{{ wc.tournament.name_en }}{% else %}{{ wc.tournament.name_he }}{% endif %}
+        </h1>
+        <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+          {% if is_en %}
+            {{ wc.tournament.dates_en }} · 32 teams, 8 groups, 8 Brazilian host cities. Opening match: {{ wc.tournament.opening_en }}.
+          {% else %}
+            {{ wc.tournament.dates_he }} · 32 נבחרות, 8 בתים, 8 ערים מארחות בברזיל. משחק הפתיחה: {{ wc.tournament.opening_he }}.
+          {% endif %}
+        </p>
+      </div>
+
+      <!-- Countdown Timer -->
+      <div class="shrink-0">
+        <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-300/90 mb-2 {% if is_en %}lg:text-right{% else %}lg:text-left{% endif %}">
+          {% if is_en %}Countdown to Kick-Off{% else %}הספירה לאחור לשריקת הפתיחה{% endif %}
+        </div>
+        <div class="grid grid-cols-4 gap-2 sm:gap-2.5 text-center" dir="ltr" data-wc-countdown="{{ wc.tournament.kickoff_iso }}">
+          <div class="rounded-lg bg-white/5 border border-white/10 px-3 py-2.5 min-w-[64px]">
+            <div class="text-xl sm:text-2xl font-mono font-bold tabular-nums text-amber-300" data-wc-days>--</div>
+            <div class="text-[10px] font-mono uppercase text-neutral-400 mt-0.5">{% if is_en %}Days{% else %}ימים{% endif %}</div>
+          </div>
+          <div class="rounded-lg bg-white/5 border border-white/10 px-3 py-2.5 min-w-[64px]">
+            <div class="text-xl sm:text-2xl font-mono font-bold tabular-nums text-white" data-wc-hours>--</div>
+            <div class="text-[10px] font-mono uppercase text-neutral-400 mt-0.5">{% if is_en %}Hours{% else %}שעות{% endif %}</div>
+          </div>
+          <div class="rounded-lg bg-white/5 border border-white/10 px-3 py-2.5 min-w-[64px]">
+            <div class="text-xl sm:text-2xl font-mono font-bold tabular-nums text-white" data-wc-minutes>--</div>
+            <div class="text-[10px] font-mono uppercase text-neutral-400 mt-0.5">{% if is_en %}Min{% else %}דקות{% endif %}</div>
+          </div>
+          <div class="rounded-lg bg-white/5 border border-white/10 px-3 py-2.5 min-w-[64px]">
+            <div class="text-xl sm:text-2xl font-mono font-bold tabular-nums text-emerald-400" data-wc-seconds>--</div>
+            <div class="text-[10px] font-mono uppercase text-neutral-400 mt-0.5">{% if is_en %}Sec{% else %}שניות{% endif %}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Groups Grid (A-H) -->
+  <section class="space-y-3">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <div>
+        <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-bold">
+          {% if is_en %}FINAL DRAW · 8 GROUPS{% else %}הגרלת שלב הבתים · 8 בתים{% endif %}
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 dark:text-white">
+          {% if is_en %}Tournament Groups{% else %}בתי הטורניר{% endif %}
+        </h2>
+      </div>
+      <p class="text-xs text-neutral-500 dark:text-neutral-400">
+        {% if is_en %}Click any group card to filter its matches below.{% else %}לחצו על בית כדי לסנן את המשחקים שלו למטה.{% endif %}
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+      {% for group in wc.groups %}
+      <button type="button" data-select-group="{{ group.id }}" class="wc-group-card text-start rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-[#121215] p-4 hover:border-emerald-500/60 hover:shadow-md transition-all">
+        <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-neutral-100 dark:border-neutral-800">
+          <span class="font-bold text-sm text-neutral-900 dark:text-white">
+            {% if is_en %}{{ group.name_en }}{% else %}{{ group.name_he }}{% endif %}
+          </span>
+          <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">
+            {{ group.id }}
+          </span>
+        </div>
+        <ul class="space-y-2">
+          {% for team in group.teams %}
+          <li class="flex items-center justify-between gap-2 text-xs sm:text-sm">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="text-base leading-none shrink-0">{{ team.flag }}</span>
+              <span class="font-medium text-neutral-800 dark:text-neutral-200 truncate">
+                {% if is_en %}{{ team.name_en }}{% else %}{{ team.name_he }}{% endif %}
+              </span>
+            </div>
+            {% if is_en and team.note_en %}
+            <span class="shrink-0 text-[10px] font-mono px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-700 dark:text-amber-300">{{ team.note_en }}</span>
+            {% elsif team.note_he %}
+            <span class="shrink-0 text-[10px] font-mono px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-700 dark:text-amber-300">{{ team.note_he }}</span>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </button>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- Fixtures Section -->
+  <section id="wc-fixtures" class="space-y-4">
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-bold">
+          {% if is_en %}GROUP STAGE SCHEDULE · 48 MATCHES{% else %}לוח משחקי שלב הבתים · 48 משחקים{% endif %}
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold text-neutral-900 dark:text-white">
+          {% if is_en %}Match Schedule{% else %}רשימת המשחקים{% endif %}
+        </h2>
+      </div>
+      <div id="wc-match-count" class="text-xs font-mono text-neutral-500 dark:text-neutral-400">
+        {% if is_en %}Showing 48 matches{% else %}מציג 48 משחקים{% endif %}
+      </div>
+    </div>
+
+    <!-- Filter Controls -->
+    <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-[#121215] p-3.5 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <!-- Group Filter Pills -->
+        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by group">
+          <button type="button" data-filter-group="ALL" class="wc-group-pill px-2.5 py-1 text-xs font-mono font-bold rounded-md bg-emerald-600 text-white transition-colors">
+            {% if is_en %}All Groups{% else %}כל הבתים{% endif %}
+          </button>
+          {% for group in wc.groups %}
+          <button type="button" data-filter-group="{{ group.id }}" class="wc-group-pill px-2.5 py-1 text-xs font-mono font-bold rounded-md border border-neutral-200 dark:border-neutral-700 text-neutral-600 dark:text-neutral-300 hover:border-emerald-500/60 transition-colors">
+            {{ group.id }}
+          </button>
+          {% endfor %}
+        </div>
+
+        <!-- Matchday Pills -->
+        <div class="flex items-center gap-1.5" role="group" aria-label="Filter by matchday">
+          <button type="button" data-filter-md="ALL" class="wc-md-pill px-2.5 py-1 text-xs font-mono font-semibold rounded-md bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 transition-colors">
+            {% if is_en %}All MDs{% else %}כל המחזורים{% endif %}
+          </button>
+          <button type="button" data-filter-md="1" class="wc-md-pill px-2.5 py-1 text-xs font-mono font-semibold rounded-md border border-neutral-200 dark:border-neutral-700 text-neutral-600 dark:text-neutral-300 hover:border-neutral-400 transition-colors">
+            {% if is_en %}MD 1{% else %}מחזור 1{% endif %}
+          </button>
+          <button type="button" data-filter-md="2" class="wc-md-pill px-2.5 py-1 text-xs font-mono font-semibold rounded-md border border-neutral-200 dark:border-neutral-700 text-neutral-600 dark:text-neutral-300 hover:border-neutral-400 transition-colors">
+            {% if is_en %}MD 2{% else %}מחזור 2{% endif %}
+          </button>
+          <button type="button" data-filter-md="3" class="wc-md-pill px-2.5 py-1 text-xs font-mono font-semibold rounded-md border border-neutral-200 dark:border-neutral-700 text-neutral-600 dark:text-neutral-300 hover:border-neutral-400 transition-colors">
+            {% if is_en %}MD 3{% else %}מחזור 3{% endif %}
+          </button>
+        </div>
+      </div>
+
+      <!-- Team Search -->
+      <div>
+        <input id="wc-team-search" type="search"
+          placeholder="{% if is_en %}Search team or city (e.g. England, Brazil, Japan, Maracanã)...{% else %}חיפוש נבחרת או עיר (למשל אנגליה, ברזיל, יפן, מרקאנה)...{% endif %}"
+          class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-neutral-200 dark:border-neutral-700 bg-neutral-50 dark:bg-[#09090B] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+      </div>
+    </div>
+
+    <!-- Matches List -->
+    <div id="wc-matches-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+      {% for m in wc.matches %}
+      {% assign search_blob = m.home_he | append: ' ' | append: m.home_en | append: ' ' | append: m.away_he | append: ' ' | append: m.away_en | append: ' ' | append: m.venue_he | append: ' ' | append: m.venue_en | downcase %}
+      <div class="wc-match-card rounded-xl border {% if m.highlight %}border-amber-400/50 dark:border-amber-400/30{% else %}border-neutral-200 dark:border-neutral-800{% endif %} bg-white dark:bg-[#121215] p-4 flex flex-col gap-2.5 hover:border-emerald-500/50 transition-colors"
+           data-group="{{ m.group }}" data-md="{{ m.md }}" data-search="{{ search_blob | escape }}">
+        <div class="flex items-center justify-between text-[11px] font-mono text-neutral-500 dark:text-neutral-400 pb-2 border-b border-neutral-100 dark:border-neutral-800/80">
+          <div class="flex items-center gap-2">
+            <span class="px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-bold">
+              {% if is_en %}Group {{ m.group }}{% else %}בית {{ m.group }}{% endif %}
+            </span>
+            <span>{% if is_en %}MD {{ m.md }}{% else %}מחזור {{ m.md }}{% endif %}</span>
+          </div>
+          <span dir="ltr" class="font-semibold text-neutral-700 dark:text-neutral-300">{{ m.date }}</span>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 py-1">
+          <div class="flex items-center gap-2 min-w-0 flex-1">
+            <span class="text-lg leading-none shrink-0">{{ m.home_flag }}</span>
+            <span class="text-sm font-bold text-neutral-900 dark:text-white truncate">
+              {% if is_en %}{{ m.home_en }}{% else %}{{ m.home_he }}{% endif %}
+            </span>
+          </div>
+          <span class="text-[11px] font-mono font-bold text-neutral-400 shrink-0 px-1.5">VS</span>
+          <div class="flex items-center justify-end gap-2 min-w-0 flex-1">
+            <span class="text-sm font-bold text-neutral-900 dark:text-white truncate text-end">
+              {% if is_en %}{{ m.away_en }}{% else %}{{ m.away_he }}{% endif %}
+            </span>
+            <span class="text-lg leading-none shrink-0">{{ m.away_flag }}</span>
+          </div>
+        </div>
+
+        <div class="text-[11px] text-neutral-500 dark:text-neutral-400 flex items-center gap-1.5">
+          <span>🏟️</span>
+          <span class="truncate">{% if is_en %}{{ m.venue_en }}{% else %}{{ m.venue_he }}{% endif %}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div id="wc-empty-state" class="hidden text-center py-8 text-sm text-neutral-500 dark:text-neutral-400 rounded-xl border border-dashed border-neutral-300 dark:border-neutral-800">
+      {% if is_en %}No matches found for this filter.{% else %}לא נמצאו משחקים התואמים לסינון.{% endif %}
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function() {
+  // Live Countdown Timer
+  function updateCountdowns() {
+    document.querySelectorAll('[data-wc-countdown]').forEach(function(el) {
+      const target = new Date(el.getAttribute('data-wc-countdown')).getTime();
+      const diff = Math.max(0, target - Date.now());
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+      const d = el.querySelector('[data-wc-days]');
+      const h = el.querySelector('[data-wc-hours]');
+      const m = el.querySelector('[data-wc-minutes]');
+      const s = el.querySelector('[data-wc-seconds]');
+      if (d) d.textContent = String(days);
+      if (h) h.textContent = String(hours).padStart(2, '0');
+      if (m) m.textContent = String(mins).padStart(2, '0');
+      if (s) s.textContent = String(secs).padStart(2, '0');
+    });
+  }
+  updateCountdowns();
+  setInterval(updateCountdowns, 1000);
+
+  // Fixture Filtering
+  let activeGroup = 'ALL';
+  let activeMd = 'ALL';
+  const isEn = {{ is_en | jsonify }};
+  const searchInput = document.getElementById('wc-team-search');
+  const cards = Array.from(document.querySelectorAll('.wc-match-card'));
+  const countEl = document.getElementById('wc-match-count');
+  const emptyEl = document.getElementById('wc-empty-state');
+  const groupPills = Array.from(document.querySelectorAll('.wc-group-pill'));
+  const mdPills = Array.from(document.querySelectorAll('.wc-md-pill'));
+  const groupCards = Array.from(document.querySelectorAll('.wc-group-card'));
+
+  function applyFilters() {
+    const q = (searchInput?.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(function(card) {
+      const okGroup = activeGroup === 'ALL' || card.dataset.group === activeGroup;
+      const okMd = activeMd === 'ALL' || card.dataset.md === activeMd;
+      const okQuery = !q || (card.dataset.search || '').includes(q);
+      const show = okGroup && okMd && okQuery;
+      card.classList.toggle('hidden', !show);
+      if (show) visible++;
+    });
+    if (countEl) {
+      countEl.textContent = isEn ? ('Showing ' + visible + ' matches') : ('מציג ' + visible + ' משחקים');
+    }
+    if (emptyEl) {
+      emptyEl.classList.toggle('hidden', visible > 0);
+    }
+  }
+
+  function setGroup(g) {
+    activeGroup = g;
+    groupPills.forEach(function(btn) {
+      const active = btn.dataset.filterGroup === g;
+      btn.classList.toggle('bg-emerald-600', active);
+      btn.classList.toggle('text-white', active);
+      btn.classList.toggle('border', !active);
+    });
+    groupCards.forEach(function(card) {
+      const active = card.dataset.selectGroup === g;
+      card.classList.toggle('ring-2', active);
+      card.classList.toggle('ring-emerald-500', active);
+    });
+    applyFilters();
+  }
+
+  groupPills.forEach(function(btn) {
+    btn.addEventListener('click', function() { setGroup(btn.dataset.filterGroup); });
+  });
+
+  groupCards.forEach(function(card) {
+    card.addEventListener('click', function() {
+      const g = card.dataset.selectGroup;
+      setGroup(activeGroup === g ? 'ALL' : g);
+      document.getElementById('wc-fixtures')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  mdPills.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      activeMd = btn.dataset.filterMd;
+      mdPills.forEach(function(b) {
+        const active = b.dataset.filterMd === activeMd;
+        b.classList.toggle('bg-neutral-900', active);
+        b.classList.toggle('dark:bg-white', active);
+        b.classList.toggle('text-white', active);
+        b.classList.toggle('dark:text-neutral-900', active);
+        b.classList.toggle('border', !active);
+      });
+      applyFilters();
+    });
+  });
+
+  searchInput?.addEventListener('input', applyFilters);
+})();
+</script>

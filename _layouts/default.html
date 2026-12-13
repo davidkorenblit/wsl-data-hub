@@ -131,12 +131,14 @@
             {% if current_lang == 'en' %}
             <a href="{{ '/en/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.league_table }}</a>
             <a href="{{ '/en/weekly/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.weekly }}</a>
+            <a href="{{ '/en/world-cup/' | relative_url }}" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors font-semibold">{{ i18n.nav.world_cup }}</a>
             <a href="{{ '/methodology/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.methodology }}</a>
             <a href="{{ '/metrics/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.metrics }}</a>
             <a href="{{ '/about/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.about }}</a>
             {% else %}
             <a href="{{ '/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.league_table }}</a>
             <a href="{{ '/weekly/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.weekly }}</a>
+            <a href="{{ '/world-cup/' | relative_url }}" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors font-semibold">{{ i18n.nav.world_cup }}</a>
             <a href="{{ '/methodology/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.methodology }}</a>
             <a href="{{ '/metrics/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.metrics }}</a>
             <a href="{{ '/about/' | relative_url }}" class="hover:text-neutral-950 dark:hover:text-white transition-colors">{{ i18n.nav.about }}</a>
