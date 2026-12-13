@@ -136,12 +136,15 @@ class ShotRecord(BaseModel):
 
 
 class PlayerHeatmapSummaryRecord(BaseModel):
-    """Schema contract for a player's seasonal spatial heatmap summary from FotMob playerData."""
+    """Schema contract for a player's spatial heatmap summary (latest-match delta or baseline)."""
     player_id: int = Field(..., description="Unique FotMob player identifier")
     player_name: str = Field(..., description="Player display name")
     team_id: Optional[int] = Field(None, description="Team unique identifier")
     team_name: Optional[str] = Field(None, description="Team display name")
     season: str = Field(..., description="Season slug, e.g. 2026/2027")
+    round: Optional[int] = Field(None, description="Latest finished matchweek round number")
+    match_id: Optional[int] = Field(None, description="Match ID for the latest-match delta")
+    is_delta: bool = Field(False, description="True if computed as single-match delta vs prior snapshot")
     touch_points: int = Field(0, ge=0, description="Total heatmap coordinate points")
     avg_x: Optional[float] = Field(None, description="Mean pitch X coordinate (0-105)")
     avg_y: Optional[float] = Field(None, description="Mean pitch Y coordinate (0-68)")

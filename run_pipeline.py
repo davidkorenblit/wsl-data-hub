@@ -45,7 +45,6 @@ def main():
         run_player_heatmaps_ingest(
             season="2026/2027",
             upload_lake=True,
-            min_minutes=90,
             sleep_sec=0.55,
             df_player_stats=df_ps,
         )
