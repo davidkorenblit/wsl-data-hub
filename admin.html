@@ -195,6 +195,9 @@ lang: he
           <button data-tab="spotlights" class="tab-btn px-3 py-1.5 text-xs font-semibold rounded-md text-amber-700 dark:text-amber-300/90 hover:text-amber-900 dark:hover:text-amber-200">
             ✦ טורים מיוחדים
           </button>
+          <button data-tab="mw12" class="tab-btn px-3 py-1.5 text-xs font-semibold rounded-md text-emerald-700 dark:text-emerald-300 hover:text-emerald-900 dark:hover:text-emerald-200">
+            📰 מחזור 12 · טיוטה + BI
+          </button>
         </div>
 
         <!-- Aggregation Mode (Players / Scatter / Insights) -->
@@ -1242,6 +1245,122 @@ lang: he
       </div> <!-- /spotlight-view-carpenter -->
     </div>
 
+    <!-- MW12 COLUMN DRAFT & BI PANEL -->
+    <div id="mw12-panel" class="hidden space-y-6" dir="rtl">
+
+      <!-- 1. PLAYER OF THE WEEK GRAPHIC CARD -->
+      <div class="relative overflow-hidden rounded-2xl border border-rose-500/40 bg-gradient-to-l from-rose-950 via-[#151218] to-[#0c0d10] text-white shadow-lg">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 p-5 sm:p-6 items-center">
+          <div class="md:col-span-4 lg:col-span-3 flex flex-col items-center">
+            <div class="relative w-44 h-56 sm:w-48 sm:h-60 rounded-xl overflow-hidden border-2 border-rose-400/60 shadow-xl bg-neutral-900">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/76/IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3_%28cropped%29.jpg"
+                alt="Beata Olsson — Player of the Week MW12"
+                class="w-full h-full object-cover object-top"
+                loading="lazy" />
+              <div class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-rose-600 text-[10px] font-mono font-bold tracking-wide shadow">
+                9.9 FotMob
+              </div>
+            </div>
+            <div class="mt-2 text-[10px] text-neutral-300/80 text-center">
+              Photo: Jens Backeman, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">CC BY-SA 4.0</a>, via Wikimedia Commons
+            </div>
+          </div>
+          <div class="md:col-span-8 lg:col-span-9 space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-400/20 text-amber-300 border border-amber-400/40">⭐ שחקנית המחזור · MW12</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-rose-500/25 text-rose-200 border border-rose-400/40">NEW WSL RECORD</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-white/10 text-neutral-200">Birmingham 2–4 Liverpool</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">באטה אולסון (Beata Olsson) · ליברפול #11</h2>
+            <p class="text-sm text-neutral-200 leading-relaxed max-w-3xl">
+              <strong>4 שערים ב-16 דקות בלבד (29', 35', 44', 45')</strong> — ניפצה את השיא הקודם של בת'אני אינגלנד (31 דקות ב-2018 מול יאוביל טאון) והפכה לשחקנית הראשונה בתולדות ה-WSL שכובשת רביעייה במחצית אחת! הוחלפה כבר במחצית עבור מיה אנדרבי.
+            </p>
+            <div id="mw12-potw-kpis" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 pt-1"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. INTERACTIVE VISUAL DATA STRIP (4 BI CARDS) -->
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📊 רצועת BI אינטראקטיבית — מחזור 12 (נתונים מאומתים מ-mw12_analysis.json)</h3>
+          <span class="text-[11px] font-mono text-neutral-500">7 משחקים · 278 שורות שחקניות · 100% Verified DB + FotMob</span>
+        </div>
+        <div id="mw12-bi-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- 3. REFEREEING CORNER + ALL 13 EXTRACTED FRAMES GALLERY -->
+      <div class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl p-4 sm:p-5 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-neutral-200 dark:border-neutral-800">
+          <div>
+            <h3 class="text-base font-bold text-neutral-900 dark:text-white">🎬 גלריית 13 הפריימים המחולצים + פינת שיפוט MW12</h3>
+            <p class="text-xs text-neutral-500 mt-0.5">לחיצה על כל פריים פותחת תצוגה מוגדלת. כל הכיתובים והחותמות הזמניות לקוחים ישירות מ-<code>_data/mw12_media_manifest.json</code>.</p>
+          </div>
+          <span class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300">13 Frames Ready</span>
+        </div>
+
+        <!-- Dedicated Refereeing Corner -->
+        <div class="rounded-xl border border-amber-500/40 bg-amber-500/5 p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="text-sm font-bold text-amber-700 dark:text-amber-300">⚖️ פינת שיפוט MW12 — שלושת הרגעים השנויים במחלוקת</span>
+            </div>
+            <span class="text-[11px] font-mono text-amber-700/80 dark:text-amber-300/80">Offside · Goal-Line · 86' Penalty Shout</span>
+          </div>
+          <div id="mw12-ref-frames" class="grid grid-cols-1 md:grid-cols-3 gap-3"></div>
+        </div>
+
+        <!-- All 13 Frames Grouped by Match -->
+        <div id="mw12-frames-by-match" class="space-y-5"></div>
+      </div>
+
+      <!-- 4. FULL EDITABLE MW12 COLUMN DRAFT (READER + LIVE EDITOR) -->
+      <div class="bg-white dark:bg-[#121215] border border-emerald-500/40 rounded-xl p-4 sm:p-5 space-y-4 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-neutral-200 dark:border-neutral-800">
+          <div class="flex flex-wrap items-center gap-2">
+            <h3 class="text-base font-bold text-neutral-900 dark:text-white">✍️ טיוטת הטור המלאה — מחזור 12 (Reader + Live Editor)</h3>
+            <span id="mw12-word-count" class="text-[11px] font-mono px-2 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 text-neutral-500">0 מילים</span>
+            <span id="mw12-save-badge" class="text-[11px] text-emerald-600 dark:text-emerald-400 hidden">נשמר מקומית ✓</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button id="mw12-toggle-edit-btn" type="button" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white transition-colors">
+              ✏️ ערוך טקסט
+            </button>
+            <button id="mw12-copy-md-btn" type="button" class="px-3 py-1.5 text-xs font-medium rounded-lg border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors">
+              📋 העתק Markdown
+            </button>
+            <button id="mw12-download-md-btn" type="button" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 hover:opacity-90 transition-opacity">
+              💾 הורד .md
+            </button>
+            <button id="mw12-reset-draft-btn" type="button" class="px-2.5 py-1.5 text-xs rounded-lg text-neutral-500 hover:text-red-500 transition-colors" title="אפס לטיוטת המקור">
+              ↺ אפס
+            </button>
+          </div>
+        </div>
+
+        <textarea id="mw12-draft-editor" rows="22" dir="rtl"
+          class="hidden w-full p-4 text-sm leading-relaxed rounded-xl border border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-[#09090B] text-neutral-900 dark:text-white font-sans focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+
+        <div id="mw12-draft-preview" class="p-4 sm:p-6 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/70 dark:bg-[#0b0b0e] text-neutral-900 dark:text-neutral-100 space-y-4 leading-relaxed text-sm"></div>
+      </div>
+
+      <!-- LIGHTBOX MODAL FOR FRAMES -->
+      <div id="mw12-lightbox" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div class="relative max-w-5xl w-full bg-[#121215] border border-neutral-700 rounded-2xl overflow-hidden shadow-2xl">
+          <div class="flex items-center justify-between px-4 py-2.5 border-b border-neutral-800 text-xs text-neutral-200">
+            <span id="mw12-lightbox-title" class="font-semibold"></span>
+            <button id="mw12-lightbox-close" type="button" class="px-2.5 py-1 rounded-md bg-neutral-800 hover:bg-neutral-700 text-white font-semibold">✕ סגור</button>
+          </div>
+          <div class="p-3 bg-black flex justify-center">
+            <img id="mw12-lightbox-img" src="" alt="" class="max-h-[75vh] w-auto object-contain rounded-lg" />
+          </div>
+          <div id="mw12-lightbox-caption" class="px-4 py-3 text-xs text-neutral-300 border-t border-neutral-800"></div>
+        </div>
+      </div>
+
+    </div> <!-- /mw12-panel -->
+
     <!-- DATA TABLE (Players & Shots tabs) -->
     <div id="table-panel" class="bg-white dark:bg-[#121215] border border-neutral-200 dark:border-neutral-800 rounded-xl overflow-hidden">
       <div id="table-status" class="px-4 py-2 text-xs text-neutral-500 border-b border-neutral-200 dark:border-neutral-800">
@@ -1923,9 +2042,11 @@ lang: he
       });
       const isShots = activeTab === "shots";
       const isSpotlights = activeTab === "spotlights";
-      document.getElementById("agg-bar").classList.toggle("hidden", isShots || isSpotlights);
+      const isMw12 = activeTab === "mw12";
+      const isEditorial = isSpotlights || isMw12;
+      document.getElementById("agg-bar").classList.toggle("hidden", isShots || isEditorial);
       document.getElementById("preset-bar").classList.toggle("hidden", activeTab !== "players");
-      document.getElementById("filter-controls-grid").classList.toggle("hidden", isSpotlights);
+      document.getElementById("filter-controls-grid").classList.toggle("hidden", isEditorial);
       document.getElementById("min-minutes-wrap").classList.toggle("hidden", isShots);
       document.getElementById("action-metric-wrap").classList.toggle("hidden", isShots);
       document.getElementById("action-min-wrap").classList.toggle("hidden", isShots);
@@ -1935,9 +2056,12 @@ lang: he
       document.getElementById("scatter-panel").classList.toggle("hidden", activeTab !== "scatter");
       document.getElementById("insights-panel").classList.toggle("hidden", activeTab !== "insights");
       document.getElementById("spotlights-panel").classList.toggle("hidden", !isSpotlights);
-      document.getElementById("table-panel").classList.toggle("hidden", activeTab === "scatter" || activeTab === "insights" || isSpotlights);
+      document.getElementById("mw12-panel").classList.toggle("hidden", !isMw12);
+      document.getElementById("table-panel").classList.toggle("hidden", activeTab === "scatter" || activeTab === "insights" || isEditorial);
       if (isSpotlights) {
         renderSpotlights();
+      } else if (isMw12) {
+        renderMw12Tab();
       } else {
         render();
       }
@@ -3821,6 +3945,660 @@ lang: he
     const btn = document.getElementById("copy-ec-wide-md");
     btn.textContent = "הועתק! ✓";
     setTimeout(() => btn.textContent = "📋 העתק Top-15 כ-Markdown", 1500);
+  });
+
+  // --- MW12 COLUMN DRAFT & BI STUDIO TAB ---
+  const MW12_ANALYSIS = {{ site.data.mw12_analysis | jsonify }};
+  const MW12_MEDIA = {{ site.data.mw12_media_manifest | jsonify }};
+  const MW12_DRAFT_STORAGE_KEY = "wsl_admin_mw12_draft_v1";
+  let mw12RenderedOnce = false;
+  let mw12EditMode = false;
+
+  const MW12_DEFAULT_DRAFT = [
+    "# סיכום מחזור 12 ב-WSL (2026/27): חללית של נאס\"א בצד ימין, מה נשתנה אצל ארסנל, ושיא היסטורי ב-16 דקות",
+    "",
+    "> **סטטוס טיוטה:** כל הנתונים מאומתים מול Supabase PostgreSQL וקובצי ה-FotMob הגולמיים ב-`_data/mw12_analysis.json`. כל 13 הפריימים מ-`_data/mw12_media_manifest.json` מוטמעים למטה.",
+    "",
+    "---",
+    "",
+    "בזמן שבמכבי תל אביב חוגגים 120 שנה, בליגת הנשים האנגלית (WSL) סיימנו את מחזור 12 עם תמונת מצב שהולכת ומתבהרת בצמרת — אבל עם לא מעט דרמה, שאלות טקטיות ורגעי שיפוט שידברו עליהם עוד שבועיים.",
+    "",
+    "צ'לסי עדיין בלתי מנוצחת עם **30 נקודות** (9 ניצחונות, 3 תוצאות תיקו, מאזן שערים מפלצתי של **34–6**), ופותחת פער של 4 נקודות ממנצ'סטר סיטי השנייה (**26 נקודות**). מאחוריהן לונדון סיטי ליונסס וטוטנהאם צמודות עם **23 נקודות** כל אחת, מנצ'סטר יונייטד חמישית עם **22**, וארסנל מתאוששת במקום השישי עם **18 נקודות**.",
+    "",
+    "---",
+    "",
+    "## ⭐ שחקנית המחזור (Player of the Week): באטה אולסון (ליברפול)",
+    "",
+    "![Beata Olsson — Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/7/76/IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3_%28cropped%29.jpg)",
+    "*Photo: Jens Backeman, CC BY-SA 4.0, via Wikimedia Commons*",
+    "",
+    "לפני שנצלול למשחקי הצמרת, אי אפשר שלא לעצור ולהריע למה ש**באטה אולסון** עשתה בבירמינגהאם: **ארבעה שערים ב-16 דקות בלבד (29', 35', 44', 45')** — **שיא WSL חדש לכל הזמנים**! אולסון ניפצה את השיא הקודם של בת'אני אינגלנד (31 דקות, גם במדי ליברפול מול יאוביל טאון ב-2018), והפכה לשחקנית הראשונה בתולדות הליגה שכובשת רביעייה במחצית אחת.",
+    "",
+    "* **ציון FotMob:** **9.9** (ב-45 דקות בלבד — הוחלפה במחצית עבור מיה אנדרבי!)",
+    "* **יעילות קטלנית:** 6 בעיטות, 5 למסגרת, `1.78 xG`, `2.35 xGOT`",
+    "* **מבשלות הרביעייה:** פוקה נאגאנו (29'), קורנליה קאפוצ' (35', 45') ומארי וורד (44')",
+    "",
+    "---",
+    "",
+    "## 1. צ'לסי 5–1 לונדון סיטי ליונסס: החללית החדשה של נאס\"א בצד ימין, והשאלה בין מרי ארפס לאלנה לטה",
+    "",
+    "צ'לסי עלתה ב-`3-4-1-2` מול ה-`4-2-3-1` של לונדון סיטי, וזה פשוט לא היה כוחות. הבלוז שלטו ב-**59%** מהכדור, ייצרו **`3.57 xG`** (מתוכם `3.17` ממשחק פתוח) מול `0.99` בלבד של האורחות, רשמו **40 נגיעות ברחבת היריבה** (מול 15) ו-**8 מצבים גדולים** (מול 2).",
+    "",
+    "### אגף ימין כחללית החדשה של נאס\"א",
+    "אם היה צריך להגדיר את אגף ימין של צ'לסי במחצית הראשונה — זו פשוט **החללית החדשה של נאס\"א**. הנתונים מ-FotMob מאשרים את העין בצורה חד-משמעית:",
+    "* **אזורי ההתקפה של צ'לסי במחצית הראשונה:** **52% מצד ימין**, לעומת 27% משמאל ו-21% מהמרכז (ובמשחק כולו: **44% ימין**, 32% שמאל, 24% מרכז).",
+    "* **לוסי ברונז** (ציון **8.76**, 90 דק'): **2 בישולים** (דקות 5' ו-19'), 110 נגיעות, 3 יצירות מצבים, 2 מצבים גדולים, 7 מסירות לשליש האחרון ו-0 פעמים שעברו אותה בדריבל.",
+    "* **אלי קארפנטר** (ציון **8.42**, 90 דק'): שער בדקה ה-51 (בישול של קייטי מקייב), `0.66 xG`, `0.62 xA`, **9 נגיעות ברחבה** ו-11 חילוצי כדור.",
+    "* **קייטי מקייב** (ציון **8.29**, 79 דק'): בישול, `0.54 xA`, 3 יצירות מצבים — ו**אליסה תומפסון** (ציון **8.22**, 80 דק') שכבשה כבר בדקה ה-5 (`0.78 xG`, 3 יצירות מצבים) וממשיכה להוכיח רב-גוניות העונה (5 פתיחות בשמאל, 2 בימין, 2 במרכז ו-3 כניסות מהספסל).",
+    "",
+    "![פער מרכזי על סף הרחבה של LCL](/assets/images/mw12/chelsea_lcl_01_box_gap.jpg)",
+    "*דקה 02:10 בתקציר — פער מרכזי ענק על סף הרחבה של לונדון סיטי במהלך שהוביל לשער השלישי של צ'לסי (ויקה קפטיין, 19').*",
+    "",
+    "![לוסי ברונז פורצת מימין](/assets/images/mw12/chelsea_lcl_02_bronze_right.jpg)",
+    "*דקה 04:11 בתקציר — לוסי ברונז (#22) פורצת לשטח פנוי בצד ימין של הרחבה.*",
+    "",
+    "### האירוע השנוי במחלוקת של מאפי לאון והשער של פוטייאס",
+    "אחד הרגעים המדוברים במשחק הגיע במתפרצת של אליסה תומפסון, כשמאפי לאון רדפה אחריה בסיטואציית DOGSO (מניעת הזדמנות ודאית להבקעה) שזעקה לכרטיס אדום פוטנציאלי — אם כי בפועל לאון לא הורחקה בסטטיסטיקה הרשמית (0 כרטיסים אדומים במשחק; הוחלפה בדקה ה-60 עם ציון `6.19` ו-10 פעולות הגנה).",
+    "",
+    "![המרדף של מאפי לאון אחרי אליסה תומפסון](/assets/images/mw12/chelsea_lcl_03_leon_red.jpg)",
+    "*דקה 05:30 בתקציר — מאפי לאון במרדף אחרי אליסה תומפסון במתפרצת: אירוע ה-DOGSO הגבולי.*",
+    "",
+    "בצד השני, צ'לסי ספגה שער מצמק בדקה ה-74 מרגלי **אלכסיה פוטייאס** (בישול של ג'אנה פרננדס, `0.315 xG`, ציון `8.08`), שהקפיצה מעל **וירלה בורמן** (ציון `6.78`, לצד **נטלי ביורן** עם `6.66`) בזמן שלוסי ברונז נתפסה רחוק מדי באגף ימין. אגנס ביבר-ג'ונס חתמה בדקה ה-84 ל-5–1 מבישול של מאנאקה מאצוקובו.",
+    "",
+    "![השער של אלכסיה פוטייאס](/assets/images/mw12/chelsea_lcl_04_putellas_goal.jpg)",
+    "*דקה 06:43 בתקציר — אלכסיה פוטייאס כובשת מעל וירלה בורמן בזמן שלוסי ברונז (#22) מנותקת באגף ימין.*",
+    "",
+    "### אלנה לטה מול מרי ארפס — בחזרה לניתוח טרום העונה",
+    "המשחק הזה פתח מחדש את הדיון על עמדת השוערת בלונדון סיטי: **אלנה לטה** סיימה עם ציון `4.81` ושער עצמי אומלל בדקה ה-16 (2–0), והמיקום שלה במשחק הזה זכה לפירוק מקצועי מעמיק ב-BBC: `[קישור לסרטון BBC יוכנס ידנית]`.",
+    "",
+    "עוד לפני פתיחת העונה ניתחנו כאן בהרחבה את השדרוג בעמדת השוערת ואת ההשוואה בין **מרי ארפס** ל**לטה** — [לניתוח המלא של העברות לונדון סיטי (ארפס & מאפי)]({{ '/teams/london-city-lionesses/transfers-analysis/' | relative_url }}). ברגעי אמת ובמשחקים הגדולים, לניסיון של ארפס יש משקל עצום: כפפת הזהב של מונדיאל 2023 (3 רשתות נקיות ב-7 משחקים, 4 ספיגות ועצירת פנדל לג'ני הרמוסו בגמר) וזכייה ביורו 2022 עם אנגליה (4 רשתות נקיות ב-6 משחקים, 2 ספיגות בלבד). כשמנגד בצ'לסי עומדת **האנה המפטון**, הפער בשערים הקריטיים בלט במיוחד.",
+    "",
+    "---",
+    "",
+    "## 2. אברטון 1–4 ארסנל: מה נשתנה הלילה הזה? אברטון תפקדה כספוג",
+    "",
+    "**\"מה נשתנה הלילה הזה מכל הלילות?\"**",
+    "שבכל הלילות (מחזורים 1–11) ארסנל בועטת 20 פעמים למשחק ולא פוגעת בדלי — והלילה הזה, בהופעת הבכורה של המאמנת הזמנית **מליסה קלארק־ריד** (אחרי עזיבת רנה סלחרס), **אברטון תפקדה כספוג** וספגה רביעייה.",
+    "",
+    "| מדד (ארסנל) | מחזורים 1–11 | מחזור 12 מול אברטון |",
+    "|---|---:|---:|",
+    "| שערים | 11 (`1.00` למשחק) | **4** |",
+    "| xG (סכום בעיטות) | 20.30 (`1.85` למשחק) | **4.20** (`3.67` FotMob xG) |",
+    "| בעיטות | 221 (`20.1` למשחק) | **18** |",
+    "| **xG לבעיטה** | **`0.092`** | **`0.233`** (פי 2.5!) |",
+    "| **G - xG** | **`-9.30`** | **`-0.20`** |",
+    "| **שערים ממצבים נייחים** | **2 מ-54 בעיטות** (`6.66 xG`) | **3 מ-4 השערים** (5 בעיטות, `1.73 xG`) |",
+    "",
+    "* **קים ליטל** ניהלה את ההצגה עם **3 בישולים** (טיילור היינדס 11' מקרן מ-`0.021 xG` / `0.384 xGOT`, אלסיה רוסו 67' בנגיחה מקרן, וקייטלין פורד 69' במתפרצת). רוסו השלימה צמד (60' ממצב נייח, 67').",
+    "* **הגנת אברטון:** במחזורים 1–11 ספגה רק `1.00` שער למשחק (`1.29 xGA`), ובמחזור 12 התפרקה ל-4 ספיגות. השוערת **קורטני ברוסנאן** עדיין רשמה ציון **7.75** עם 5 עצירות, **עצירת פנדל** ו-`+0.56` שערים שנמנעו!",
+    "",
+    "![מסירת העומק של ליה וויליאמסון](/assets/images/mw12/arsenal_everton_01_leah_pass.jpg)",
+    "*דקה 01:26 בתקציר — ליה וויליאמסון עולה לקישור ושוברת את הקווים של אברטון.*",
+    "",
+    "![נבדל גבולי במשחק אברטון-ארסנל](/assets/images/mw12/arsenal_everton_02_offside.jpg)",
+    "*דקה 01:42 בתקציר — פסילת הנבדל הגבולית על קו ההגנה של אברטון.*",
+    "",
+    "![אירוע הפנדל על אלסיה רוסו](/assets/images/mw12/arsenal_everton_03_412.jpg)",
+    "*דקה 04:12 בתקציר — לייזל (#5 של אברטון) מפילה את אלסיה רוסו (#23) ברחבה.*",
+    "",
+    "![טענת נבדל ב-1-2](/assets/images/mw12/arsenal_everton_04_622.jpg)",
+    "*דקה 06:30 בתקציר — במצב של 1–2 (אחרי השער של היקארו קיטגאווה ב-65'), שחקניות ארסנל מרימות ידיים לנבדל.*",
+    "",
+    "---",
+    "",
+    "## 3. קריסטל פאלאס 2–2 מנצ'סטר סיטי: וואמזר רצה ורצה ורצה, האסגאווה דועכת, והמונטה קרלו שלא משקר",
+    "",
+    "מנצ'סטר סיטי החזיקה ב-**77%** מהכדור, בעטה 22 פעמים (`2.73 xG`) מול 15 בעיטות ו-`1.27 xG` של פאלאס — ובכל זאת איבדה עוד שתי נקודות קריטיות במאבק האליפות.",
+    "",
+    "לאורה בלינדקילדה העלתה את סיטי ל-1–0 (11', בישול של באני שואו), אבל השלישייה הקדמית הנהדרת של פאלאס — **אבי לארקין** (#19, צמד בדקות 40' ו-76'), **שאנון אובריין** (#27) ו**אנאבל בלנצ'ארד** (#17, בישול ב-76') — פשוט עקצה את סיטי שוב ושוב. באמצע הגיע השער השני של סיטי בדקה ה-65, כש**קרלוטה וואמזר** (#37) — **וואמזר רצה ורצה ורצה** לאורך כל הקו — דחקה פנימה ריבאונד מהמשקוף (`0.971 xG`) במהלך שנוי במחלוקת.",
+    "",
+    "![השער השני השנוי במחלוקת של מנצ'סטר סיטי](/assets/images/mw12/city_palace_01_second_goal.jpg)",
+    "*דקה 06:26 בתקציר — הכדור ניתז מהמשקוף לקו השער וקרלוטה וואמזר (#37) דוחקת פנימה.*",
+    "",
+    "![טענה לפנדל מאוחר על פוקה טסונודה](/assets/images/mw12/city_palace_02_late_penalty.jpg)",
+    "*דקה 08:15 בתקציר — דקה 86': פוקה טסונודה (#25 של קריסטל פאלאס) מוטחת לאוויר ברחבת סיטי בלי שריקה.*",
+    "",
+    "### שלוש נורות אזהרה בוהקות במנצ'סטר סיטי",
+    "* **הדעיכה של יואי האסגאווה:** מחזורים 1–6: ציון **`7.42`**, **`73.2` נגיעות**, `62.3` מסירות, 7 יצירות מצבים, `0.81 xA` ← מחזורים 7–12: ציון **`6.75`**, **`52.5` נגיעות**, `39.3` מסירות, 3 יצירות מצבים, `0.26 xA` (ומול פאלאס: 45 נגיעות, 0 יצירות מצבים). סאם קופי (`7.01`, 66 נגיעות, 13 מסירות לשליש האחרון) הוחלפה כבר ב-58' לטובת מארי פאולר.",
+    "* **תלות קיצונית בבאני שואו:** **`42.2%`** מכל ה-xG של סיטי העונה (`11.31` מתוך `26.80`), **`30.2%`** מהבעיטות (`62` מתוך `205`), 13 שערים + 2 בישולים (ציון `8.07`).",
+    "* **מונטה קרלו (10,000 הרצות) על LCL 1–2 סיטי (MW8):** כבר אז הכתובת הייתה על הקיר (`24` בעיטות / `3.47 xG` ל-LCL מול `7` בעיטות / `2.27 xG` לסיטי): **ניצחון LCL `63.0%` | תיקו `18.0%` | ניצחון סיטי `19.0%`** (`0.75 xPts` לסיטי מול `2.07` ל-LCL).",
+    "",
+    "---",
+    "",
+    "## 4. טוטנהאם 1–0 צ'רלטון: 52 כדורים ארוכים, טוקו קוגה, ומשוואת פלובה מול הולדט",
+    "",
+    "טוטנהאם עשתה את שלה עם שער מוקדם בדקה ה-3 של קירסטי הנסון (בישול ג'ולי בלאקסטאד), במה שכולו התחיל מהלחץ והתיקול של **ויקטוריה פלובה** במרכז השדה (62% החזקה, 19–5 בבעיטות, `1.62` מול `0.94 xG`).",
+    "",
+    "![התיקול של ויקטוריה פלובה בדרך לשער בדקה ה-3](/assets/images/mw12/spurs_charlton_01_pelova_tackle.jpg)",
+    "*דקה 00:22 בתקציר — הלחץ והתיקול של ויקטוריה פלובה במרכז המגרש שמציתים את המהלך לשער הניצחון.*",
+    "",
+    "* **52 כדורים ארוכים** מול צ'רלטון (25 מדויקים, 48.1%) — השני בגובהו העונה (אחרי 53 מול ברייטון ו-50 מול סיטי).",
+    "* **טוקו קוגה:** 90 דקות, ציון **`7.86`**, **93.1% דיוק מסירה** (54/58), 4 כדורים ארוכים (2 מדויקים) ו-9 פעולות הגנה (6 הרחקות, 2 תיקולים, יירוט).",
+    "* **הולדט מול פלובה (דיוק MW12 + עונתי):** במחזור 12 **אוליביה הולדט** נכנסה ב-65' במקום מתילדה וינברג (25 דק', `7.28`, 4 בעיטות, `0.31 xG`) ו**אוולינה סומאנן** החליפה את **ויקטוריה פלובה** ב-66' (66 דק', `7.14`, 3 תיקולים, `0.25 xA`).",
+    "",
+    "| שחקנית (26/27) | דקות | ציון | G/90 | A/90 | xG/90 | xA/90 | מצבים/90 | הגנה/90 |",
+    "|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+    "| **ויקטוריה פלובה** | 854 | **7.59** | 0.63 | **0.32** | 0.21 | **0.32** | **2.74** | **2.11** |",
+    "| **אוליביה הולדט** | 646 | 7.54 | **0.70** | 0.14 | **0.43** | 0.17 | 1.81 | 2.09 |",
+    "",
+    "---",
+    "",
+    "## 5. בירמינגהאם 2–4 ליברפול: ההתפרקות ההגנתית, קיארה קיטינג ואוסיאן אורטרה",
+    "",
+    "מעבר לשיא של **באטה אולסון**, הפריימים מהמשחק חושפים התפרקות הגנתית מוחלטת של בירמינגהאם במחצית הראשונה.",
+    "",
+    "![הקריסה ההגנתית של בירמינגהאם — אולסון חופשייה](/assets/images/mw12/liverpool_birm_01_defense.jpg)",
+    "*דקה 01:36 בתקציר — באטה אולסון נשארת חופשייה לחלוטין בלב הרחבה של בירמינגהאם.*",
+    "",
+    "![קו ההגנה של בירמינגהאם נחשף במעבר](/assets/images/mw12/liverpool_birm_02_defense_transition.jpg)",
+    "*דקה 04:43 בתקציר — דקה 45': קו ההגנה של בירמינגהאם נפרץ לגמרי בדרך לשער הרביעי של אולסון.*",
+    "",
+    "בירמינגהאם עוד צימקה מאוחר (אפה אפה 85', ליידהאמר 90+1'; `1.98` מול `2.89 xG`), אבל **קיארה קיטינג** בשער ליברפול סיימה עם ציון **`7.99`** (5 עצירות, `+0.85` שערים שנמנעו). **אוסיאן אורטרה** המשיכה לבלוט (`7.42`, 5 בעיטות, 3/4 דריבלים; עונתי: `7.96`, 7G, 2A, 38 יצירות מצבים).",
+    "",
+    "---",
+    "",
+    "## 6. מנצ'סטר יונייטד 1–1 ברייטון: מיה לה טיסייה נותנת ולוקחת",
+    "",
+    "משחק סגור ושקול (`1.46` מול `1.30 xG`, 14–13 בבעיטות, 43%–57% החזקה, 0 מצבים גדולים שיצרו שחקניות בשתי הקבוצות). **מיה לה טיסייה** העלתה את יונייטד ל-1–0 בדקה ה-35 — ובדקה ה-80 כבשה שער עצמי שהעניק לברייטון נקודת חוץ.",
+    "",
+    "---",
+    "",
+    "## 7. ווסטהאם 2–1 אסטון וילה: קלי גאגו גונבת את ההצגה",
+    "",
+    "אסטון וילה החזיקה יותר בכדור (62%, `1.08` מול `0.99 xG`, שער שוויון של אמלי ונגסגורד ב-59' מבישול לין ווילמס), אבל **קלי גאגו** הייתה קטלנית: **צמד** (28', 71' בישול ריקו אואקי) עם ציון **`8.91`** מ-`0.34 xG` בלבד (`1.19 xGOT`!). מאחור בלטה **אינס בלומו** (`8.11`, 85 נגיעות, 11 פעולות הגנה, 3 יצירות מצבים), וויוויאן אסיי מובילה את ווסטהאם עונתית עם 7 שערים (`6.65 xG`).",
+    "",
+    "---",
+    "",
+    "## ⚖️ פינת שיפוט MW12",
+    "1. **אברטון – ארסנל (`01:42`):** פסילת הנבדל הגבולית (`arsenal_everton_02_offside.jpg`), לצד הפנדל על רוסו (`04:12`) והנבדל ב-1–2 (`06:30`).",
+    "2. **פאלאס – מנצ'סטר סיטי (`06:26`):** השער השני של סיטי על קו השער (`city_palace_01_second_goal.jpg`).",
+    "3. **פאלאס – מנצ'סטר סיטי (`08:15`):** דקה 86' — **פוקה טסונודה** (#25) מוטחת ברחבת סיטי בלי פנדל (`city_palace_02_late_penalty.jpg`).",
+    "4. **בונוס — צ'לסי – LCL (`05:30`):** מרדף ה-DOGSO של מאפי לאון אחרי אליסה תומפסון (`chelsea_lcl_03_leon_red.jpg`)."
+  ].join("\n");
+
+  function openMw12Lightbox(src, title, caption) {
+    const lb = document.getElementById("mw12-lightbox");
+    if (!lb) return;
+    document.getElementById("mw12-lightbox-img").src = src;
+    document.getElementById("mw12-lightbox-img").alt = title || "";
+    document.getElementById("mw12-lightbox-title").textContent = title || "";
+    document.getElementById("mw12-lightbox-caption").textContent = caption || "";
+    lb.classList.remove("hidden");
+  }
+
+  function closeMw12Lightbox() {
+    const lb = document.getElementById("mw12-lightbox");
+    if (lb) lb.classList.add("hidden");
+  }
+
+  document.getElementById("mw12-lightbox-close")?.addEventListener("click", closeMw12Lightbox);
+  document.getElementById("mw12-lightbox")?.addEventListener("click", e => {
+    if (e.target && e.target.id === "mw12-lightbox") closeMw12Lightbox();
+  });
+
+  function renderMw12Markdown(md) {
+    const esc = s => String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+
+    function inlineFmt(str) {
+      let s = esc(str);
+      // Images: ![alt](url)
+      s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt, url) => {
+        const resolved = resolveAssetUrl(url.trim());
+        return `<figure class="my-3"><img src="${resolved}" alt="${alt}" loading="lazy" class="w-full max-w-2xl rounded-xl border border-neutral-200 dark:border-neutral-800 shadow-sm cursor-zoom-in mw12-inline-img" data-title="${alt}" /></figure>`;
+      });
+      // Links: [text](url) — handle Liquid relative_url nicely for preview
+      s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, text, url) => {
+        let cleanUrl = url.trim();
+        const liquidMatch = cleanUrl.match(/\{\{\s*'([^']+)'\s*\|\s*relative_url\s*\}\}/);
+        if (liquidMatch) cleanUrl = resolveAssetUrl(liquidMatch[1]);
+        else if (cleanUrl.startsWith("/")) cleanUrl = resolveAssetUrl(cleanUrl);
+        return `<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 underline hover:opacity-80 font-medium">${text}</a>`;
+      });
+      s = s.replace(/`([^`]+)`/g, '<code class="px-1.5 py-0.5 rounded bg-neutral-200/80 dark:bg-neutral-800 font-mono text-[12px]">$1</code>');
+      s = s.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-bold text-neutral-900 dark:text-white">$1</strong>');
+      s = s.replace(/\*([^*]+)\*/g, '<em class="italic text-neutral-600 dark:text-neutral-300">$1</em>');
+      return s;
+    }
+
+    const lines = String(md || "").split(/\r?\n/);
+    const out = [];
+    let i = 0;
+    while (i < lines.length) {
+      const line = lines[i];
+      if (!line.trim()) { i++; continue; }
+      if (/^---+$/.test(line.trim())) {
+        out.push('<hr class="border-neutral-200 dark:border-neutral-800 my-4" />');
+        i++; continue;
+      }
+      if (line.startsWith("### ")) {
+        out.push(`<h3 class="text-base font-bold text-neutral-900 dark:text-white mt-4">${inlineFmt(line.slice(4))}</h3>`);
+        i++; continue;
+      }
+      if (line.startsWith("## ")) {
+        out.push(`<h2 class="text-lg font-extrabold text-emerald-700 dark:text-emerald-400 mt-5 pb-1 border-b border-neutral-200 dark:border-neutral-800">${inlineFmt(line.slice(3))}</h2>`);
+        i++; continue;
+      }
+      if (line.startsWith("# ")) {
+        out.push(`<h1 class="text-xl font-black text-neutral-900 dark:text-white">${inlineFmt(line.slice(2))}</h1>`);
+        i++; continue;
+      }
+      if (line.startsWith("> ")) {
+        const bq = [];
+        while (i < lines.length && lines[i].startsWith("> ")) {
+          bq.push(inlineFmt(lines[i].slice(2)));
+          i++;
+        }
+        out.push(`<blockquote class="border-r-4 border-emerald-500 pr-3 py-1 bg-emerald-500/5 rounded-l-lg text-xs text-neutral-700 dark:text-neutral-300 space-y-1">${bq.join("<br/>")}</blockquote>`);
+        continue;
+      }
+      // Markdown table
+      if (line.trim().startsWith("|") && i + 1 < lines.length && /^\|[\s:|-]+\|$/.test(lines[i + 1].trim())) {
+        const headers = line.trim().slice(1, -1).split("|").map(c => c.trim());
+        i += 2;
+        const bodyRows = [];
+        while (i < lines.length && lines[i].trim().startsWith("|")) {
+          bodyRows.push(lines[i].trim().slice(1, -1).split("|").map(c => c.trim()));
+          i++;
+        }
+        const thead = headers.map(h => `<th class="px-3 py-2 text-right font-semibold">${inlineFmt(h)}</th>`).join("");
+        const tbody = bodyRows.map(r => `<tr class="border-t border-neutral-200 dark:border-neutral-800">${r.map(c => `<td class="px-3 py-1.5">${inlineFmt(c)}</td>`).join("")}</tr>`).join("");
+        out.push(`<div class="overflow-x-auto my-3 rounded-lg border border-neutral-200 dark:border-neutral-800"><table class="w-full text-xs border-collapse bg-white dark:bg-[#121215]"><thead class="bg-neutral-100 dark:bg-[#18181c]"><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table></div>`);
+        continue;
+      }
+      // Unordered list
+      if (/^[\*\-]\s+/.test(line)) {
+        const items = [];
+        while (i < lines.length && /^[\*\-]\s+/.test(lines[i])) {
+          items.push(`<li>${inlineFmt(lines[i].replace(/^[\*\-]\s+/, ""))}</li>`);
+          i++;
+        }
+        out.push(`<ul class="list-disc pr-5 space-y-1.5">${items.join("")}</ul>`);
+        continue;
+      }
+      // Ordered list
+      if (/^\d+\.\s+/.test(line)) {
+        const items = [];
+        while (i < lines.length && /^\d+\.\s+/.test(lines[i])) {
+          items.push(`<li>${inlineFmt(lines[i].replace(/^\d+\.\s+/, ""))}</li>`);
+          i++;
+        }
+        out.push(`<ol class="list-decimal pr-5 space-y-1.5">${items.join("")}</ol>`);
+        continue;
+      }
+      out.push(`<p>${inlineFmt(line)}</p>`);
+      i++;
+    }
+    return out.join("\n");
+  }
+
+  function updateMw12DraftUI(text, saveLocal) {
+    const editor = document.getElementById("mw12-draft-editor");
+    const preview = document.getElementById("mw12-draft-preview");
+    const wc = document.getElementById("mw12-word-count");
+    const badge = document.getElementById("mw12-save-badge");
+    if (editor && editor.value !== text) editor.value = text;
+    if (preview) {
+      preview.innerHTML = renderMw12Markdown(text);
+      preview.querySelectorAll(".mw12-inline-img").forEach(img => {
+        img.addEventListener("click", () => openMw12Lightbox(img.src, img.dataset.title || "MW12 Frame", img.dataset.title || ""));
+      });
+    }
+    if (wc) {
+      const words = (text || "").trim().split(/\s+/).filter(Boolean).length;
+      wc.textContent = `${words} מילים`;
+    }
+    if (saveLocal) {
+      try {
+        localStorage.setItem(MW12_DRAFT_STORAGE_KEY, text);
+        if (badge) {
+          badge.classList.remove("hidden");
+          clearTimeout(badge._t);
+          badge._t = setTimeout(() => badge.classList.add("hidden"), 1800);
+        }
+      } catch (_) {}
+    }
+  }
+
+  function renderMw12Tab() {
+    if (mw12RenderedOnce) return;
+    mw12RenderedOnce = true;
+
+    const d = MW12_ANALYSIS || {};
+    const m = MW12_MEDIA || {};
+
+    // 1. POTW KPIs
+    const potwEl = document.getElementById("mw12-potw-kpis");
+    const olsson = d.liverpool_vs_birmingham?.four_goal_scorer || {};
+    if (potwEl) {
+      const kpis = [
+        { label: "שערים / דקות", val: `4 ב-16'` },
+        { label: "דקות הכיבוש", val: (olsson.goal_minutes || [29,35,44,45]).map(x => `${x}'`).join(" · ") },
+        { label: "ציון FotMob", val: `${olsson.fotmob_rating ?? 9.9}` },
+        { label: "xG / xGOT", val: `${olsson.xg ?? 1.78} / ${olsson.xgot ?? 2.35}` },
+        { label: "דקות משחק", val: `${olsson.minutes_played ?? 45}' (הוחלפה במחצית)` }
+      ];
+      potwEl.innerHTML = kpis.map(k => `
+        <div class="rounded-xl bg-white/10 border border-white/10 px-3 py-2">
+          <div class="text-[10px] text-neutral-300">${k.label}</div>
+          <div class="text-sm font-mono font-bold text-white mt-0.5">${k.val}</div>
+        </div>
+      `).join("");
+    }
+
+    // 2. Interactive Visual Data Strip (4 BI Cards)
+    const biGrid = document.getElementById("mw12-bi-grid");
+    if (biGrid) {
+      // Card 1: Chelsea 5-1 LCL Attacking Zones
+      const az = d.chelsea_vs_lcl?.attacking_zones_fotmob || {};
+      const chTot = az.chelsea_total || { left: 32, center: 24, right: 44 };
+      const ch1H = az.chelsea_first_half || { left: 27, center: 21, right: 52 };
+      const chKey = d.chelsea_vs_lcl?.chelsea_key_players_mw12 || [];
+      const findCh = name => chKey.find(p => p.player_name === name) || {};
+      const bronze = findCh("Lucy Bronze");
+      const carp = findCh("Ellie Carpenter");
+      const mccabe = findCh("Katie McCabe");
+
+      const cardChelsea = `
+        <div class="bg-white dark:bg-[#121215] border border-blue-500/35 rounded-xl p-4 space-y-3.5 shadow-sm">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[11px] font-mono text-blue-600 dark:text-blue-400">Chelsea 5–1 LCL · Attacking Zones</div>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">🚀 אגף ימין כחללית של נאס"א</h4>
+            </div>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded-md bg-blue-500/15 text-blue-600 dark:text-blue-300 font-bold">52% ימין (1H)</span>
+          </div>
+          <div class="space-y-2.5 text-xs">
+            <div>
+              <div class="flex justify-between text-[11px] mb-1"><span class="font-semibold">מחצית ראשונה (1H)</span><span class="font-mono text-neutral-500">ימין ${ch1H.right}% · מרכז ${ch1H.center}% · שמאל ${ch1H.left}%</span></div>
+              <div class="flex h-5 w-full rounded-lg overflow-hidden font-mono text-[10px] font-bold text-white" dir="ltr">
+                <div style="width:${ch1H.left}%" class="bg-amber-500 flex items-center justify-center">L ${ch1H.left}%</div>
+                <div style="width:${ch1H.center}%" class="bg-neutral-500 flex items-center justify-center">C ${ch1H.center}%</div>
+                <div style="width:${ch1H.right}%" class="bg-blue-600 flex items-center justify-center">R ${ch1H.right}%</div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-[11px] mb-1"><span class="font-semibold">כל המשחק (FT)</span><span class="font-mono text-neutral-500">ימין ${chTot.right}% · מרכז ${chTot.center}% · שמאל ${chTot.left}%</span></div>
+              <div class="flex h-4 w-full rounded-lg overflow-hidden font-mono text-[10px] font-bold text-white" dir="ltr">
+                <div style="width:${chTot.left}%" class="bg-amber-500/80 flex items-center justify-center">L ${chTot.left}%</div>
+                <div style="width:${chTot.center}%" class="bg-neutral-500/80 flex items-center justify-center">C ${chTot.center}%</div>
+                <div style="width:${chTot.right}%" class="bg-blue-500 flex items-center justify-center">R ${chTot.right}%</div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-2 pt-1 text-center">
+            <div class="p-2 rounded-lg bg-blue-500/10 border border-blue-500/20">
+              <div class="text-[11px] font-bold text-neutral-900 dark:text-white">לוסי ברונז</div>
+              <div class="text-base font-mono font-extrabold text-blue-600 dark:text-blue-400">${bronze.fotmob_rating ?? 8.76}</div>
+              <div class="text-[10px] text-neutral-500">${bronze.assists ?? 2} בישולים · ${bronze.touches ?? 110} נגיעות</div>
+            </div>
+            <div class="p-2 rounded-lg bg-sky-500/10 border border-sky-500/20">
+              <div class="text-[11px] font-bold text-neutral-900 dark:text-white">אלי קארפנטר</div>
+              <div class="text-base font-mono font-extrabold text-sky-600 dark:text-sky-400">${carp.fotmob_rating ?? 8.42}</div>
+              <div class="text-[10px] text-neutral-500">1 שער · ${carp.touches_opp_box ?? 9} רחבה</div>
+            </div>
+            <div class="p-2 rounded-lg bg-amber-500/10 border border-amber-500/20">
+              <div class="text-[11px] font-bold text-neutral-900 dark:text-white">קייטי מקייב</div>
+              <div class="text-base font-mono font-extrabold text-amber-600 dark:text-amber-400">${mccabe.fotmob_rating ?? 8.29}</div>
+              <div class="text-[10px] text-neutral-500">1 בישול · ${mccabe.xa ?? 0.54} xA</div>
+            </div>
+          </div>
+        </div>`;
+
+      // Card 2: Arsenal MW1-11 vs MW12 Breakdown
+      const arsPre = d.arsenal_vs_everton?.arsenal_mw1_11 || {};
+      const ars12 = d.arsenal_vs_everton?.arsenal_mw12 || {};
+      const brosnan = d.arsenal_vs_everton?.everton_gk_brosnan_mw12 || {};
+
+      const cardArsenal = `
+        <div class="bg-white dark:bg-[#121215] border border-red-500/35 rounded-xl p-4 space-y-3.5 shadow-sm">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[11px] font-mono text-red-600 dark:text-red-400">Everton 1–4 Arsenal · Before &amp; After</div>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">🍷 מה נשתנה? מחזורים 1–11 מול מחזור 12</h4>
+            </div>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded-md bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-bold">3/4 מנייחים</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center">
+            <div class="p-2.5 rounded-lg bg-neutral-50 dark:bg-[#0b0b0e] border border-neutral-200 dark:border-neutral-800">
+              <div class="text-[10px] text-neutral-500">xG לבעיטה</div>
+              <div class="font-mono text-xs text-neutral-400 line-through">${Number(arsPre.xg_per_shot ?? 0.0918).toFixed(3)}</div>
+              <div class="font-mono text-base font-extrabold text-emerald-600 dark:text-emerald-400">${Number(ars12.xg_per_shot ?? 0.2331).toFixed(3)}</div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-neutral-50 dark:bg-[#0b0b0e] border border-neutral-200 dark:border-neutral-800">
+              <div class="text-[10px] text-neutral-500">G - xG</div>
+              <div class="font-mono text-xs text-red-500">${Number(arsPre.goals_minus_xg ?? -9.295).toFixed(2)}</div>
+              <div class="font-mono text-base font-extrabold text-emerald-600 dark:text-emerald-400">${Number(ars12.goals_minus_xg ?? -0.195).toFixed(2)}</div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-neutral-50 dark:bg-[#0b0b0e] border border-neutral-200 dark:border-neutral-800">
+              <div class="text-[10px] text-neutral-500">שערים מנייחים</div>
+              <div class="font-mono text-xs text-neutral-400">${arsPre.set_piece_goals ?? 2} מ-${arsPre.set_piece_shots ?? 54}</div>
+              <div class="font-mono text-base font-extrabold text-red-600 dark:text-red-400">${ars12.set_piece_goals ?? 3} / ${ars12.goals ?? 4}</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] bg-neutral-50 dark:bg-[#0b0b0e] rounded-lg px-3 py-2 border border-neutral-200 dark:border-neutral-800">
+            <span><strong>קים ליטל:</strong> 3 בישולים (היינדס 11', רוסו 67', פורד 69')</span>
+            <span class="font-mono text-neutral-500">ברוסנאן: ${brosnan["FotMob rating"] ?? 7.75} (עצרה פנדל!)</span>
+          </div>
+        </div>`;
+
+      // Card 3: Man City Crisis & Monte Carlo
+      const mc = d.man_city_vs_crystal_palace?.man_city_vs_lcl_monte_carlo || {};
+      const has1 = d.man_city_vs_crystal_palace?.hasegawa_trend?.mw1_6 || {};
+      const has2 = d.man_city_vs_crystal_palace?.hasegawa_trend?.mw7_12 || {};
+      const shaw = d.man_city_vs_crystal_palace?.bunny_shaw_share || {};
+      const lclW = Number(mc.lcl_win_pct ?? 63.02).toFixed(1);
+      const drw = Number(mc.draw_pct ?? 17.98).toFixed(1);
+      const cityW = Number(mc.man_city_win_pct ?? 19.0).toFixed(1);
+
+      const cardCity = `
+        <div class="bg-white dark:bg-[#121215] border border-sky-500/35 rounded-xl p-4 space-y-3.5 shadow-sm">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[11px] font-mono text-sky-600 dark:text-sky-400">Palace 2–2 Man City · Crisis &amp; Monte Carlo</div>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">📉 משבר סיטי: מונטה קרלו (MW8), האסגאווה ושואו</h4>
+            </div>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded-md bg-rose-500/15 text-rose-600 dark:text-rose-400 font-bold">10,000 הרצות</span>
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] mb-1">
+              <span class="font-semibold">מונטה קרלו: LCL 1–2 Man City (MW8)</span>
+              <span class="font-mono text-neutral-500">LCL ${lclW}% · תיקו ${drw}% · סיטי ${cityW}%</span>
+            </div>
+            <div class="flex h-5 w-full rounded-lg overflow-hidden font-mono text-[10px] font-bold text-white" dir="ltr">
+              <div style="width:${lclW}%" class="bg-indigo-600 flex items-center justify-center">LCL ${lclW}%</div>
+              <div style="width:${drw}%" class="bg-neutral-500 flex items-center justify-center">${drw}%</div>
+              <div style="width:${cityW}%" class="bg-sky-500 flex items-center justify-center">MCI ${cityW}%</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <div class="p-2.5 rounded-lg bg-neutral-50 dark:bg-[#0b0b0e] border border-neutral-200 dark:border-neutral-800">
+              <div class="text-[10px] text-neutral-500">יואי האסגאווה (MW1–6 → MW7–12)</div>
+              <div class="font-mono font-bold mt-0.5">
+                <span class="text-emerald-600 dark:text-emerald-400">${has1.avg_rating ?? 7.42}</span> → <span class="text-rose-500">${has2.avg_rating ?? 6.75}</span>
+              </div>
+              <div class="text-[10px] font-mono text-neutral-500">${has1.touches_per_match ?? 73.2} → ${has2.touches_per_match ?? 52.5} נגיעות/משחק</div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-neutral-50 dark:bg-[#0b0b0e] border border-neutral-200 dark:border-neutral-800">
+              <div class="text-[10px] text-neutral-500">תלות בבאני שואו (עונתי)</div>
+              <div class="font-mono text-base font-extrabold text-sky-600 dark:text-sky-400">${Number(shaw.shaw_xg_share_pct ?? 42.19).toFixed(1)}% מ-xG</div>
+              <div class="text-[10px] font-mono text-neutral-500">${shaw.shaw_goals ?? 13}G · ${shaw.shaw_shots ?? 62}/${shaw.team_shots ?? 205} בעיטות</div>
+            </div>
+          </div>
+        </div>`;
+
+      // Card 4: Spurs Long Balls + Holdt vs Pelova Mini-Table
+      const lbRounds = d.spurs_vs_charlton?.tottenham_long_balls_by_round || [];
+      const lb12 = lbRounds.find(r => r.matchweek_round === 12) || { team_long_balls_attempted: 52, team_accurate_long_balls: 25, team_long_ball_pct: 48.1 };
+      const hpSeason = d.spurs_vs_charlton?.holdt_vs_pelova_season || [];
+      const pelova = hpSeason.find(p => p.player_name === "Victoria Pelova") || {};
+      const holdt = hpSeason.find(p => p.player_name === "Olivia Holdt") || {};
+
+      const cardSpurs = `
+        <div class="bg-white dark:bg-[#121215] border border-emerald-500/35 rounded-xl p-4 space-y-3 shadow-sm">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[11px] font-mono text-emerald-600 dark:text-emerald-400">Spurs 1–0 Charlton · Direct Play &amp; Midfield</div>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">⚽ 52 כדורים ארוכים + פלובה מול הולדט (ל-90')</h4>
+            </div>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded-md bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-bold">${lb12.team_long_balls_attempted} Long Balls</span>
+          </div>
+          <div class="overflow-x-auto rounded-lg border border-neutral-200 dark:border-neutral-800">
+            <table class="w-full text-[11px] text-right border-collapse">
+              <thead class="bg-neutral-100 dark:bg-[#18181c] text-neutral-600 dark:text-neutral-300">
+                <tr>
+                  <th class="px-2.5 py-1.5">שחקנית</th>
+                  <th class="px-2 py-1.5 font-mono">דק'</th>
+                  <th class="px-2 py-1.5 font-mono">ציון</th>
+                  <th class="px-2 py-1.5 font-mono">G/90</th>
+                  <th class="px-2 py-1.5 font-mono">xG/90</th>
+                  <th class="px-2 py-1.5 font-mono">xA/90</th>
+                  <th class="px-2 py-1.5 font-mono">KP/90</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-neutral-200 dark:divide-neutral-800">
+                <tr>
+                  <td class="px-2.5 py-1.5 font-semibold">ויקטוריה פלובה</td>
+                  <td class="px-2 py-1.5 font-mono">${pelova.mins ?? 854}</td>
+                  <td class="px-2 py-1.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">${pelova.avg_rating ?? 7.59}</td>
+                  <td class="px-2 py-1.5 font-mono">${pelova.goals_per_90 ?? 0.63}</td>
+                  <td class="px-2 py-1.5 font-mono">${pelova.xg_per_90 ?? 0.21}</td>
+                  <td class="px-2 py-1.5 font-mono font-bold text-blue-600 dark:text-blue-400">${pelova.xa_per_90 ?? 0.32}</td>
+                  <td class="px-2 py-1.5 font-mono font-bold">${pelova.chances_created_per_90 ?? 2.74}</td>
+                </tr>
+                <tr>
+                  <td class="px-2.5 py-1.5 font-semibold">אוליביה הולדט</td>
+                  <td class="px-2 py-1.5 font-mono">${holdt.mins ?? 646}</td>
+                  <td class="px-2 py-1.5 font-mono">${holdt.avg_rating ?? 7.54}</td>
+                  <td class="px-2 py-1.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">${holdt.goals_per_90 ?? 0.70}</td>
+                  <td class="px-2 py-1.5 font-mono font-bold">${holdt.xg_per_90 ?? 0.43}</td>
+                  <td class="px-2 py-1.5 font-mono">${holdt.xa_per_90 ?? 0.17}</td>
+                  <td class="px-2 py-1.5 font-mono">${holdt.chances_created_per_90 ?? 1.81}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="text-[11px] text-neutral-500 bg-neutral-50 dark:bg-[#0b0b0e] rounded-lg px-2.5 py-1.5 border border-neutral-200 dark:border-neutral-800">
+            <strong>חילופי MW12:</strong> הולדט נכנסה ב-65' במקום וינברג; סומאנן החליפה את פלובה ב-66'. טוקו קוגה: ציון <strong>7.86</strong>, 93.1% מסירה.
+          </div>
+        </div>`;
+
+      biGrid.innerHTML = cardChelsea + cardArsenal + cardCity + cardSpurs;
+    }
+
+    // 3. Refereeing Corner + All 13 Extracted Frames
+    const allFrames = m.extracted_frames || [];
+    const refIds = ["arsenal_everton_02_offside", "city_palace_01_second_goal", "city_palace_02_late_penalty"];
+    const refContainer = document.getElementById("mw12-ref-frames");
+    if (refContainer) {
+      const refFrames = refIds.map(id => allFrames.find(f => f.id === id)).filter(Boolean);
+      refContainer.innerHTML = refFrames.map(f => {
+        const src = resolveAssetUrl(f.web_path);
+        return `
+          <div class="group rounded-xl overflow-hidden border border-amber-500/35 bg-white dark:bg-[#121215] shadow-sm cursor-pointer mw12-frame-card"
+               data-src="${src}" data-title="${f.match} (${f.timestamp})" data-caption="${f.caption_he}">
+            <div class="relative aspect-video bg-black overflow-hidden">
+              <img src="${src}" alt="${f.caption_he}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" />
+              <span class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-black/75 text-amber-300 font-mono text-[10px]">${f.timestamp}</span>
+            </div>
+            <div class="p-2.5 space-y-1">
+              <div class="text-[11px] font-bold text-amber-700 dark:text-amber-300">${f.match}</div>
+              <p class="text-[11px] text-neutral-600 dark:text-neutral-300 leading-snug">${f.caption_he}</p>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    const byMatchEl = document.getElementById("mw12-frames-by-match");
+    if (byMatchEl) {
+      const groups = new Map();
+      allFrames.forEach(f => {
+        if (!groups.has(f.match)) groups.set(f.match, []);
+        groups.get(f.match).push(f);
+      });
+      byMatchEl.innerHTML = Array.from(groups.entries()).map(([matchName, frames]) => `
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold text-neutral-800 dark:text-neutral-200">${matchName}</h4>
+            <span class="text-[11px] font-mono text-neutral-400">${frames.length} פריימים</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            ${frames.map(f => {
+              const src = resolveAssetUrl(f.web_path);
+              const isRef = refIds.includes(f.id);
+              return `
+                <div class="group rounded-xl overflow-hidden border ${isRef ? 'border-amber-500/40' : 'border-neutral-200 dark:border-neutral-800'} bg-neutral-50 dark:bg-[#0b0b0e] cursor-pointer mw12-frame-card"
+                     data-src="${src}" data-title="${f.match} (${f.timestamp})" data-caption="${f.caption_he}">
+                  <div class="relative aspect-video bg-black overflow-hidden">
+                    <img src="${src}" alt="${f.caption_he}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" />
+                    <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-black/75 text-white font-mono text-[10px]">${f.timestamp}</span>
+                    ${isRef ? '<span class="absolute top-1.5 right-1.5 px-1.5 py-0.5 rounded bg-amber-500 text-black font-bold text-[9px]">⚖️ שיפוט</span>' : ''}
+                  </div>
+                  <div class="p-2">
+                    <p class="text-[11px] text-neutral-700 dark:text-neutral-300 leading-snug">${f.caption_he}</p>
+                  </div>
+                </div>`;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll("#mw12-panel .mw12-frame-card").forEach(card => {
+      card.addEventListener("click", () => {
+        openMw12Lightbox(card.dataset.src, card.dataset.title, card.dataset.caption);
+      });
+    });
+
+    // 4. Load Editable Draft
+    let initialDraft = MW12_DEFAULT_DRAFT;
+    try {
+      const saved = localStorage.getItem(MW12_DRAFT_STORAGE_KEY);
+      if (saved && saved.trim().length > 20) initialDraft = saved;
+    } catch (_) {}
+    updateMw12DraftUI(initialDraft, false);
+  }
+
+  document.getElementById("mw12-toggle-edit-btn")?.addEventListener("click", () => {
+    mw12EditMode = !mw12EditMode;
+    const editor = document.getElementById("mw12-draft-editor");
+    const preview = document.getElementById("mw12-draft-preview");
+    const btn = document.getElementById("mw12-toggle-edit-btn");
+    editor.classList.toggle("hidden", !mw12EditMode);
+    preview.classList.toggle("hidden", mw12EditMode);
+    btn.textContent = mw12EditMode ? "👁️ חזרה לתצוגה מקדימה" : "✏️ ערוך טקסט";
+    if (!mw12EditMode) updateMw12DraftUI(editor.value, true);
+  });
+
+  document.getElementById("mw12-draft-editor")?.addEventListener("input", e => {
+    updateMw12DraftUI(e.target.value, true);
+  });
+
+  document.getElementById("mw12-copy-md-btn")?.addEventListener("click", async () => {
+    const text = document.getElementById("mw12-draft-editor")?.value || MW12_DEFAULT_DRAFT;
+    await navigator.clipboard.writeText(text);
+    const btn = document.getElementById("mw12-copy-md-btn");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק Markdown", 1500);
+  });
+
+  document.getElementById("mw12-download-md-btn")?.addEventListener("click", () => {
+    const text = document.getElementById("mw12-draft-editor")?.value || MW12_DEFAULT_DRAFT;
+    const blob = new Blob([text], { type: "text/markdown;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "mw12_column_draft.md";
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  document.getElementById("mw12-reset-draft-btn")?.addEventListener("click", () => {
+    if (!confirm("לאפס את טיוטת מחזור 12 לגרסת המקור?")) return;
+    try { localStorage.removeItem(MW12_DRAFT_STORAGE_KEY); } catch (_) {}
+    updateMw12DraftUI(MW12_DEFAULT_DRAFT, false);
   });
 
   loadDraftLocal();

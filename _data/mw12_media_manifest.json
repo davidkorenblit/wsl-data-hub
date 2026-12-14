@@ -1,0 +1,264 @@
+{
+  "matchweek": 12,
+  "season": "2026-27",
+  "generated_at": "2026-12-14",
+  "youtube_sources": {
+    "chelsea_vs_lcl": {
+      "title": "Massive Win for the Blues! | Chelsea v London City Lionesses | Barclays WSL 26/27",
+      "channel": "Barclays Women's Super League",
+      "url": "https://www.youtube.com/watch?v=egFtobC4sA8",
+      "duration_seconds": 530
+    },
+    "everton_vs_arsenal": {
+      "title": "Gunners Back to Winning Ways! | Everton v Arsenal | Barclays WSL 26/27",
+      "channel": "Barclays Women's Super League",
+      "url": "https://www.youtube.com/watch?v=LxFz6XPqEQ8",
+      "duration_seconds": 574
+    },
+    "spurs_vs_charlton": {
+      "title": "Early Winner for Spurs! | Tottenham Hotspur v Charlton Athletic | Barclays WSL 26/27",
+      "channel": "Barclays Women's Super League",
+      "url": "https://www.youtube.com/watch?v=A58oHNVv354",
+      "duration_seconds": 511
+    },
+    "palace_vs_city": {
+      "title": "Palace Stunner Frustrates the Citizens! | Crystal Palace v Manchester City | Barclays WSL 26/27",
+      "channel": "Barclays Women's Super League",
+      "url": "https://www.youtube.com/watch?v=aHsGkGKlwBE",
+      "duration_seconds": 537
+    },
+    "birmingham_vs_liverpool": {
+      "title": "Olsson Strikes FOUR IN 16 MINUTES 😱 | Birmingham City v Liverpool | Barclays WSL 26/27",
+      "channel": "Barclays Women's Super League",
+      "url": "https://www.youtube.com/watch?v=KSyxjjkCCkI",
+      "duration_seconds": 619
+    }
+  },
+  "extracted_frames": [
+    {
+      "id": "chelsea_lcl_01_box_gap",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/images/mw12/chelsea_lcl_01_box_gap.jpg",
+      "source_key": "chelsea_vs_lcl",
+      "timestamp": "02:10",
+      "timestamp_seconds": 130,
+      "caption_en": "Huge central gap at the edge of London City's box in the build-up to Chelsea's third goal.",
+      "caption_he": "פער מרכזי ענק על סף הרחבה של לונדון סיטי במהלך שהוביל לשער השלישי של צ'לסי."
+    },
+    {
+      "id": "chelsea_lcl_02_bronze_right",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/images/mw12/chelsea_lcl_02_bronze_right.jpg",
+      "source_key": "chelsea_vs_lcl",
+      "timestamp": "04:11",
+      "timestamp_seconds": 251,
+      "caption_en": "Lucy Bronze (#22) bursting into space on the right side of the penalty area.",
+      "caption_he": "לוסי ברונז (#22) פורצת לשטח פנוי בצד ימין של הרחבה."
+    },
+    {
+      "id": "chelsea_lcl_03_leon_red",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/images/mw12/chelsea_lcl_03_leon_red.jpg",
+      "source_key": "chelsea_vs_lcl",
+      "timestamp": "05:30",
+      "timestamp_seconds": 330,
+      "caption_en": "María León chasing Alyssa Thompson on the breakaway — the DOGSO foul that led to León's red card.",
+      "caption_he": "מריה לאון רודפת אחרי אליסה תומפסון במתפרצת — העבירה שהובילה לכרטיס האדום."
+    },
+    {
+      "id": "chelsea_lcl_04_putellas_goal",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/images/mw12/chelsea_lcl_04_putellas_goal.jpg",
+      "source_key": "chelsea_vs_lcl",
+      "timestamp": "06:43",
+      "timestamp_seconds": 403,
+      "caption_en": "Alexia Putellas scores over Veerle Buurman while Lucy Bronze (#22) is caught wide out on the right.",
+      "caption_he": "אלכסיה פוטייאס כובשת מעל וירלה בורמן בזמן שלוסי ברונז (#22) מנותקת באגף ימין."
+    },
+    {
+      "id": "arsenal_everton_01_leah_pass",
+      "match": "Everton 1-4 Arsenal",
+      "web_path": "/assets/images/mw12/arsenal_everton_01_leah_pass.jpg",
+      "source_key": "everton_vs_arsenal",
+      "timestamp": "01:26",
+      "timestamp_seconds": 86,
+      "caption_en": "Leah Williamson stepping into midfield to thread the line-breaking pass that opens Everton's block.",
+      "caption_he": "ליה וויליאמסון עולה לקישור ופותחת את ההגנה של אברטון במסירת עומק שוברת קווים."
+    },
+    {
+      "id": "arsenal_everton_02_offside",
+      "match": "Everton 1-4 Arsenal",
+      "web_path": "/assets/images/mw12/arsenal_everton_02_offside.jpg",
+      "source_key": "everton_vs_arsenal",
+      "timestamp": "01:42",
+      "timestamp_seconds": 102,
+      "caption_en": "Replay angle of the tight disallowed offside call along Everton's back line.",
+      "caption_he": "זווית ההילוך החוזר של פסילת הנבדל הגבולית על קו ההגנה של אברטון."
+    },
+    {
+      "id": "arsenal_everton_03_412",
+      "match": "Everton 1-4 Arsenal",
+      "web_path": "/assets/images/mw12/arsenal_everton_03_412.jpg",
+      "source_key": "everton_vs_arsenal",
+      "timestamp": "04:12",
+      "timestamp_seconds": 252,
+      "caption_en": "Key refereeing moment: Everton's #5 Layzell brings down Alessia Russo (#23) in the box.",
+      "caption_he": "רגע שיפוט מרכזי: לייזל (#5 של אברטון) מפילה את אלסיה רוסו (#23) ברחבה."
+    },
+    {
+      "id": "arsenal_everton_04_622",
+      "match": "Everton 1-4 Arsenal",
+      "web_path": "/assets/images/mw12/arsenal_everton_04_622.jpg",
+      "source_key": "everton_vs_arsenal",
+      "timestamp": "06:30",
+      "timestamp_seconds": 390,
+      "caption_en": "Key refereeing moment at 1-2: Arsenal defenders appeal for offside as Everton break through.",
+      "caption_he": "רגע שיפוט מרכזי במצב של 1-2: שחקניות ההגנה של ארסנל מרימות ידיים בטענה לנבדל."
+    },
+    {
+      "id": "spurs_charlton_01_pelova_tackle",
+      "match": "Tottenham Hotspur 1-0 Charlton Athletic",
+      "web_path": "/assets/images/mw12/spurs_charlton_01_pelova_tackle.jpg",
+      "source_key": "spurs_vs_charlton",
+      "timestamp": "00:22",
+      "timestamp_seconds": 22,
+      "caption_en": "Victoria Pelova's high press and midfield tackle sparking the move for Spurs' 3rd-minute winner.",
+      "caption_he": "הלחץ והתיקול של ויקטוריה פלובה במרכז המגרש שמציתים את המהלך לשער הניצחון בדקה ה-3."
+    },
+    {
+      "id": "city_palace_01_second_goal",
+      "match": "Crystal Palace 2-2 Manchester City",
+      "web_path": "/assets/images/mw12/city_palace_01_second_goal.jpg",
+      "source_key": "palace_vs_city",
+      "timestamp": "06:26",
+      "timestamp_seconds": 386,
+      "caption_en": "Manchester City's controversial 2nd goal: ball drops off the bar onto the goal line with Carlotta Wamser (#37) bundling home the rebound.",
+      "caption_he": "השער השני השנוי במחלוקת של מנצ'סטר סיטי: הכדור ניתז מהמשקוף לקו השער וקרלוטה ואמסר (#37) דוחקת פנימה."
+    },
+    {
+      "id": "city_palace_02_late_penalty",
+      "match": "Crystal Palace 2-2 Manchester City",
+      "web_path": "/assets/images/mw12/city_palace_02_late_penalty.jpg",
+      "source_key": "palace_vs_city",
+      "timestamp": "08:15",
+      "timestamp_seconds": 495,
+      "caption_en": "Late penalty shout (86'): Crystal Palace's #25 Tsunoda sent airborne inside Man City's penalty box.",
+      "caption_he": "טענה מאוחרת לפנדל (דקה 86): צונודה (#25 של קריסטל פאלאס) מוטחת לאוויר ברחבת סיטי."
+    },
+    {
+      "id": "liverpool_birm_01_defense",
+      "match": "Birmingham City 2-4 Liverpool",
+      "web_path": "/assets/images/mw12/liverpool_birm_01_defense.jpg",
+      "source_key": "birmingham_vs_liverpool",
+      "timestamp": "01:36",
+      "timestamp_seconds": 96,
+      "caption_en": "Birmingham City's defensive breakdown: Beata Olsson left completely unmarked in the center of the box.",
+      "caption_he": "הקריסה ההגנתית של ברמינגהאם: ביאטה אולסון נשארת חופשייה לחלוטין בלב הרחבה."
+    },
+    {
+      "id": "liverpool_birm_02_defense_transition",
+      "match": "Birmingham City 2-4 Liverpool",
+      "web_path": "/assets/images/mw12/liverpool_birm_02_defense_transition.jpg",
+      "source_key": "birmingham_vs_liverpool",
+      "timestamp": "04:43",
+      "timestamp_seconds": 283,
+      "caption_en": "Birmingham's back line completely exposed in transition at 45' for Olsson's fourth goal in 16 minutes.",
+      "caption_he": "קו ההגנה של ברמינגהאם נחשף לחלוטין במעבר בדקה ה-45 בדרך לשער הרביעי של אולסון ב-16 דקות."
+    }
+  ],
+  "web_research": {
+    "bbc_post_match_analysis_video": {
+      "found_exact_22min_bbc_video": false,
+      "notes": "No ~22-minute BBC YouTube upload of a former England GK breaking down Elene Lete's positioning was found via YouTube search or web search (likely geo-restricted to BBC iPlayer/BBC Sport app or not uploaded to YouTube). Closest verified YouTube analysis/reaction clips are listed below.",
+      "related_youtube_urls": [
+        {
+          "title": "Chelsea DESTROY London City 5-1 EXPOSING Defensive Weaknesses | Blues Running Away with The Title?",
+          "channel": "CBS Sports W Golazo",
+          "duration_seconds": 734,
+          "url": "https://www.youtube.com/watch?v=tpjAK_wU0dc"
+        },
+        {
+          "title": "Post match Analytics | Ruthless Blues show title credentials",
+          "channel": "Women's Soccer Highlights",
+          "duration_seconds": 1043,
+          "url": "https://www.youtube.com/watch?v=b1shu8cxuqM"
+        },
+        {
+          "title": "Total Chelsea DOMINATION | Sonia Bompastor | Chelsea 5-1 London City",
+          "channel": "HaytersTV",
+          "duration_seconds": 1233,
+          "url": "https://www.youtube.com/watch?v=j7sdr3EdT0A"
+        },
+        {
+          "title": "\"We didn't perform to our standards!\" | Nikita Parris on London City's 5-1 defeat to Chelsea",
+          "channel": "Sky Sports WSL",
+          "duration_seconds": 196,
+          "url": "https://www.youtube.com/watch?v=HOWCkBcnAKM"
+        }
+      ]
+    },
+    "mary_earps_big_game_stats": {
+      "wwc_2023": {
+        "result": "Runner-up (0-1 vs Spain in Final)",
+        "award": "FIFA Women's World Cup Golden Glove",
+        "matches_started": 7,
+        "clean_sheets": 3,
+        "clean_sheet_opponents": ["Haiti", "Denmark", "Nigeria"],
+        "goals_conceded": 4,
+        "notable_moments": [
+          "Saved Jenni Hermoso's penalty in the 2023 World Cup Final vs Spain",
+          "Key shootout stop in the Round of 16 win over Nigeria"
+        ]
+      },
+      "euro_2022": {
+        "result": "Champions (England's first major women's trophy)",
+        "award": "UEFA Euro 2022 Team of the Tournament (followed by The Best FIFA Women's Goalkeeper)",
+        "matches_played": 6,
+        "minutes_played": "Every minute of all 6 matches",
+        "clean_sheets": 4,
+        "clean_sheets_note": "Joint-most in the tournament (tied with Germany's Merle Frohms)",
+        "goals_conceded": 2
+      }
+    },
+    "arsenal_interim_manager": {
+      "name": "Melissa Clarke-Reed",
+      "role": "Interim Manager (formerly Assistant Coach)",
+      "context": "Took temporary charge after head coach Renée Slegers departed by mutual consent in late November 2026; guided Arsenal to a 4-1 WSL win away at Everton in her first match in charge."
+    },
+    "fastest_four_goals_wsl_history": {
+      "new_record_holder": "Beata Olsson (Liverpool)",
+      "match": "Birmingham City 2-4 Liverpool (MW12, December 13, 2026)",
+      "span_minutes": 16,
+      "goal_minutes": [29, 35, 44, 45],
+      "additional_milestone": "First player in WSL history to score four goals in a single half (first half).",
+      "previous_record_holder": "Bethany England (Liverpool)",
+      "previous_record_span_minutes": 31,
+      "previous_record_match": "Liverpool vs Yeovil Town (2018)"
+    },
+    "potw_wikimedia_photo": {
+      "player": "Beata Olsson",
+      "recommended_portrait": {
+        "file_title": "File:IK Uppsala - Linköpings FC - 2020-09-27 Beata Olsson 3 (cropped).jpg",
+        "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3_%28cropped%29.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3_(cropped).jpg",
+        "width": 1158,
+        "height": 1711,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jens Backeman",
+        "attribution": "Photo: Jens Backeman, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "recommended_landscape": {
+        "file_title": "File:IK Uppsala - Linköpings FC - 2020-09-27 Beata Olsson 3.jpg",
+        "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:IK_Uppsala_-_Link%C3%B6pings_FC_-_2020-09-27_Beata_Olsson_3.jpg",
+        "width": 5568,
+        "height": 3712,
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jens Backeman",
+        "attribution": "Photo: Jens Backeman, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    }
+  }
+}
