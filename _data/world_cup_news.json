@@ -1,8 +1,18 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-14T12:02:52Z",
   "window_days": 14,
-  "news_sources": [],
-  "podcast_sources": [],
+  "news_sources": [
+    "BBC Sport",
+    "The Guardian",
+    "SheKicks",
+    "The Equalizer"
+  ],
+  "podcast_sources": [
+    "BBC Women's Football Weekly",
+    "The Women's Game",
+    "The Guardian Women's Football Weekly",
+    "Full Time (The Athletic)"
+  ],
   "featured_shows": [
     {
       "name": "BBC Women's Football Weekly",
@@ -14,7 +24,7 @@
       "name": "The Women's Game",
       "host": "Sam Mewis (Men in Blazers)",
       "tag": "THE WOMEN'S GAME",
-      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1728408643"
+      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389"
     },
     {
       "name": "The Guardian Women's Football Weekly",
@@ -29,6 +39,154 @@
       "url": "https://shows.acast.com/6818801871c041c8cc75b143"
     }
   ],
-  "news": [],
-  "podcasts": []
+  "news": [
+    {
+      "tag": "WORLD CUP",
+      "title": "The English coaches set to battle the Lionesses in Brazil",
+      "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-14T08:00:26Z",
+      "date": "2026-12-14",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Have Hayes' once-intimidating USA lost their aura?",
+      "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T08:42:42Z",
+      "date": "2026-12-13",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Easiest Group? Group of Death? How Concacaf teams fared in the World Cup draw",
+      "summary": "The World Cup begins in 194 days. Here is a look at each Concacaf team's group.",
+      "url": "https://equalizersoccer.com/2026/12/12/easiest-group-group-of-death-how-concacaf-teams-fared-in-the-world-cup-draw/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-12T21:48:36Z",
+      "date": "2026-12-12",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+      "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026…",
+      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T16:23:43Z",
+      "date": "2026-12-12",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Matildas’ World Cup group with Spain and Argentina could be a blessing in disguise | Sam Lewis",
+      "summary": "Australia to also face Malawi in Group C in 2027 global tournament Joe Montemurro’s side to begin campaign against reigning champions “Brilliant, that’s what you want.” That was coach Joe…",
+      "url": "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T00:08:31Z",
+      "date": "2026-12-12",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+      "summary": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023…",
+      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+      "source": "The Guardian",
+      "published_at": "2026-12-11T22:42:40Z",
+      "date": "2026-12-11",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "BBC Women's Football Weekly",
+      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-11T22:08:00Z",
+      "date": "2026-12-11",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "USWNT learned World Cup group opponents, now what?",
+      "summary": "U.S. drawn into Group H with Sweden, Philippines and Republic of Ireland",
+      "url": "https://equalizersoccer.com/2026/12/11/uswnt-learned-world-cup-group-opponents-now-what/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-11T20:22:47Z",
+      "date": "2026-12-11",
+      "relevance": "world_cup"
+    }
+  ],
+  "podcasts": [
+    {
+      "tag": "WORLD CUP",
+      "title": "2027 Women’s World Cup draw reaction: What USWNT’s group means for title hopes",
+      "summary": "On Friday, the 2027 Women’s World Cup draw took place in Rio de Janeiro, Brazil. The tournament just got even more real, with the group-stage opponents now set and the schedule taking…",
+      "url": "https://shows.acast.com/full-time-a-show-about-womens-soccer/episodes/2027-womens-world-cup-draw-reaction-what-uswnts-group-means",
+      "source": "Full Time (The Athletic)",
+      "duration": "35 min",
+      "published_at": "2026-12-11T21:11:10Z",
+      "date": "2026-12-11",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Good Vibes FC: World Cup Draw Preview",
+      "summary": "It's the final Good Vibes of the year! Sam and Lynn discuss tomorrow’s World Cup Draw, how things are looking for the USWNT, and what teams Sam and Lynn think could be dark horses. Thanks…",
+      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
+      "source": "The Women's Game",
+      "duration": "45 min",
+      "published_at": "2026-12-10T17:00:00Z",
+      "date": "2026-12-10",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Ranking USWNT players’ roster importance & how the 2027 Women’s World Cup draw works",
+      "summary": "On this episode of Full Time , host Jillian Sakovits joins The Athletic’s Meg Linehan and Tamerra Griffin to rank the USWNT roster by importance and discuss their ‘squad ladder’ analysis…",
+      "url": "https://shows.acast.com/full-time-a-show-about-womens-soccer/episodes/ranking-uswnt-players-roster-importance-how-the-2027-womens",
+      "source": "Full Time (The Athletic)",
+      "duration": "42 min",
+      "published_at": "2026-12-08T11:29:03Z",
+      "date": "2026-12-08",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+      "summary": "Faye Carruthers is joined by Suzy Wrack, Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland",
+      "url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly",
+      "source": "The Guardian Women's Football Weekly",
+      "duration": "41 min",
+      "published_at": "2026-12-08T10:58:16Z",
+      "date": "2026-12-08",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Jamaica vs USWNT: Four Things That Went Wrong, What Can Go Right",
+      "summary": "Sam and Becky dive into what led to the USWNT’s historic Semifinal loss to Jamaica - but still find a lot of reasons to believe this team has what it takes this weekend and in Brazil 2027.…",
+      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
+      "source": "The Women's Game",
+      "duration": "27 min",
+      "published_at": "2026-12-03T23:00:00Z",
+      "date": "2026-12-03",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "TWG Live! presented by Verizon: USWNT vs. Jamaica w/Ali Riley",
+      "summary": "A Stunned USWNT Falls to Jamaica. Sam and Ali Riley react just moments after the USA’s shocking exit from the CONCACAF Championship where they leave with one World Cup qualification and…",
+      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
+      "source": "The Women's Game",
+      "duration": "1h 13m",
+      "published_at": "2026-12-02T05:22:00Z",
+      "date": "2026-12-02",
+      "relevance": "world_cup"
+    }
+  ]
 }

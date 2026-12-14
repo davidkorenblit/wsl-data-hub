@@ -87,7 +87,7 @@ PODCAST_FEEDS: List[Dict[str, str]] = [
         "short_tag": "THE WOMEN'S GAME",
         "host": "Sam Mewis (Men in Blazers)",
         "url": "https://rss.art19.com/the-womens-game",
-        "show_url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1728408643",
+        "show_url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
     },
     {
         "source": "The Guardian Women's Football Weekly",
@@ -335,9 +335,15 @@ def parse_feed_xml(
     if rss_items:
         for el in rss_items:
             title = truncate_headline(clean_text(_find_child_text(el, ("title",))))
-            link = _find_child_text(el, ("link", "guid"))
+            # Always prefer explicit <link> over <guid> (Acast/BBC often put non-URL <guid> first)
+            link = _find_child_text(el, ("link",))
             if not link.startswith(("http://", "https://")):
-                link = _find_enclosure_url(el) or fallback_url
+                guid_link = _find_child_text(el, ("guid",))
+                if guid_link.startswith(("http://", "https://")):
+                    link = guid_link
+            if not link.startswith(("http://", "https://")):
+                # For podcasts, prefer the verified web show page over raw .mp3 CDN enclosures
+                link = fallback_url if (kind == "podcast" and fallback_url) else (_find_enclosure_url(el) or fallback_url)
             pub_raw = _find_child_text(el, ("pubdate", "date", "published", "updated"))
             pub_dt = parse_datetime(pub_raw)
             if not title or not link or not link.startswith(("http://", "https://")) or pub_dt is None:
@@ -438,7 +444,7 @@ def deduplicate_items(items: Sequence[NewsItem]) -> List[NewsItem]:
 
     for item in ordered:
         canon_url = canonicalize_url(item.url)
-        if canon_url in seen_urls:
+        if item.kind != "podcast" and canon_url in seen_urls:
             continue
         if any(is_similar_title(item.title, existing.title) for existing in unique):
             continue
