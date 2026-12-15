@@ -144,6 +144,36 @@
       "timestamp_seconds": 283,
       "caption_en": "Birmingham's back line completely exposed in transition at 45' for Olsson's fourth goal in 16 minutes.",
       "caption_he": "קו ההגנה של ברמינגהאם נחשף לחלוטין במעבר בדקה ה-45 בדרך לשער הרביעי של אולסון ב-16 דקות."
+    },
+    {
+      "id": "city_palace_01_second_goal_s1",
+      "match": "Crystal Palace 2-2 Manchester City",
+      "web_path": "/assets/images/mw12/city_palace_01_second_goal_s1.jpg",
+      "source_key": "palace_vs_city",
+      "timestamp": "06:19 (clip 1s)",
+      "timestamp_seconds": 379,
+      "caption_en": "Second 1 of City's 2nd goal clip: ball bouncing off the bar onto the line.",
+      "caption_he": "שנייה 1 בקליפ השער השני של סיטי — הכדור ניתז מהמשקוף ולא עובר במלוא היקפו."
+    },
+    {
+      "id": "city_palace_01_second_goal_s2",
+      "match": "Crystal Palace 2-2 Manchester City",
+      "web_path": "/assets/images/mw12/city_palace_01_second_goal_s2.jpg",
+      "source_key": "palace_vs_city",
+      "timestamp": "06:20 (clip 2s)",
+      "timestamp_seconds": 380,
+      "caption_en": "Second 2 of City's 2nd goal clip: rebound / Wamser handball moment.",
+      "caption_he": "שנייה 2 בקליפ השער השני של סיטי — רגע הריבאונד ויד האלוהים של וואמזר."
+    },
+    {
+      "id": "city_palace_02_late_penalty_06s",
+      "match": "Crystal Palace 2-2 Manchester City",
+      "web_path": "/assets/images/mw12/city_palace_02_late_penalty_06s.jpg",
+      "source_key": "palace_vs_city",
+      "timestamp": "08:08.6 (clip 0.6s)",
+      "timestamp_seconds": 489,
+      "caption_en": "0.6s into late penalty clip: contact on Fuka Tsunoda inside Man City's box.",
+      "caption_he": "שנייה 0.6 בקליפ הפנדל המאוחר — רגע העבירה על פוקה טסונודה ברחבת סיטי."
     }
   ],
   "videos": [
@@ -175,9 +205,9 @@
       "id": "chelsea_lcl_04_putellas_goal",
       "match": "Chelsea 5-1 London City Lionesses",
       "web_path": "/assets/videos/mw12/chelsea_lcl_04_putellas_goal.mp4",
-      "timestamp_range": "06:40-06:50",
-      "size_kb": 3196,
-      "caption_he": "השער של אלכסיה פוטייאס מעל וירלה בורמן בזמן שלוסי ברונז מנותקת באגף ימין."
+      "timestamp_range": "06:35–06:50",
+      "size_kb": 4290,
+      "caption_he": "שער פוטייאס (מתחיל 5 שנ' מוקדם יותר): לוסי ברונז עוזבת את העמדה והחור שנוצר בין קארפנטר לבורמן."
     },
     {
       "id": "arsenal_everton_01_goal_build",
@@ -191,9 +221,9 @@
       "id": "spurs_charlton_01_pelova_press",
       "match": "Tottenham Hotspur 1-0 Charlton Athletic",
       "web_path": "/assets/videos/mw12/spurs_charlton_01_pelova_press.mp4",
-      "timestamp_range": "00:22-00:30",
-      "size_kb": 1480,
-      "caption_he": "הלחץ הגבוה והתיקול של ויקטוריה פלובה שמציתים את המהלך לשער הניצחון של טוטנהאם."
+      "timestamp_range": "00:22–00:32 (0.45x בהתחלה)",
+      "size_kb": 2115,
+      "caption_he": "הלחץ והחטיפה של פלובה בסלו־מושן ב־3 השניות הראשונות + המשך המהלך עד השער של הנסן."
     },
     {
       "id": "city_palace_01_second_goal",
@@ -215,8 +245,8 @@
       "id": "liverpool_birm_01_defense_collapse",
       "match": "Birmingham City 2-4 Liverpool",
       "web_path": "/assets/videos/mw12/liverpool_birm_01_defense_collapse.mp4",
-      "timestamp_range": "01:32-01:39 + 04:38-04:45 (montage, 14s)",
-      "size_kb": 3379,
+      "timestamp_range": "01:32–01:39 + 04:38–04:47",
+      "size_kb": 3936,
       "caption_he": "מונטאז' הקריסה ההגנתית של ברמינגהאם בשער הראשון והרביעי של ביאטה אולסון."
     }
   ],
@@ -281,28 +311,28 @@
       "id": "chelsea_lcl_putellas_f1",
       "group": "putellas_goal",
       "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f1.jpg",
-      "timestamp": "06:41",
+      "timestamp": "06:36",
       "caption_he": "רצף שער פוטייאס (1/4): פתיחת ההתקפה בזמן שברונז מנותקת באגף ימין."
     },
     {
       "id": "chelsea_lcl_putellas_f2",
       "group": "putellas_goal",
       "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f2.jpg",
-      "timestamp": "06:43",
+      "timestamp": "06:39",
       "caption_he": "רצף שער פוטייאס (2/4): פוטייאס מול וירלה בורמן לפני ההקפצה."
     },
     {
       "id": "chelsea_lcl_putellas_f3",
       "group": "putellas_goal",
       "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f3.jpg",
-      "timestamp": "06:45",
+      "timestamp": "06:43",
       "caption_he": "רצף שער פוטייאס (3/4): הכדור עובר מעל השוערת אל תוך השער."
     },
     {
       "id": "chelsea_lcl_putellas_f4",
       "group": "putellas_goal",
       "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f4.jpg",
-      "timestamp": "06:48",
+      "timestamp": "06:46",
       "caption_he": "רצף שער פוטייאס (4/4): הכדור ברשת וההגנה של צ'לסי נותרת מאחור."
     }
   ],
@@ -343,7 +373,11 @@
         "award": "FIFA Women's World Cup Golden Glove",
         "matches_started": 7,
         "clean_sheets": 3,
-        "clean_sheet_opponents": ["Haiti", "Denmark", "Nigeria"],
+        "clean_sheet_opponents": [
+          "Haiti",
+          "Denmark",
+          "Nigeria"
+        ],
         "goals_conceded": 4,
         "notable_moments": [
           "Saved Jenni Hermoso's penalty in the 2023 World Cup Final vs Spain",
@@ -369,7 +403,12 @@
       "new_record_holder": "Beata Olsson (Liverpool)",
       "match": "Birmingham City 2-4 Liverpool (MW12, December 13, 2026)",
       "span_minutes": 16,
-      "goal_minutes": [29, 35, 44, 45],
+      "goal_minutes": [
+        29,
+        35,
+        44,
+        45
+      ],
       "additional_milestone": "First player in WSL history to score four goals in a single half (first half).",
       "previous_record_holder": "Bethany England (Liverpool)",
       "previous_record_span_minutes": 31,
