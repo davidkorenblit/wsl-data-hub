@@ -27,7 +27,10 @@
       "country_en": "England",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "group": "B",
-      "image": "/assets/images/world_cup/lucy_bronze.jpg"
+      "image": "/assets/images/world_cup/lucy_bronze.jpg",
+      "article_url_he": "/world-cup/lucy-bronze/",
+      "badge_he": "כתבת צבע · לקריאה",
+      "badge_en": "Feature · Read (HE)"
     },
     {
       "id": "alexia_putellas",
