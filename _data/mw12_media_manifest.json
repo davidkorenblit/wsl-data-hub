@@ -96,26 +96,6 @@
       "caption_he": "זווית ההילוך החוזר של פסילת הנבדל הגבולית על קו ההגנה של אברטון."
     },
     {
-      "id": "arsenal_everton_03_412",
-      "match": "Everton 1-4 Arsenal",
-      "web_path": "/assets/images/mw12/arsenal_everton_03_412.jpg",
-      "source_key": "everton_vs_arsenal",
-      "timestamp": "04:12",
-      "timestamp_seconds": 252,
-      "caption_en": "Key refereeing moment: Everton's #5 Layzell brings down Alessia Russo (#23) in the box.",
-      "caption_he": "רגע שיפוט מרכזי: לייזל (#5 של אברטון) מפילה את אלסיה רוסו (#23) ברחבה."
-    },
-    {
-      "id": "arsenal_everton_04_622",
-      "match": "Everton 1-4 Arsenal",
-      "web_path": "/assets/images/mw12/arsenal_everton_04_622.jpg",
-      "source_key": "everton_vs_arsenal",
-      "timestamp": "06:30",
-      "timestamp_seconds": 390,
-      "caption_en": "Key refereeing moment at 1-2: Arsenal defenders appeal for offside as Everton break through.",
-      "caption_he": "רגע שיפוט מרכזי במצב של 1-2: שחקניות ההגנה של ארסנל מרימות ידיים בטענה לנבדל."
-    },
-    {
       "id": "spurs_charlton_01_pelova_tackle",
       "match": "Tottenham Hotspur 1-0 Charlton Athletic",
       "web_path": "/assets/images/mw12/spurs_charlton_01_pelova_tackle.jpg",
@@ -164,6 +144,166 @@
       "timestamp_seconds": 283,
       "caption_en": "Birmingham's back line completely exposed in transition at 45' for Olsson's fourth goal in 16 minutes.",
       "caption_he": "קו ההגנה של ברמינגהאם נחשף לחלוטין במעבר בדקה ה-45 בדרך לשער הרביעי של אולסון ב-16 דקות."
+    }
+  ],
+  "videos": [
+    {
+      "id": "chelsea_lcl_01_box_gap",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/videos/mw12/chelsea_lcl_01_box_gap.mp4",
+      "timestamp_range": "02:00-02:14",
+      "size_kb": 3218,
+      "caption_he": "הפער המרכזי הענק על סף הרחבה של לונדון סיטי במהלך שהוביל לשער השלישי של צ'לסי."
+    },
+    {
+      "id": "chelsea_lcl_02_bronze_right",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/videos/mw12/chelsea_lcl_02_bronze_right.mp4",
+      "timestamp_range": "04:08-04:13",
+      "size_kb": 2018,
+      "caption_he": "לוסי ברונז (#22) פורצת לשטח הפנוי באגף ימין של הרחבה."
+    },
+    {
+      "id": "chelsea_lcl_03_leon_slomo",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/videos/mw12/chelsea_lcl_03_leon_slomo.mp4",
+      "timestamp_range": "05:22-05:30 (0.5x slow-motion, 16s)",
+      "size_kb": 2128,
+      "caption_he": "הילוך איטי (0.5x) של עבירת ה-DOGSO של מריה לאון על אליסה תומפסון — הכרטיס האדום."
+    },
+    {
+      "id": "chelsea_lcl_04_putellas_goal",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/videos/mw12/chelsea_lcl_04_putellas_goal.mp4",
+      "timestamp_range": "06:40-06:50",
+      "size_kb": 3196,
+      "caption_he": "השער של אלכסיה פוטייאס מעל וירלה בורמן בזמן שלוסי ברונז מנותקת באגף ימין."
+    },
+    {
+      "id": "arsenal_everton_01_goal_build",
+      "match": "Everton 1-4 Arsenal",
+      "web_path": "/assets/videos/mw12/arsenal_everton_01_goal_build.mp4",
+      "timestamp_range": "01:26-01:32",
+      "size_kb": 1287,
+      "caption_he": "מהלך הבנייה של ארסנל ממסירת העומק של ליה וויליאמסון ועד לשער שנפסל בנבדל."
+    },
+    {
+      "id": "spurs_charlton_01_pelova_press",
+      "match": "Tottenham Hotspur 1-0 Charlton Athletic",
+      "web_path": "/assets/videos/mw12/spurs_charlton_01_pelova_press.mp4",
+      "timestamp_range": "00:22-00:30",
+      "size_kb": 1480,
+      "caption_he": "הלחץ הגבוה והתיקול של ויקטוריה פלובה שמציתים את המהלך לשער הניצחון של טוטנהאם."
+    },
+    {
+      "id": "city_palace_01_second_goal",
+      "match": "Crystal Palace 2-2 Manchester City",
+      "web_path": "/assets/videos/mw12/city_palace_01_second_goal.mp4",
+      "timestamp_range": "06:18-06:32",
+      "size_kb": 3542,
+      "caption_he": "השער השני השנוי במחלוקת של מנצ'סטר סיטי: ניתור מהמשקוף לקו השער והדחיקה של קרלוטה ואמסר."
+    },
+    {
+      "id": "city_palace_02_late_penalty",
+      "match": "Crystal Palace 2-2 Manchester City",
+      "web_path": "/assets/videos/mw12/city_palace_02_late_penalty.mp4",
+      "timestamp_range": "08:08-08:20",
+      "size_kb": 3172,
+      "caption_he": "הטענה המאוחרת לפנדל על צונודה (דקה 86) ברחבת מנצ'סטר סיטי."
+    },
+    {
+      "id": "liverpool_birm_01_defense_collapse",
+      "match": "Birmingham City 2-4 Liverpool",
+      "web_path": "/assets/videos/mw12/liverpool_birm_01_defense_collapse.mp4",
+      "timestamp_range": "01:32-01:39 + 04:38-04:45 (montage, 14s)",
+      "size_kb": 3379,
+      "caption_he": "מונטאז' הקריסה ההגנתית של ברמינגהאם בשער הראשון והרביעי של ביאטה אולסון."
+    }
+  ],
+  "telestrator_frames": [
+    {
+      "id": "chelsea_lcl_gap_f1",
+      "group": "box_gap",
+      "web_path": "/assets/images/mw12/chelsea_lcl_gap_f1.jpg",
+      "timestamp": "02:02",
+      "caption_he": "רצף הפער ברחבה (1/4): תחילת המהלך והתפרשות קו הקישור של לונדון סיטי."
+    },
+    {
+      "id": "chelsea_lcl_gap_f2",
+      "group": "box_gap",
+      "web_path": "/assets/images/mw12/chelsea_lcl_gap_f2.jpg",
+      "timestamp": "02:06",
+      "caption_he": "רצף הפער ברחבה (2/4): קו ההגנה נסוג והמרווח מול הרחבה נפתח."
+    },
+    {
+      "id": "chelsea_lcl_gap_f3",
+      "group": "box_gap",
+      "web_path": "/assets/images/mw12/chelsea_lcl_gap_f3.jpg",
+      "timestamp": "02:10",
+      "caption_he": "רצף הפער ברחבה (3/4): הפער המרכזי הענק על סף הרחבה של לונדון סיטי."
+    },
+    {
+      "id": "chelsea_lcl_gap_f4",
+      "group": "box_gap",
+      "web_path": "/assets/images/mw12/chelsea_lcl_gap_f4.jpg",
+      "timestamp": "02:13",
+      "caption_he": "רצף הפער ברחבה (4/4): הסיומת של צ'לסי מתוך השטח הפנוי."
+    },
+    {
+      "id": "chelsea_lcl_bronze_f1",
+      "group": "bronze_right",
+      "web_path": "/assets/images/mw12/chelsea_lcl_bronze_f1.jpg",
+      "timestamp": "04:09",
+      "caption_he": "רצף ברונז באגף ימין (1/4): תחילת התנועה של לוסי ברונז (#22) לעומק."
+    },
+    {
+      "id": "chelsea_lcl_bronze_f2",
+      "group": "bronze_right",
+      "web_path": "/assets/images/mw12/chelsea_lcl_bronze_f2.jpg",
+      "timestamp": "04:10",
+      "caption_he": "רצף ברונז באגף ימין (2/4): קו ההגנה נמשך למרכז ומשאיר את האגף חשוף."
+    },
+    {
+      "id": "chelsea_lcl_bronze_f3",
+      "group": "bronze_right",
+      "web_path": "/assets/images/mw12/chelsea_lcl_bronze_f3.jpg",
+      "timestamp": "04:11",
+      "caption_he": "רצף ברונז באגף ימין (3/4): ברונז פורצת לשטח הפנוי בצד ימין של הרחבה."
+    },
+    {
+      "id": "chelsea_lcl_bronze_f4",
+      "group": "bronze_right",
+      "web_path": "/assets/images/mw12/chelsea_lcl_bronze_f4.jpg",
+      "timestamp": "04:12",
+      "caption_he": "רצף ברונז באגף ימין (4/4): המסירה והסיום מהאגף הפתוח."
+    },
+    {
+      "id": "chelsea_lcl_putellas_f1",
+      "group": "putellas_goal",
+      "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f1.jpg",
+      "timestamp": "06:41",
+      "caption_he": "רצף שער פוטייאס (1/4): פתיחת ההתקפה בזמן שברונז מנותקת באגף ימין."
+    },
+    {
+      "id": "chelsea_lcl_putellas_f2",
+      "group": "putellas_goal",
+      "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f2.jpg",
+      "timestamp": "06:43",
+      "caption_he": "רצף שער פוטייאס (2/4): פוטייאס מול וירלה בורמן לפני ההקפצה."
+    },
+    {
+      "id": "chelsea_lcl_putellas_f3",
+      "group": "putellas_goal",
+      "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f3.jpg",
+      "timestamp": "06:45",
+      "caption_he": "רצף שער פוטייאס (3/4): הכדור עובר מעל השוערת אל תוך השער."
+    },
+    {
+      "id": "chelsea_lcl_putellas_f4",
+      "group": "putellas_goal",
+      "web_path": "/assets/images/mw12/chelsea_lcl_putellas_f4.jpg",
+      "timestamp": "06:48",
+      "caption_he": "רצף שער פוטייאס (4/4): הכדור ברשת וההגנה של צ'לסי נותרת מאחור."
     }
   ],
   "web_research": {
