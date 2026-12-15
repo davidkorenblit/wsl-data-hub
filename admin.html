@@ -1360,7 +1360,14 @@ lang: he
           <span id="mw12-tele-rec-status" class="hidden font-mono text-[11px] text-red-500 font-bold animate-pulse">● REC...</span>
         </div>
 
-        <video id="mw12-tele-video" muted playsinline crossorigin="anonymous" class="hidden"></video>
+        <!-- Direct Video / Frame Picker Dropdown -->
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <label for="mw12-tele-picker" class="font-bold text-neutral-700 dark:text-neutral-300">בחר קליפ או פריים לציור:</label>
+          <select id="mw12-tele-picker" class="flex-1 min-w-[240px] px-3 py-1.5 rounded-lg border border-sky-500/40 bg-neutral-50 dark:bg-[#09090B] text-neutral-900 dark:text-white font-semibold"></select>
+          <span id="mw12-tele-active-badge" class="text-[11px] font-mono text-emerald-600 dark:text-emerald-400"></span>
+        </div>
+
+        <video id="mw12-tele-video" muted playsinline preload="auto" style="position:fixed;width:2px;height:2px;opacity:0.01;pointer-events:none;bottom:0;right:0;"></video>
         <div class="bg-black rounded-xl overflow-hidden flex justify-center border border-neutral-800">
           <canvas id="mw12-tele-canvas" width="1280" height="720" class="w-full max-w-4xl h-auto cursor-crosshair"></canvas>
         </div>
@@ -4641,14 +4648,49 @@ lang: he
         }
       }
 
-      function loadMw12TeleVideo(vid) {
-        tMode = "video";
+      const teleVideos = (m.videos || []).filter(v => v.id !== "chelsea_lcl_01_box_gap");
+      const teleFrames = [
+        ...(m.telestrator_frames || []).filter(f => f.group !== "box_gap"),
+        ...(m.extracted_frames || []).filter(f => f.id !== "chelsea_lcl_01_box_gap"),
+      ];
+      const telePicker = document.getElementById("mw12-tele-picker");
+      const activeBadge = document.getElementById("mw12-tele-active-badge");
+
+      function populateTelePicker() {
+        if (!telePicker) return;
+        const vidOpts = teleVideos.map((v, i) => `<option value="v:${i}">🎬 ${v.match} · ${v.timestamp_range} — ${(v.caption_he || "").slice(0, 48)}</option>`).join("");
+        const imgOpts = teleFrames.map((f, i) => `<option value="i:${i}">🖼️ ${f.timestamp || ""} · ${f.caption_he || f.id}</option>`).join("");
+        telePicker.innerHTML = `<optgroup label="🎬 סרטונים (ציור על וידאו)">${vidOpts}</optgroup><optgroup label="🖼️ פריימים (ציור על תמונה)">${imgOpts}</optgroup>`;
+      }
+
+      function setTeleModeUI(mode) {
+        tMode = mode;
+        document.querySelectorAll(".mw12-tele-mode").forEach(b => {
+          const act = b.getAttribute("data-mw12-mode") === tMode;
+          b.className = act ? "mw12-tele-mode px-2.5 py-1 rounded bg-emerald-600 text-white font-semibold" : "mw12-tele-mode px-2.5 py-1 rounded bg-neutral-100 dark:bg-neutral-800";
+        });
+        document.getElementById("mw12-tele-vid-bar")?.classList.toggle("hidden", tMode !== "video");
+        document.getElementById("mw12-tele-vid-strip")?.classList.toggle("hidden", tMode !== "video");
+        document.getElementById("mw12-tele-strip")?.classList.toggle("hidden", tMode !== "image");
+        document.getElementById("mw12-tele-rec")?.classList.toggle("hidden", tMode !== "video");
+      }
+
+      function loadMw12TeleVideo(vid, idx) {
+        setTeleModeUI("video");
         tCurName = vid.id || "mw12_clip";
         tShapes = [];
+        if (tRaf) cancelAnimationFrame(tRaf);
         teleVideo.pause();
+        if (activeBadge) activeBadge.textContent = `טוען: ${vid.match} (${vid.timestamp_range})`;
+        if (telePicker && idx !== undefined) telePicker.value = `v:${idx}`;
+        document.querySelectorAll(".mw12-tele-vbtn").forEach(b => {
+          b.classList.toggle("ring-2", Number(b.dataset.tvIdx) === idx);
+          b.classList.toggle("ring-emerald-500", Number(b.dataset.tvIdx) === idx);
+        });
         teleVideo.src = resolveAssetUrl(vid.web_path);
         teleVideo.load();
         teleVideo.onloadeddata = () => {
+          if (activeBadge) activeBadge.textContent = `פעיל: ${vid.match} (${vid.timestamp_range})`;
           teleVideo.currentTime = 0.05;
           updateTeleTimeUI();
           redrawMw12Tele();
@@ -4672,30 +4714,35 @@ lang: he
         };
       }
 
-      function loadMw12TeleFrame(frame) {
-        tMode = "image";
+      function loadMw12TeleFrame(frame, idx) {
+        setTeleModeUI("image");
+        if (tRaf) cancelAnimationFrame(tRaf);
         teleVideo.pause();
-        tCurName = frame.id || "chelsea_frame";
+        tCurName = frame.id || "mw12_frame";
         tShapes = [];
+        if (activeBadge) activeBadge.textContent = `פריים: ${frame.timestamp || frame.id}`;
+        if (telePicker && idx !== undefined) telePicker.value = `i:${idx}`;
+        document.querySelectorAll(".mw12-tele-thumb").forEach(b => {
+          b.classList.toggle("ring-2", Number(b.dataset.tfIdx) === idx);
+          b.classList.toggle("ring-sky-500", Number(b.dataset.tfIdx) === idx);
+        });
         tImg = new Image();
-        tImg.crossOrigin = "anonymous";
         tImg.onload = () => redrawMw12Tele();
         tImg.src = resolveAssetUrl(frame.web_path);
       }
 
+      telePicker?.addEventListener("change", () => {
+        const [kind, rawIdx] = String(telePicker.value || "").split(":");
+        const idx = Number(rawIdx);
+        if (kind === "v" && teleVideos[idx]) loadMw12TeleVideo(teleVideos[idx], idx);
+        else if (kind === "i" && teleFrames[idx]) loadMw12TeleFrame(teleFrames[idx], idx);
+      });
+
       document.querySelectorAll(".mw12-tele-mode").forEach(btn => {
         btn.addEventListener("click", () => {
-          tMode = btn.getAttribute("data-mw12-mode");
-          document.querySelectorAll(".mw12-tele-mode").forEach(b => {
-            const act = b.getAttribute("data-mw12-mode") === tMode;
-            b.className = act ? "mw12-tele-mode px-2.5 py-1 rounded bg-emerald-600 text-white font-semibold" : "mw12-tele-mode px-2.5 py-1 rounded bg-neutral-100 dark:bg-neutral-800";
-          });
-          document.getElementById("mw12-tele-vid-bar")?.classList.toggle("hidden", tMode !== "video");
-          document.getElementById("mw12-tele-vid-strip")?.classList.toggle("hidden", tMode !== "video");
-          document.getElementById("mw12-tele-strip")?.classList.toggle("hidden", tMode !== "image");
-          document.getElementById("mw12-tele-rec")?.classList.toggle("hidden", tMode !== "video");
-          if (tMode === "video" && (m.videos || []).length) loadMw12TeleVideo(m.videos[0]);
-          if (tMode === "image" && (m.telestrator_frames || []).length) loadMw12TeleFrame(m.telestrator_frames[0]);
+          const nextMode = btn.getAttribute("data-mw12-mode");
+          if (nextMode === "video" && teleVideos.length) loadMw12TeleVideo(teleVideos[0], 0);
+          else if (nextMode === "image" && teleFrames.length) loadMw12TeleFrame(teleFrames[0], 0);
         });
       });
 
@@ -4808,26 +4855,34 @@ lang: he
         a.click();
       });
 
-      if (teleVidStrip && m.videos) {
-        teleVidStrip.innerHTML = m.videos.map((v, idx) => `
+      populateTelePicker();
+
+      if (teleVidStrip && teleVideos.length) {
+        teleVidStrip.innerHTML = teleVideos.map((v, idx) => `
           <button type="button" data-tv-idx="${idx}" class="mw12-tele-vbtn px-2.5 py-2 rounded-lg border border-neutral-200 dark:border-neutral-800 hover:border-emerald-500 text-right bg-neutral-50 dark:bg-[#0b0b0e] space-y-0.5">
             <div class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 truncate">🎬 ${v.match}</div>
             <div class="text-[10px] font-mono text-neutral-500 truncate">${v.timestamp_range}</div>
           </button>`).join("");
         teleVidStrip.querySelectorAll(".mw12-tele-vbtn").forEach(btn => {
-          btn.addEventListener("click", () => loadMw12TeleVideo(m.videos[Number(btn.dataset.tvIdx)]));
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.tvIdx);
+            loadMw12TeleVideo(teleVideos[idx], idx);
+          });
         });
-        if (m.videos.length) loadMw12TeleVideo(m.videos[0]);
+        loadMw12TeleVideo(teleVideos[0], 0);
       }
 
-      if (teleStrip && m.telestrator_frames) {
-        teleStrip.innerHTML = m.telestrator_frames.map((fr, idx) => `
+      if (teleStrip && teleFrames.length) {
+        teleStrip.innerHTML = teleFrames.map((fr, idx) => `
           <button type="button" data-tf-idx="${idx}" class="mw12-tele-thumb rounded-lg overflow-hidden border border-neutral-200 dark:border-neutral-800 hover:border-sky-500 text-right bg-neutral-50 dark:bg-[#0b0b0e]">
-            <img src="${resolveAssetUrl(fr.web_path)}" alt="${fr.caption_he}" loading="lazy" class="w-full aspect-video object-cover bg-black" />
-            <div class="px-1.5 py-1 text-[10px] font-mono text-neutral-600 dark:text-neutral-300 truncate">${fr.timestamp} · ${fr.group}</div>
+            <img src="${resolveAssetUrl(fr.web_path)}" alt="${fr.caption_he || fr.id}" loading="lazy" class="w-full aspect-video object-cover bg-black" />
+            <div class="px-1.5 py-1 text-[10px] font-mono text-neutral-600 dark:text-neutral-300 truncate">${fr.timestamp || ""} · ${fr.group || fr.match || ""}</div>
           </button>`).join("");
         teleStrip.querySelectorAll(".mw12-tele-thumb").forEach(btn => {
-          btn.addEventListener("click", () => loadMw12TeleFrame(m.telestrator_frames[Number(btn.dataset.tfIdx)]));
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.tfIdx);
+            loadMw12TeleFrame(teleFrames[idx], idx);
+          });
         });
       }
     }

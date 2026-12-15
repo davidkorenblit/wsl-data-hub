@@ -31,28 +31,65 @@ lang: he
   }
   .trophy-item {
     position: relative;
-    transition: transform 0.22s ease, filter 0.22s ease;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), filter 0.25s ease;
+  }
+  .trophy-item svg {
+    position: relative;
+    overflow: visible;
+    animation: trophyFloat 5.5s ease-in-out infinite;
+    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.65));
+    transition: filter 0.25s ease, transform 0.25s ease;
+  }
+  .trophy-item:nth-child(even) svg {
+    animation-delay: -2.2s;
+  }
+  .trophy-item:nth-child(3n) svg {
+    animation-delay: -3.8s;
+  }
+  @keyframes trophyFloat {
+    0%, 100% { transform: translateY(0px); filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.65)) brightness(1); }
+    50% { transform: translateY(-2px); filter: drop-shadow(0 7px 12px rgba(251, 191, 36, 0.22)) brightness(1.1); }
   }
   .trophy-item::before {
     content: "";
     position: absolute;
     inset: -10px -6px 0 -6px;
     border-radius: 12px;
-    background: radial-gradient(ellipse 65% 70% at 50% 25%, rgba(251, 191, 36, 0.24) 0%, transparent 75%);
+    background: radial-gradient(ellipse 65% 70% at 50% 25%, rgba(251, 191, 36, 0.28) 0%, transparent 75%);
     opacity: 0;
-    transition: opacity 0.22s ease;
+    transition: opacity 0.25s ease;
     pointer-events: none;
   }
   .trophy-item:hover,
   .trophy-item:focus-visible,
   .trophy-item.is-active {
-    transform: translateY(-4px);
+    transform: translateY(-5px);
     outline: none;
+  }
+  .trophy-item:hover svg,
+  .trophy-item:focus-visible svg,
+  .trophy-item.is-active svg {
+    filter: drop-shadow(0 8px 16px rgba(251, 191, 36, 0.42)) brightness(1.18);
   }
   .trophy-item:hover::before,
   .trophy-item:focus-visible::before,
   .trophy-item.is-active::before {
     opacity: 1;
+  }
+  .cabinet-sheen-sweep {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(108deg, transparent 36%, rgba(255, 255, 255, 0.06) 46%, rgba(253, 224, 71, 0.07) 50%, transparent 60%);
+    transform: translateX(-100%);
+    animation: cabinetSweep 7s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes cabinetSweep {
+    0%, 55% { transform: translateX(-110%); }
+    100% { transform: translateX(115%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .trophy-item svg, .cabinet-sheen-sweep { animation: none; }
   }
   .trophy-base-shadow {
     width: 34px;
@@ -233,90 +270,155 @@ lang: he
 
   <!-- LITERAL 3-TIER MUSEUM TROPHY CABINET -->
   <section id="lucy-trophy-cabinet" class="mb-12" aria-label="ארון התארים של לוסי ברונז">
-    <!-- Hidden SVG Symbol Definitions for Custom Trophy Silhouettes -->
-    <svg class="hidden" aria-hidden="true">
+    <!-- Accessible Zero-Size SVG Symbol Definitions (NOT display:none so gradients render!) -->
+    <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
       <defs>
         <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#fef08a"/>
-          <stop offset="45%" stop-color="#f59e0b"/>
-          <stop offset="100%" stop-color="#92400e"/>
+          <stop offset="0%" stop-color="#fef9c3"/>
+          <stop offset="35%" stop-color="#fbbf24"/>
+          <stop offset="70%" stop-color="#d97706"/>
+          <stop offset="100%" stop-color="#78350f"/>
         </linearGradient>
         <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="35%" stop-color="#e2e8f0"/>
+          <stop offset="72%" stop-color="#94a3b8"/>
+          <stop offset="100%" stop-color="#475569"/>
+        </linearGradient>
+        <linearGradient id="platinumGrad" x1="0%" y1="0%" x2="0%" y2="100%">
           <stop offset="0%" stop-color="#f8fafc"/>
           <stop offset="50%" stop-color="#cbd5e1"/>
           <stop offset="100%" stop-color="#64748b"/>
         </linearGradient>
-        <linearGradient id="bronzeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#fed7aa"/>
-          <stop offset="50%" stop-color="#d97706"/>
-          <stop offset="100%" stop-color="#78350f"/>
+        <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#fda4af"/>
+          <stop offset="55%" stop-color="#e11d48"/>
+          <stop offset="100%" stop-color="#881337"/>
         </linearGradient>
 
-        <!-- 1. UWCL Trophy (Tall silver chalice with iconic side handles) -->
-        <symbol id="ico-uwcl" viewBox="0 0 64 76">
-          <path d="M18 14 C8 14 7 28 16 34 C19 36 22 36 23 36" fill="none" stroke="url(#silverGrad)" stroke-width="3.2" stroke-linecap="round"/>
-          <path d="M46 14 C56 14 57 28 48 34 C45 36 42 36 41 36" fill="none" stroke="url(#silverGrad)" stroke-width="3.2" stroke-linecap="round"/>
-          <path d="M21 10 L43 10 L40 38 C39 44 36 47 32 49 C28 47 25 44 24 38 Z" fill="url(#silverGrad)"/>
-          <rect x="29" y="48" width="6" height="12" rx="2" fill="url(#silverGrad)"/>
-          <path d="M20 60 L44 60 L47 68 L17 68 Z" fill="#334155" stroke="#94a3b8" stroke-width="1"/>
-          <rect x="23" y="62.5" width="18" height="3" rx="1" fill="url(#goldGrad)"/>
+        <!-- 1. UWCL Trophy: Iconic Women's Champions League spiraling silver amphora with curved ribbon arms -->
+        <symbol id="ico-uwcl" viewBox="0 0 64 78">
+          <!-- Sweeping twisting ribbon handles -->
+          <path d="M22 14 C10 11 7 25 14 36 C18 42 24 44 27 46" fill="none" stroke="url(#silverGrad)" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M42 14 C54 11 57 25 50 36 C46 42 40 44 37 46" fill="none" stroke="url(#silverGrad)" stroke-width="3.6" stroke-linecap="round"/>
+          <!-- Central slender spiraling chalice -->
+          <path d="M23 9 C28 7 36 7 41 9 L38 40 C37 47 35 51 32 53 C29 51 27 47 26 40 Z" fill="url(#silverGrad)"/>
+          <!-- Subtle spiral highlight -->
+          <path d="M26 16 Q32 22 38 19 M26 28 Q32 34 37 31" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.3"/>
+          <!-- Pedestal stem & dark octagonal base -->
+          <rect x="28.5" y="51" width="7" height="10" rx="1.5" fill="url(#silverGrad)"/>
+          <path d="M19 61 L45 61 L48 70 L16 70 Z" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>
+          <rect x="23" y="64" width="18" height="3" rx="1" fill="url(#goldGrad)"/>
         </symbol>
 
-        <!-- 2. UEFA Euro Trophy (Sleek curved gold/silver cup) -->
-        <symbol id="ico-euro" viewBox="0 0 64 76">
-          <path d="M23 12 C23 8 41 8 41 12 L38 42 C37 46 35 48 32 49 C29 48 27 46 26 42 Z" fill="url(#goldGrad)"/>
-          <path d="M23 18 C14 20 14 34 25 38" fill="none" stroke="url(#goldGrad)" stroke-width="2.8" stroke-linecap="round"/>
-          <path d="M41 18 C50 20 50 34 39 38" fill="none" stroke="url(#goldGrad)" stroke-width="2.8" stroke-linecap="round"/>
-          <rect x="29.5" y="48" width="5" height="12" fill="url(#goldGrad)"/>
-          <path d="M21 60 L43 60 L46 68 L18 68 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+        <!-- 2. UEFA Women's Euro Trophy: Tall sculptural narrow cup with flared curved arms -->
+        <symbol id="ico-euro" viewBox="0 0 64 78">
+          <path d="M24 12 C15 16 14 33 25 42" fill="none" stroke="url(#silverGrad)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M40 12 C49 16 50 33 39 42" fill="none" stroke="url(#silverGrad)" stroke-width="3.2" stroke-linecap="round"/>
+          <!-- Slender flared body -->
+          <path d="M25 8 L39 8 L36 44 C35.5 48 34 51 32 52 C30 51 28.5 48 28 44 Z" fill="url(#goldGrad)"/>
+          <ellipse cx="32" cy="8.5" rx="7" ry="2.2" fill="#fef9c3"/>
+          <rect x="29.5" y="51" width="5" height="10" fill="url(#goldGrad)"/>
+          <path d="M20 61 L44 61 L46 70 L18 70 Z" fill="#0f172a" stroke="#fbbf24" stroke-width="1.1"/>
+          <rect x="24" y="64.5" width="16" height="2.6" rx="1" fill="url(#silverGrad)"/>
         </symbol>
 
-        <!-- 3. League Trophy (Classic Wide Cup) -->
-        <symbol id="ico-league" viewBox="0 0 64 76">
-          <path d="M18 14 L46 14 L43 34 C42 42 37 47 32 49 C27 47 22 42 21 34 Z" fill="url(#goldGrad)"/>
-          <path d="M18 18 C11 18 11 31 20 34" fill="none" stroke="url(#goldGrad)" stroke-width="2.8"/>
-          <path d="M46 18 C53 18 53 31 44 34" fill="none" stroke="url(#goldGrad)" stroke-width="2.8"/>
-          <rect x="29" y="48" width="6" height="11" fill="url(#goldGrad)"/>
-          <rect x="20" y="59" width="24" height="9" rx="2" fill="#292524" stroke="#d97706" stroke-width="1"/>
+        <!-- 3. Finalissima: Flowing twin-ribbon sculptural trophy -->
+        <symbol id="ico-finalissima" viewBox="0 0 64 78">
+          <path d="M24 12 C18 22 36 30 28 48" fill="none" stroke="url(#silverGrad)" stroke-width="4.2" stroke-linecap="round"/>
+          <path d="M40 12 C46 22 28 30 36 48" fill="none" stroke="url(#goldGrad)" stroke-width="4.2" stroke-linecap="round"/>
+          <circle cx="32" cy="14" r="5" fill="url(#goldGrad)"/>
+          <rect x="27" y="48" width="10" height="12" rx="2" fill="url(#silverGrad)"/>
+          <path d="M19 60 L45 60 L47 70 L17 70 Z" fill="#1e293b" stroke="#fbbf24" stroke-width="1"/>
         </symbol>
 
-        <!-- 4. Domestic Cup (Silver Chalice) -->
-        <symbol id="ico-cup" viewBox="0 0 64 76">
-          <path d="M20 15 L44 15 L41 35 C40 42 36 46 32 48 C28 46 24 42 23 35 Z" fill="url(#silverGrad)"/>
-          <path d="M20 19 C13 20 13 31 22 33" fill="none" stroke="url(#silverGrad)" stroke-width="2.6"/>
-          <path d="M44 19 C51 20 51 31 42 33" fill="none" stroke="url(#silverGrad)" stroke-width="2.6"/>
-          <rect x="29.5" y="47" width="5" height="12" fill="url(#silverGrad)"/>
-          <rect x="21" y="59" width="22" height="9" rx="2" fill="#1e293b" stroke="#cbd5e1" stroke-width="1"/>
+        <!-- 4. WSL League Trophy: Iconic tall silver & gold cup with winged handles -->
+        <symbol id="ico-wsl" viewBox="0 0 64 78">
+          <path d="M19 16 C9 15 9 30 19 36" fill="none" stroke="url(#silverGrad)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M45 16 C55 15 55 30 45 36" fill="none" stroke="url(#silverGrad)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M19 13 L45 13 L42 36 C41 44 37 49 32 51 C27 49 23 44 22 36 Z" fill="url(#silverGrad)"/>
+          <path d="M22 24 L42 24 L41 29 L23 29 Z" fill="url(#goldGrad)"/>
+          <rect x="29" y="50" width="6" height="10" fill="url(#silverGrad)"/>
+          <rect x="19" y="60" width="26" height="10" rx="2" fill="#1c1917" stroke="#fbbf24" stroke-width="1.1"/>
+          <rect x="24" y="63.5" width="16" height="3" rx="1" fill="url(#goldGrad)"/>
         </symbol>
 
-        <!-- 5. The Best FIFA Sculpted Trophy (Ball atop sleek spire) -->
-        <symbol id="ico-fifa" viewBox="0 0 64 76">
-          <circle cx="32" cy="17" r="9.5" fill="url(#silverGrad)"/>
-          <path d="M28 26 L36 26 L39 58 L25 58 Z" fill="url(#silverGrad)"/>
-          <path d="M26 30 L38 30" stroke="#475569" stroke-width="1.5"/>
-          <rect x="20" y="58" width="24" height="10" rx="2" fill="#0f172a" stroke="#f59e0b" stroke-width="1.2"/>
-          <rect x="24" y="61.5" width="16" height="3" rx="1" fill="url(#goldGrad)"/>
+        <!-- 5. European League Trophy (D1 / Liga F / NCAA): Sculpted gold chalice -->
+        <symbol id="ico-league" viewBox="0 0 64 78">
+          <path d="M18 17 C10 18 11 32 21 36" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M46 17 C54 18 53 32 43 36" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M19 13 L45 13 L42 37 C41 44 36.5 49 32 51 C27.5 49 23 44 22 37 Z" fill="url(#goldGrad)"/>
+          <path d="M24 13 L28 8 L32 12 L36 8 L40 13 Z" fill="#fef08a"/>
+          <rect x="29" y="50" width="6" height="10" fill="url(#goldGrad)"/>
+          <rect x="19" y="60" width="26" height="10" rx="2" fill="#292524" stroke="#f59e0b" stroke-width="1.1"/>
         </symbol>
 
-        <!-- 6. Medal / Silver Ball / Badge -->
-        <symbol id="ico-medal" viewBox="0 0 64 76">
-          <path d="M22 10 L30 34 L34 34 L42 10 L35 10 L32 23 L29 10 Z" fill="#dc2626"/>
-          <circle cx="32" cy="46" r="16" fill="url(#silverGrad)" stroke="#f8fafc" stroke-width="1.5"/>
-          <polygon points="32,35 35,42 42,42 36.5,46.5 38.5,53.5 32,49 25.5,53.5 27.5,46.5 22,42 29,42" fill="#475569"/>
+        <!-- 6. FA Cup / Domestic Cup: Classic ornate silver trophy with domed lid & finial -->
+        <symbol id="ico-cup" viewBox="0 0 64 78">
+          <!-- Domed lid & finial -->
+          <circle cx="32" cy="8" r="2.6" fill="url(#silverGrad)"/>
+          <path d="M21 16 C23 10 41 10 43 16 Z" fill="url(#silverGrad)"/>
+          <!-- Ornate scrolled handles -->
+          <path d="M20 20 C11 19 10 34 21 38" fill="none" stroke="url(#silverGrad)" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M44 20 C53 19 54 34 43 38" fill="none" stroke="url(#silverGrad)" stroke-width="2.8" stroke-linecap="round"/>
+          <!-- Cup body -->
+          <path d="M20 17 L44 17 L41 39 C40 45 36 49 32 51 C28 49 24 45 23 39 Z" fill="url(#silverGrad)"/>
+          <rect x="29" y="50" width="6" height="10" fill="url(#silverGrad)"/>
+          <rect x="19" y="60" width="26" height="10" rx="2" fill="#1e293b" stroke="#cbd5e1" stroke-width="1"/>
+          <rect x="24" y="63.5" width="16" height="2.8" rx="1" fill="url(#silverGrad)"/>
         </symbol>
 
-        <!-- 7. Golden Star / Plaque Award -->
-        <symbol id="ico-star" viewBox="0 0 64 76">
-          <polygon points="32,10 38,25 54,26 42,36 46,52 32,43 18,52 22,36 10,26 26,25" fill="url(#goldGrad)"/>
-          <rect x="20" y="57" width="24" height="10" rx="2" fill="#1c1917" stroke="#f59e0b" stroke-width="1.2"/>
+        <!-- 7. The Best FIFA Sculpted Trophy: Iconic platinum spire with football on top -->
+        <symbol id="ico-fifa" viewBox="0 0 64 78">
+          <!-- Iconic football sphere -->
+          <circle cx="32" cy="17" r="10" fill="url(#silverGrad)" stroke="#ffffff" stroke-width="0.8"/>
+          <path d="M25 12 Q32 16 39 12 M24 20 Q32 24 40 20 M32 7 L32 27" fill="none" stroke="#64748b" stroke-width="1.1" stroke-opacity="0.7"/>
+          <!-- Sleek tapered spire -->
+          <path d="M28 27 L36 27 L39.5 59 L24.5 59 Z" fill="url(#platinumGrad)"/>
+          <path d="M27.5 31 L36.5 31" stroke="#334155" stroke-width="1.5"/>
+          <rect x="19" y="59" width="26" height="11" rx="2" fill="#0f172a" stroke="#fbbf24" stroke-width="1.2"/>
+          <rect x="24" y="63" width="16" height="3" rx="1" fill="url(#goldGrad)"/>
+        </symbol>
+
+        <!-- 8. UEFA Player of the Year: Iconic sculpted jersey/torso silhouette -->
+        <symbol id="ico-uefa-poty" viewBox="0 0 64 78">
+          <path d="M22 14 L27 11 L32 14 L37 11 L42 14 L48 22 L43 27 L40 24 L40 54 L24 54 L24 24 L21 27 L16 22 Z" fill="url(#silverGrad)"/>
+          <path d="M28 24 L36 24 M28 31 L36 31 M28 38 L36 38" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+          <rect x="20" y="56" width="24" height="13" rx="2" fill="#0f172a" stroke="#94a3b8" stroke-width="1.1"/>
+          <rect x="25" y="61" width="14" height="3" rx="1" fill="url(#goldGrad)"/>
+        </symbol>
+
+        <!-- 9. World Cup Medal & Silver Ball -->
+        <symbol id="ico-medal" viewBox="0 0 64 78">
+          <path d="M21 8 L29 34 L35 34 L43 8 L36 8 L32 23 L28 8 Z" fill="url(#roseGrad)"/>
+          <circle cx="32" cy="48" r="17" fill="url(#silverGrad)" stroke="#ffffff" stroke-width="1.5"/>
+          <circle cx="32" cy="48" r="12.5" fill="none" stroke="#64748b" stroke-width="1"/>
+          <polygon points="32,38 35,44.5 42,45 36.5,49.5 38.5,56.5 32,52.5 25.5,56.5 27.5,49.5 22,45 29,44.5" fill="url(#goldGrad)"/>
+        </symbol>
+
+        <!-- 10. Golden Star / FIFPRO / BBC / PFA Award -->
+        <symbol id="ico-star" viewBox="0 0 64 78">
+          <polygon points="32,10 38.5,25 55,26.5 42.5,37 46.5,53 32,44.5 17.5,53 21.5,37 9,26.5 25.5,25" fill="url(#goldGrad)" stroke="#fef9c3" stroke-width="0.8"/>
+          <rect x="20" y="57" width="24" height="11" rx="2" fill="#1c1917" stroke="#fbbf24" stroke-width="1.2"/>
+          <rect x="25" y="61" width="14" height="2.8" rx="1" fill="url(#goldGrad)"/>
+        </symbol>
+
+        <!-- 11. MBE Cross Medallion -->
+        <symbol id="ico-mbe" viewBox="0 0 64 78">
+          <path d="M24 8 L40 8 L38 28 L26 28 Z" fill="url(#roseGrad)"/>
+          <path d="M29 8 L35 8 L34.5 28 L29.5 28 Z" fill="#f8fafc" fill-opacity="0.55"/>
+          <!-- Cross patonce -->
+          <path d="M29 31 L35 31 L34 44 L47 43 L47 49 L34 48 L35 61 L29 61 L30 48 L17 49 L17 43 L30 44 Z" fill="url(#silverGrad)" stroke="#ffffff" stroke-width="0.9"/>
+          <circle cx="32" cy="46" r="5.5" fill="url(#goldGrad)" stroke="#78350f" stroke-width="1"/>
         </symbol>
       </defs>
     </svg>
 
     <!-- Outer Cabinet Frame -->
     <div class="trophy-cabinet relative rounded-2xl border-2 border-amber-500/35 overflow-hidden text-white">
-      <!-- Glass Reflection Layer -->
+      <!-- Glass Reflection + Animated Metallic Sweep -->
       <div class="cabinet-glass-sheen absolute inset-0 pointer-events-none z-20"></div>
+      <div class="cabinet-sheen-sweep z-20"></div>
 
       <!-- Cabinet Crown / Header -->
       <div class="relative z-10 px-5 sm:px-7 py-4 border-b border-amber-400/20 bg-black/40 flex flex-wrap items-center justify-between gap-3">
@@ -348,7 +450,7 @@ lang: he
                   data-trophy-title="ליגת האלופות לנשים · 2017/18"
                   data-trophy-sub="אולימפיק ליון · זכייה ראשונה מתוך 5"
                   data-trophy-note="עונת הבכורה בליון — טרבל מושלם והזכייה הראשונה שלה באלופות.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(248,250,252,0.2)]"><use href="#ico-uwcl"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-uwcl"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">UWCL</span>
             <span class="text-[9px] font-mono text-amber-300/90">2018 · ליון</span>
@@ -358,7 +460,7 @@ lang: he
                   data-trophy-title="ליגת האלופות לנשים · 2018/19"
                   data-trophy-sub="אולימפיק ליון · זכייה שנייה ברציפות"
                   data-trophy-note="4:1 על ברצלונה בגמר בבודפשט — עונה שבסיומה נבחרה לשחקנית השנה באירופה.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(248,250,252,0.2)]"><use href="#ico-uwcl"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-uwcl"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">UWCL</span>
             <span class="text-[9px] font-mono text-amber-300/90">2019 · ליון</span>
@@ -368,7 +470,7 @@ lang: he
                   data-trophy-title="ליגת האלופות לנשים · 2019/20"
                   data-trophy-sub="אולימפיק ליון · שלוש מתוך שלוש"
                   data-trophy-note="השלימה שלוש עונות רצופות בליון עם אליפות, גביע וליגת האלופות בכל אחת מהן.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(248,250,252,0.2)]"><use href="#ico-uwcl"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-uwcl"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">UWCL</span>
             <span class="text-[9px] font-mono text-amber-300/90">2020 · ליון</span>
@@ -378,7 +480,7 @@ lang: he
                   data-trophy-title="ליגת האלופות לנשים · 2022/23"
                   data-trophy-sub="ברצלונה · מהפך 3:2 על וולפסבורג"
                   data-trophy-note="זכתה באלופות כבר בעונה הראשונה בברצלונה — תוך שהיא מתמודדת עם פציעת ברך.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(248,250,252,0.2)]"><use href="#ico-uwcl"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-uwcl"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">UWCL</span>
             <span class="text-[9px] font-mono text-amber-300/90">2023 · בארסה</span>
@@ -388,7 +490,7 @@ lang: he
                   data-trophy-title="ליגת האלופות לנשים · 2023/24"
                   data-trophy-sub="ברצלונה · זכייה חמישית בקריירה"
                   data-trophy-note="ניצחון 2:0 בגמר בבילבאו על האקסית ליון — תואר חמישי בליגת האלופות.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(248,250,252,0.2)]"><use href="#ico-uwcl"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-uwcl"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">UWCL</span>
             <span class="text-[9px] font-mono text-amber-300/90">2024 · בארסה</span>
@@ -399,7 +501,7 @@ lang: he
                   data-trophy-title="אליפות אירופה · UEFA Euro 2022"
                   data-trophy-sub="נבחרת אנגליה · וומבלי"
                   data-trophy-note="כבשה שער קריטי בחצי הגמר מול שבדיה והניפה תואר אירופי ראשון בוומבלי.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(251,191,36,0.28)]"><use href="#ico-euro"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-euro"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-amber-200">EURO</span>
             <span class="text-[9px] font-mono text-emerald-300">2022 · אנגליה</span>
@@ -409,7 +511,7 @@ lang: he
                   data-trophy-title="אליפות אירופה · UEFA Euro 2025"
                   data-trophy-sub="נבחרת אנגליה · שוויץ (בק-טו-בק)"
                   data-trophy-note="שיחקה את כל הטורניר עם שוק שבורה, כבשה פנדל מכריע מול שבדיה והגנה על התואר.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(251,191,36,0.28)]"><use href="#ico-euro"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-euro"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-amber-200">EURO</span>
             <span class="text-[9px] font-mono text-emerald-300">2025 · אנגליה</span>
@@ -420,7 +522,7 @@ lang: he
                   data-trophy-title="פיינליסימה · UEFA-CONMEBOL 2023"
                   data-trophy-sub="נבחרת אנגליה · מול ברזיל בוומבלי"
                   data-trophy-note="ניצחון בפנדלים על אלופת דרום אמריקה ברזיל לעיני יותר מ-83 אלף צופים.">
-            <svg class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_10px_rgba(251,191,36,0.2)]"><use href="#ico-league"/></svg>
+            <svg viewBox="0 0 64 78" class="w-11 h-14 sm:w-12 sm:h-16"><use href="#ico-finalissima"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">FINALISSIMA</span>
             <span class="text-[9px] font-mono text-emerald-300">2023 · אנגליה</span>
@@ -445,7 +547,7 @@ lang: he
                   data-trophy-sub="ליברפול (2013, 2014) · סיטי (2016) · צ'לסי (2024/25)"
                   data-trophy-note="זכתה באליפות אנגליה עם שלושה מועדונים שונים — כולל עונה ללא הפסד ושער אליפות בצ'לסי.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-league"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-wsl"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-400 text-neutral-950 shadow">×4</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -459,7 +561,7 @@ lang: he
                   data-trophy-sub="אולימפיק ליון (2017/18, 2018/19, 2019/20)"
                   data-trophy-note="שליטה מוחלטת בליגה הצרפתית לאורך כל שלוש העונות שלה בליון.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-league"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-league"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-400 text-neutral-950 shadow">×3</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -473,7 +575,7 @@ lang: he
                   data-trophy-sub="ברצלונה (2022/23, 2023/24)"
                   data-trophy-note="שתי אליפויות ספרד בשתי עונות, כולל עונה מושלמת וקוואדרופל ב-2023/24.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-league"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-league"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-400 text-neutral-950 shadow">×2</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -487,7 +589,7 @@ lang: he
                   data-trophy-sub="מנצ'סטר סיטי (2017, 2020) · צ'לסי (2025)"
                   data-trophy-note="הפכה את כאב ההפסד בגמר 2009 עם סנדרלנד לשלוש הנפות בוומבלי.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-neutral-200 text-neutral-950 shadow">×3</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -501,7 +603,7 @@ lang: he
                   data-trophy-sub="סיטי (2016, 2021/22) · צ'לסי (2024/25, 2025/26)"
                   data-trophy-note="כבשה את שער הניצחון בגמר 2016 במדי סיטי והוסיפה זכיות רצופות בצ'לסי.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-neutral-200 text-neutral-950 shadow">×4</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -515,7 +617,7 @@ lang: he
                   data-trophy-sub="אולימפיק ליון · גביע (2019, 2020) + סופר קאפ (2019)"
                   data-trophy-note="כבשה את הפנדל המכריע מול פ.ס.ז' בגמר הגביע הצרפתי של 2020.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-neutral-200 text-neutral-950 shadow">×3</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -529,7 +631,7 @@ lang: he
                   data-trophy-sub="ברצלונה · גביע (2024) + סופר קאפ (2023, 2024)"
                   data-trophy-note="השלימה זכייה בכל תואר מקומי אפשרי בספרד במדי ברצלונה.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-cup"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-neutral-200 text-neutral-950 shadow">×3</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -542,7 +644,7 @@ lang: he
                   data-trophy-title="אליפות המכללות (NCAA Division I) · 2009"
                   data-trophy-sub="צפון קרוליינה (UNC Tar Heels)"
                   data-trophy-note="השחקנית הבריטית הראשונה בהיסטוריה שזכתה באליפות המכללות בארה&quot;ב.">
-            <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-league"/></svg>
+            <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-league"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">NCAA</span>
             <span class="text-[9px] font-mono text-neutral-400">2009 · UNC</span>
@@ -566,7 +668,7 @@ lang: he
                   data-trophy-title="The Best FIFA Women's Player · 2020"
                   data-trophy-sub="שחקנית השנה בעולם של פיפ&quot;א"
                   data-trophy-note="האנגלייה הראשונה והמגנה הראשונה בהיסטוריה שזכתה בתואר שחקנית השנה בעולם.">
-            <svg class="w-10 h-13 sm:w-11 sm:h-14 drop-shadow-[0_4px_10px_rgba(251,191,36,0.22)]"><use href="#ico-fifa"/></svg>
+            <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-fifa"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-amber-200">The Best</span>
             <span class="text-[9px] font-mono text-neutral-400">2020 · FIFA</span>
@@ -577,7 +679,7 @@ lang: he
                   data-trophy-title="שחקנית השנה באירופה · UEFA 2018/19"
                   data-trophy-sub="UEFA Women's Player of the Year"
                   data-trophy-note="האנגלייה הראשונה שזכתה בתואר שחקנית העונה באירופה של אופ&quot;א.">
-            <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-star"/></svg>
+            <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-uefa-poty"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">UEFA POTY</span>
             <span class="text-[9px] font-mono text-neutral-400">2018/19</span>
@@ -589,7 +691,7 @@ lang: he
                   data-trophy-sub="2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026"
                   data-trophy-note="שיאנית כל הזמנים בהופעות בנבחרת השנה העולמית של ארגון השחקניות.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-star"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-star"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-400 text-neutral-950 shadow">×9</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -602,7 +704,7 @@ lang: he
                   data-trophy-title="מדליות מונדיאל וכדור הכסף"
                   data-trophy-sub="כסף (2023) · ארד (2015) · כדור הכסף (2019) · סגנית בלון ד'אור (2019)"
                   data-trophy-note="השחקנית השנייה בטיבה במונדיאל 2019 וסגנית אלופת העולם ב-2023.">
-            <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-medal"/></svg>
+            <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-medal"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-neutral-200">מונדיאל</span>
             <span class="text-[9px] font-mono text-neutral-400">כסף · ארד</span>
@@ -614,7 +716,7 @@ lang: he
                   data-trophy-sub="BBC Women's Footballer of the Year (2018, 2020)"
                   data-trophy-note="השחקנית האנגלייה הראשונה שזכתה בפרס הנחשב של ה-BBC, ופעמיים בתוך 3 שנים.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-star"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-star"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-400 text-neutral-950 shadow">×2</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -628,7 +730,7 @@ lang: he
                   data-trophy-sub="PFA Women's Players' Player of the Year (2013/14, 2016/17)"
                   data-trophy-note="נבחרה פעמיים על ידי שחקניות הליגה האנגלית לשחקנית הטובה ב-WSL.">
             <div class="relative">
-              <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-star"/></svg>
+              <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-star"/></svg>
               <span class="absolute -top-1 -left-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-400 text-neutral-950 shadow">×2</span>
             </div>
             <div class="trophy-base-shadow"></div>
@@ -641,7 +743,7 @@ lang: he
                   data-trophy-title="עיטור מסדר האימפריה הבריטית (MBE) · 2023"
                   data-trophy-sub="Member of the Order of the British Empire"
                   data-trophy-note="הוענק לה במסדר השנה החדשה של המלך על תרומתה יוצאת הדופן לכדורגל.">
-            <svg class="w-10 h-13 sm:w-11 sm:h-14"><use href="#ico-medal"/></svg>
+            <svg viewBox="0 0 64 78" class="w-10 h-14 sm:w-11 sm:h-14"><use href="#ico-mbe"/></svg>
             <div class="trophy-base-shadow"></div>
             <span class="mt-1.5 text-[10px] font-mono font-bold text-amber-200">MBE</span>
             <span class="text-[9px] font-mono text-neutral-400">2023 · עיטור</span>
