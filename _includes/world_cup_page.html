@@ -66,7 +66,7 @@
           </span>
         </div>
         <span class="text-[11px] font-mono text-neutral-400">
-          {% if is_en %}Click an unlocked star to read her feature · Others filter their group{% else %}לחצו על שחקנית פתוחה לקריאת הכתבה · השאר מסננות את הבית שלהן{% endif %}
+          {% if is_en %}Click any star to open her Brazil 2027 feature page{% else %}לחצו על כל שחקנית לפתיחת עמוד כתבת הצבע שלה{% endif %}
         </span>
       </div>
 
@@ -74,7 +74,7 @@
         {% for star in wc.stars %}
           {% assign star_url = star.article_url_he %}
           {% if is_en and star.article_url_en %}{% assign star_url = star.article_url_en %}{% endif %}
-          {% if star_url %}
+          {% if star.is_published %}
           <a href="{{ star_url | relative_url }}"
              class="group relative rounded-xl overflow-hidden border-2 border-amber-400/75 hover:border-amber-300 bg-black/40 shadow-md shadow-amber-500/10 transition-all hover:-translate-y-1">
             <div class="aspect-square overflow-hidden">
@@ -102,23 +102,23 @@
             </div>
           </a>
           {% else %}
-          <button type="button"
-                  data-select-group="{{ star.group }}"
-                  class="wc-star-group-btn group relative text-start rounded-xl overflow-hidden border border-white/10 hover:border-emerald-400/50 bg-black/30 transition-all hover:-translate-y-0.5">
+          <a href="{{ star_url | relative_url }}"
+             class="group relative text-start rounded-xl overflow-hidden border border-white/15 hover:border-emerald-400/60 bg-black/30 transition-all hover:-translate-y-0.5">
             <div class="aspect-square overflow-hidden">
               <img src="{{ star.image | relative_url }}"
                    alt="{% if is_en %}{{ star.name_en }}{% else %}{{ star.name_he }}{% endif %}"
-                   class="w-full h-full object-cover object-top opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
+                   class="w-full h-full object-cover object-top opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
                    loading="lazy">
             </div>
             <div class="absolute top-2 inset-x-2 flex items-center justify-between gap-1">
-              <span class="px-2 py-0.5 rounded-full text-[9px] font-mono font-semibold bg-black/65 text-neutral-300 border border-white/15 backdrop-blur-sm">
+              <span class="px-2 py-0.5 rounded-full text-[9px] font-mono font-semibold bg-black/65 text-neutral-200 border border-white/15 backdrop-blur-sm">
                 {% if is_en %}Coming Soon{% else %}בקרוב{% endif %}
               </span>
             </div>
             <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent px-2.5 py-2">
-              <div class="text-xs sm:text-sm font-bold text-white/90 truncate">
-                {% if is_en %}{{ star.name_en }}{% else %}{{ star.name_he }}{% endif %}
+              <div class="text-xs sm:text-sm font-bold text-white/95 truncate flex items-center justify-between gap-1">
+                <span class="truncate">{% if is_en %}{{ star.name_en }}{% else %}{{ star.name_he }}{% endif %}</span>
+                <span class="text-emerald-300/80 shrink-0 text-xs">{% if is_en %}→{% else %}←{% endif %}</span>
               </div>
               <div class="text-[10px] font-mono text-neutral-300 flex items-center gap-1 truncate">
                 <span>{{ star.flag }}</span>
@@ -127,7 +127,7 @@
                 <span>{% if is_en %}Grp {{ star.group }}{% else %}בית {{ star.group }}{% endif %}</span>
               </div>
             </div>
-          </button>
+          </a>
           {% endif %}
         {% endfor %}
       </div>

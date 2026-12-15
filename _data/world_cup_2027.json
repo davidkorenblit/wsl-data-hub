@@ -17,7 +17,9 @@
       "country_en": "Brazil",
       "flag": "🇧🇷",
       "group": "A",
-      "image": "/assets/images/world_cup/marta.jpg"
+      "image": "/assets/images/world_cup/marta.jpg",
+      "article_url_he": "/world-cup/marta/",
+      "is_published": false
     },
     {
       "id": "lucy_bronze",
@@ -30,7 +32,8 @@
       "image": "/assets/images/world_cup/lucy_bronze.jpg",
       "article_url_he": "/world-cup/lucy-bronze/",
       "badge_he": "כתבת צבע · לקריאה",
-      "badge_en": "Feature · Read (HE)"
+      "badge_en": "Feature · Read (HE)",
+      "is_published": true
     },
     {
       "id": "alexia_putellas",
@@ -40,7 +43,9 @@
       "country_en": "Spain",
       "flag": "🇪🇸",
       "group": "C",
-      "image": "/assets/images/world_cup/alexia_putellas.jpg"
+      "image": "/assets/images/world_cup/alexia_putellas.jpg",
+      "article_url_he": "/world-cup/alexia-putellas/",
+      "is_published": false
     },
     {
       "id": "sam_kerr",
@@ -50,7 +55,9 @@
       "country_en": "Australia",
       "flag": "🇦🇺",
       "group": "C",
-      "image": "/assets/images/world_cup/sam_kerr.jpg"
+      "image": "/assets/images/world_cup/sam_kerr.jpg",
+      "article_url_he": "/world-cup/sam-kerr/",
+      "is_published": false
     },
     {
       "id": "maika_hamano",
@@ -60,7 +67,9 @@
       "country_en": "Japan",
       "flag": "🇯🇵",
       "group": "G",
-      "image": "/assets/images/world_cup/maika_hamano.jpg"
+      "image": "/assets/images/world_cup/maika_hamano.jpg",
+      "article_url_he": "/world-cup/maika-hamano/",
+      "is_published": false
     },
     {
       "id": "trinity_rodman",
@@ -70,7 +79,9 @@
       "country_en": "USA",
       "flag": "🇺🇸",
       "group": "H",
-      "image": "/assets/images/world_cup/trinity_rodman.jpg"
+      "image": "/assets/images/world_cup/trinity_rodman.jpg",
+      "article_url_he": "/world-cup/trinity-rodman/",
+      "is_published": false
     }
   ],
   "groups": [
