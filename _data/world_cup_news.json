@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:02:52Z",
+  "updated_at": "2026-12-15T01:48:34Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -40,6 +40,16 @@
     }
   ],
   "news": [
+    {
+      "tag": "WORLD CUP",
+      "title": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
+      "summary": "American viewers will have to pay to watch the men’s and women’s tournaments until at least 2034. Fifa no longer seems to care about the growth of the game The 2026 World Cup final drew…",
+      "url": "https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox",
+      "source": "The Guardian",
+      "published_at": "2026-12-14T12:17:33Z",
+      "date": "2026-12-14",
+      "relevance": "world_cup"
+    },
     {
       "tag": "WORLD CUP",
       "title": "The English coaches set to battle the Lionesses in Brazil",
@@ -107,16 +117,6 @@
       "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "published_at": "2026-12-11T22:08:00Z",
-      "date": "2026-12-11",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "USWNT learned World Cup group opponents, now what?",
-      "summary": "U.S. drawn into Group H with Sweden, Philippines and Republic of Ireland",
-      "url": "https://equalizersoccer.com/2026/12/11/uswnt-learned-world-cup-group-opponents-now-what/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-11T20:22:47Z",
       "date": "2026-12-11",
       "relevance": "world_cup"
     }
