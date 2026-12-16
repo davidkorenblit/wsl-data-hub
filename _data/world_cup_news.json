@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:22:06Z",
+  "updated_at": "2026-12-16T17:15:45Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -124,6 +124,28 @@
   "podcasts": [
     {
       "tag": "WORLD CUP",
+      "title": "The Captain with Lindsey Heaps: Women's World Cup Draw Breakdown and CONCACAF W Cup Deep Dive",
+      "summary": "The Captain is back! This month, Lindsey Heaps and Sam Mewis break down the USWNT’s World Cup group, discuss what went right and wrong in the team’s loss to Jamaica, and answer your…",
+      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
+      "source": "The Women's Game",
+      "duration": "56 min",
+      "published_at": "2026-12-16T11:00:00Z",
+      "date": "2026-12-16",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "2027 NWSL schedule takeaways: Super Bowl, World Cup break & more",
+      "summary": "The 2027 NWSL Schedule is here! Yes, get out your pens, mark your calendars, plan your trips to see friends. On this episode of Full Time , host Jillian Sakovits is joined by Tamerra…",
+      "url": "https://shows.acast.com/full-time-a-show-about-womens-soccer/episodes/2027-nwsl-schedule-takeaways-super-bowl-world-cup-break-more",
+      "source": "Full Time (The Athletic)",
+      "duration": "31 min",
+      "published_at": "2026-12-16T10:45:00Z",
+      "date": "2026-12-16",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
       "title": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
       "summary": "Faye Carruthers is joined by Suzy Wrack, Tom Garry and Marva Kreel to dissect the 2027 World Cup draw, review the return of the WSL and discuss the magic of the Women’s FA Cup",
       "url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly",
@@ -164,28 +186,6 @@
       "duration": "42 min",
       "published_at": "2026-12-08T11:29:03Z",
       "date": "2026-12-08",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
-      "summary": "Faye Carruthers is joined by Suzy Wrack, Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland",
-      "url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly",
-      "source": "The Guardian Women's Football Weekly",
-      "duration": "41 min",
-      "published_at": "2026-12-08T10:58:16Z",
-      "date": "2026-12-08",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "Jamaica vs USWNT: Four Things That Went Wrong, What Can Go Right",
-      "summary": "Sam and Becky dive into what led to the USWNT’s historic Semifinal loss to Jamaica - but still find a lot of reasons to believe this team has what it takes this weekend and in Brazil 2027.…",
-      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
-      "source": "The Women's Game",
-      "duration": "27 min",
-      "published_at": "2026-12-03T23:00:00Z",
-      "date": "2026-12-03",
       "relevance": "world_cup"
     }
   ]
