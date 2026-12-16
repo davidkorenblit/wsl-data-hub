@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T01:48:34Z",
-  "window_hours": 24,
+  "updated_at": "2026-12-16T02:22:06Z",
+  "window_hours": 48,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -14,11 +14,32 @@
   },
   "items": [
     {
-      "tag": "BBC SPORT",
-      "text": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+      "tag": "NWSL",
+      "text": "NWSL releases 2027 schedule ahead of historic 15th season",
+      "url": "https://equalizersoccer.com/2026/12/15/nwsl-releases-2027-schedule-ahead-of-historic-15th-season/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-15T16:29:26Z"
+    },
+    {
+      "tag": "ARSENAL",
+      "text": "Cushing leading candidate to become Arsenal head coach",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-14T22:50:52Z"
+      "published_at": "2026-12-15T12:29:24Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/15/england-learn-world-cup-fate-and-chelsea-make-a-statement-womens-football-weekly",
+      "source": "The Guardian",
+      "published_at": "2026-12-15T12:18:47Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "'A lot of confusion' - why isn't Earps starting for London City?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-15T07:16:16Z"
     },
     {
       "tag": "UWCL",
@@ -42,25 +63,11 @@
       "published_at": "2026-12-14T12:17:33Z"
     },
     {
-      "tag": "BBC SPORT",
-      "text": "Ipswich rue 'harsh' red card after Women's FA Cup exit",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr78203gn69go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-14T11:12:28Z"
-    },
-    {
       "tag": "LIVERPOOL",
       "text": "Beata Olsson’s first-half haul fires Liverpool to 4-2 win at Birmingham City",
       "url": "https://shekicks.net/beata-olssons-first-half-haul-fires-liverpool-to-4-2-win-at-birmingham-city/",
       "source": "SheKicks",
       "published_at": "2026-12-14T10:48:33Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "The English coaches set to battle the Lionesses in Brazil",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-14T08:00:26Z"
     }
   ]
 }

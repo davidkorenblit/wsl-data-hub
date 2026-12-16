@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:48:34Z",
+  "updated_at": "2026-12-16T02:22:06Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -40,6 +40,16 @@
     }
   ],
   "news": [
+    {
+      "tag": "WORLD CUP",
+      "title": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
+      "summary": "Faye Carruthers is joined by Suzy Wrack , Tom Garry and Marva Kreel to dissect the 2027 World Cup draw, review the return of the WSL and discuss the magic of the Women’s FA Cup The road to…",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/15/england-learn-world-cup-fate-and-chelsea-make-a-statement-womens-football-weekly",
+      "source": "The Guardian",
+      "published_at": "2026-12-15T12:18:47Z",
+      "date": "2026-12-15",
+      "relevance": "world_cup"
+    },
     {
       "tag": "WORLD CUP",
       "title": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
@@ -109,19 +119,20 @@
       "published_at": "2026-12-11T22:42:40Z",
       "date": "2026-12-11",
       "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "BBC Women's Football Weekly",
-      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T22:08:00Z",
-      "date": "2026-12-11",
-      "relevance": "world_cup"
     }
   ],
   "podcasts": [
+    {
+      "tag": "WORLD CUP",
+      "title": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
+      "summary": "Faye Carruthers is joined by Suzy Wrack, Tom Garry and Marva Kreel to dissect the 2027 World Cup draw, review the return of the WSL and discuss the magic of the Women’s FA Cup",
+      "url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly",
+      "source": "The Guardian Women's Football Weekly",
+      "duration": "44 min",
+      "published_at": "2026-12-15T12:18:47Z",
+      "date": "2026-12-15",
+      "relevance": "world_cup"
+    },
     {
       "tag": "WORLD CUP",
       "title": "2027 Women’s World Cup draw reaction: What USWNT’s group means for title hopes",
@@ -175,17 +186,6 @@
       "duration": "27 min",
       "published_at": "2026-12-03T23:00:00Z",
       "date": "2026-12-03",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "TWG Live! presented by Verizon: USWNT vs. Jamaica w/Ali Riley",
-      "summary": "A Stunned USWNT Falls to Jamaica. Sam and Ali Riley react just moments after the USA’s shocking exit from the CONCACAF Championship where they leave with one World Cup qualification and…",
-      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
-      "source": "The Women's Game",
-      "duration": "1h 13m",
-      "published_at": "2026-12-02T05:22:00Z",
-      "date": "2026-12-02",
       "relevance": "world_cup"
     }
   ]
