@@ -178,6 +178,14 @@
   ],
   "videos": [
     {
+      "id": "chelsea_lcl_04_putellas_goal_annotated",
+      "match": "Chelsea 5-1 London City Lionesses",
+      "web_path": "/assets/videos/mw12/chelsea_lcl_04_putellas_goal_annotated.mp4",
+      "timestamp_range": "06:35–06:50 (Freeze-Frame מצויר)",
+      "size_kb": 3800,
+      "caption_he": "שער פוטייאס — גרסת Freeze-Frame עם 3 הפריימים המצוירים: לוסי ברונז עוזבת את העמדה, החור שנפתח מאחוריה והשער."
+    },
+    {
       "id": "chelsea_lcl_01_box_gap",
       "match": "Chelsea 5-1 London City Lionesses",
       "web_path": "/assets/videos/mw12/chelsea_lcl_01_box_gap.mp4",
