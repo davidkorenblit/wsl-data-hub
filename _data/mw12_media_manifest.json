@@ -164,16 +164,6 @@
       "timestamp_seconds": 380,
       "caption_en": "Second 2 of City's 2nd goal clip: rebound / Wamser handball moment.",
       "caption_he": "שנייה 2 בקליפ השער השני של סיטי — רגע הריבאונד ויד האלוהים של וואמזר."
-    },
-    {
-      "id": "city_palace_02_late_penalty_06s",
-      "match": "Crystal Palace 2-2 Manchester City",
-      "web_path": "/assets/images/mw12/city_palace_02_late_penalty_06s.jpg",
-      "source_key": "palace_vs_city",
-      "timestamp": "08:08.6 (clip 0.6s)",
-      "timestamp_seconds": 489,
-      "caption_en": "0.6s into late penalty clip: contact on Fuka Tsunoda inside Man City's box.",
-      "caption_he": "שנייה 0.6 בקליפ הפנדל המאוחר — רגע העבירה על פוקה טסונודה ברחבת סיטי."
     }
   ],
   "videos": [
@@ -184,14 +174,6 @@
       "timestamp_range": "06:35–06:50 (Freeze-Frame מצויר)",
       "size_kb": 3800,
       "caption_he": "שער פוטייאס — גרסת Freeze-Frame עם 3 הפריימים המצוירים: לוסי ברונז עוזבת את העמדה, החור שנפתח מאחוריה והשער."
-    },
-    {
-      "id": "chelsea_lcl_01_box_gap",
-      "match": "Chelsea 5-1 London City Lionesses",
-      "web_path": "/assets/videos/mw12/chelsea_lcl_01_box_gap.mp4",
-      "timestamp_range": "02:00-02:14",
-      "size_kb": 3218,
-      "caption_he": "הפער המרכזי הענק על סף הרחבה של לונדון סיטי במהלך שהוביל לשער השלישי של צ'לסי."
     },
     {
       "id": "chelsea_lcl_02_bronze_right",
