@@ -1098,6 +1098,27 @@ lang: he
       <!-- SPOTLIGHT #5: ELLIE CARPENTER & CHELSEA ASYMMETRY -->
       <div id="spotlight-view-carpenter" class="hidden space-y-5">
 
+        <!-- FULL COLUMN DRAFT READER & EDITOR (CARPENTER / CHELSEA) -->
+        <div class="bg-white dark:bg-[#121215] border border-blue-500/40 rounded-xl overflow-hidden shadow-sm">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 טיוטת הטור — אלי קארפנטר וצ'לסי (קריאה + עריכה)</h3>
+              <p class="text-[11px] text-neutral-500">משלב את הפתיחה שלך, הניתוח הטקטי מ־MW12, מספרי המיקומים ווידאו ה־Freeze-Frame · נשמר אוטומטית בדפדפן</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="carpenter-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="carpenter-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-blue-600 hover:bg-blue-500 text-white">✏️ ערוך טקסט</button>
+              <button id="carpenter-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="carpenter-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="carpenter-full-preview" dir="rtl" class="p-5 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-3 max-h-[640px] overflow-y-auto"></div>
+          <div id="carpenter-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="carpenter-full-textarea" rows="18" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+          </div>
+        </div>
+
         <!-- Narrative & Tactical Thesis Card -->
         <div class="bg-blue-50/70 dark:bg-[#0d1626]/70 border border-blue-500/35 rounded-xl p-4 text-xs leading-relaxed text-neutral-700 dark:text-blue-100/90 space-y-1.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -3938,8 +3959,72 @@ lang: he
   let ecSortCol = "xa_p90";
   let ecSortDir = "desc";
 
+  const CARPENTER_DRAFT_KEY = "wsl_admin_carpenter_full_draft_v1";
+  let carpenterDraftEditing = false;
+
+  function getCarpenterDraftText() {
+    try {
+      const saved = localStorage.getItem(CARPENTER_DRAFT_KEY);
+      if (saved && saved.trim()) return saved;
+    } catch (_) {}
+    return CARPENTER_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderCarpenterDraft() {
+    const prev = document.getElementById("carpenter-full-preview");
+    const ta = document.getElementById("carpenter-full-textarea");
+    const txt = getCarpenterDraftText();
+    if (prev) prev.innerHTML = typeof renderMw12Markdown === "function" ? renderMw12Markdown(txt) : renderSimpleMdHtml(txt);
+    if (ta && !carpenterDraftEditing) ta.value = txt;
+  }
+
+  document.getElementById("carpenter-full-toggle-edit")?.addEventListener("click", () => {
+    carpenterDraftEditing = !carpenterDraftEditing;
+    const prev = document.getElementById("carpenter-full-preview");
+    const wrap = document.getElementById("carpenter-full-editor-wrap");
+    const ta = document.getElementById("carpenter-full-textarea");
+    const btn = document.getElementById("carpenter-full-toggle-edit");
+    if (carpenterDraftEditing) {
+      if (ta) ta.value = getCarpenterDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      btn.textContent = "👁 חזור לתצוגת קריאה";
+    } else {
+      renderCarpenterDraft();
+      wrap?.classList.add("hidden");
+      prev?.classList.remove("hidden");
+      btn.textContent = "✏️ ערוך טקסט";
+    }
+  });
+
+  document.getElementById("carpenter-full-textarea")?.addEventListener("input", e => {
+    try { localStorage.setItem(CARPENTER_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("carpenter-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("carpenter-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getCarpenterDraftText());
+    const btn = document.getElementById("carpenter-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("carpenter-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getCarpenterDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "ellie_carpenter_column_draft.md";
+    a.click();
+  });
+
   function renderCarpenterSpotlight() {
     if (!CARPENTER_SPOTLIGHT) return;
+    renderCarpenterDraft();
 
     const ecHmGrid = document.getElementById("ec-heatmaps-grid");
     if (ecHmGrid && CARPENTER_SPOTLIGHT.heatmaps) {
