@@ -4526,8 +4526,8 @@ lang: he
     const chelseaPos = d.chelsea_lcl_match_positions;
     const pitchSvg = document.getElementById("mw12-chelsea-pitch-svg");
     const posTable = document.getElementById("mw12-chelsea-pos-table");
-    if (pitchSvg && chelseaPos && chelseaPos.season_cumulative_heatmaps_through_mw12) {
-      const players = chelseaPos.season_cumulative_heatmaps_through_mw12;
+    if (pitchSvg && chelseaPos && Array.isArray(chelseaPos.starters)) {
+      const players = chelseaPos.starters.filter(s => s.season_cumulative_spatial_105x68);
       const sx = x => (Number(x) / 105) * 525;
       const sy = y => (Number(y) / 68) * 340;
       const roleColor = r => {
@@ -4547,11 +4547,12 @@ lang: he
         '<text x="515" y="330" text-anchor="end" font-size="10" fill="#38bdf8" font-family="monospace">צד ימין (y=68) · 52% מהתקפות צ\'לסי ב-1H</text>'
       ];
       players.forEach(p => {
-        const cx = sx(p.avg_x), cy = sy(p.avg_y), col = roleColor(p.mw12_role);
+        const sp = p.season_cumulative_spatial_105x68;
+        const cx = sx(sp.avg_x), cy = sy(sp.avg_y), col = roleColor(p.position_label);
         const last = String(p.player_name || "").split(" ").slice(-1)[0];
-        parts.push(`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="15" fill="${col}" fill-opacity="0.22" stroke="${col}" stroke-width="2"><title>${p.player_name} (${p.mw12_role}) | avg X: ${p.avg_x}m, avg Y: ${p.avg_y}m | Right lane: ${p.right_lane_pct}% | Left lane: ${p.left_lane_pct}%</title></circle>`);
+        parts.push(`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="15" fill="${col}" fill-opacity="0.22" stroke="${col}" stroke-width="2"><title>${p.player_name} (${p.position_label}) | avg X: ${sp.avg_x}m, avg Y: ${sp.avg_y}m | Right lane: ${sp.right_lane_pct}% | Left lane: ${sp.left_lane_pct}%</title></circle>`);
         parts.push(`<text x="${cx.toFixed(1)}" y="${(cy + 3).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff" font-family="monospace">${p.shirt_number || ""}</text>`);
-        parts.push(`<text x="${cx.toFixed(1)}" y="${(cy + 26).toFixed(1)}" text-anchor="middle" font-size="10" font-weight="700" fill="#e5e7eb">${last} (${p.avg_x}m)</text>`);
+        parts.push(`<text x="${cx.toFixed(1)}" y="${(cy + 26).toFixed(1)}" text-anchor="middle" font-size="10" font-weight="700" fill="#e5e7eb">${last} (${sp.avg_x.toFixed(0)}m)</text>`);
       });
       pitchSvg.innerHTML = parts.join("\n");
       if (posTable) {
@@ -4560,15 +4561,18 @@ lang: he
             <tr><th class="px-2 py-1.5">שחקנית</th><th class="px-2 py-1.5">תפקיד</th><th class="px-2 py-1.5">avg X</th><th class="px-2 py-1.5">חצי יריבה</th><th class="px-2 py-1.5">שליש 3</th><th class="px-2 py-1.5">ימין%</th><th class="px-2 py-1.5">שמאל%</th></tr>
           </thead>
           <tbody class="divide-y divide-neutral-200 dark:divide-neutral-800 font-mono">
-            ${players.map(p => `<tr>
+            ${players.map(p => {
+              const sp = p.season_cumulative_spatial_105x68;
+              return `<tr>
               <td class="px-2 py-1 font-sans font-semibold text-neutral-900 dark:text-white">${p.player_name}</td>
-              <td class="px-2 py-1 text-neutral-500">${p.mw12_role}</td>
-              <td class="px-2 py-1 font-bold text-blue-600 dark:text-blue-400">${p.avg_x}m</td>
-              <td class="px-2 py-1">${p.opp_half_pct}%</td>
-              <td class="px-2 py-1">${p.final_third_pct}%</td>
-              <td class="px-2 py-1 text-sky-600 dark:text-sky-400">${p.right_lane_pct}%</td>
-              <td class="px-2 py-1 text-amber-600 dark:text-amber-400">${p.left_lane_pct}%</td>
-            </tr>`).join("")}
+              <td class="px-2 py-1 text-neutral-500">${p.position_label}</td>
+              <td class="px-2 py-1 font-bold text-blue-600 dark:text-blue-400">${sp.avg_x.toFixed(1)}m</td>
+              <td class="px-2 py-1">${sp.opp_half_pct}%</td>
+              <td class="px-2 py-1">${sp.final_third_pct}%</td>
+              <td class="px-2 py-1 text-sky-600 dark:text-sky-400">${sp.right_lane_pct}%</td>
+              <td class="px-2 py-1 text-amber-600 dark:text-amber-400">${sp.left_lane_pct}%</td>
+            </tr>`;
+            }).join("")}
           </tbody></table>`;
       }
     }
