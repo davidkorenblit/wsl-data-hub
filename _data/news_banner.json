@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T17:15:45Z",
-  "window_hours": 48,
+  "updated_at": "2026-12-17T13:08:45Z",
+  "window_hours": 24,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -14,46 +14,60 @@
   },
   "items": [
     {
-      "tag": "MAN UTD",
-      "text": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
-      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
-      "source": "The Guardian",
-      "published_at": "2026-12-16T08:00:32Z"
+      "tag": "CHELSEA",
+      "text": "Brighton vs Chelsea Prediction: WSL Betting Tips",
+      "url": "https://shekicks.net/brighton-vs-chelsea-betting-tips-our-wsl-prediction/",
+      "source": "SheKicks",
+      "published_at": "2026-12-17T13:01:15Z"
     },
     {
-      "tag": "NWSL",
-      "text": "NWSL releases 2027 schedule ahead of historic 15th season",
-      "url": "https://equalizersoccer.com/2026/12/15/nwsl-releases-2027-schedule-ahead-of-historic-15th-season/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-15T16:29:26Z"
+      "tag": "ENGLAND",
+      "text": "England's World Cup group stage TV picks revealed",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T13:00:10Z"
+    },
+    {
+      "tag": "ASTON VILLA",
+      "text": "Aston Villa vs London City Lionesses Prediction: Our WSL Betting Tips",
+      "url": "https://shekicks.net/aston-villa-vs-london-city-lionesses-prediction-our-wsl-betting-tips/",
+      "source": "SheKicks",
+      "published_at": "2026-12-17T12:51:15Z"
+    },
+    {
+      "tag": "SPURS",
+      "text": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
+      "source": "The Guardian",
+      "published_at": "2026-12-17T12:10:37Z"
     },
     {
       "tag": "ARSENAL",
-      "text": "Cushing leading candidate to become Arsenal head coach",
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "text": "Russo scores hat-trick as Arsenal thrash Inter",
+      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-15T12:29:24Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
-      "url": "https://www.theguardian.com/football/audio/2026/dec/15/england-learn-world-cup-fate-and-chelsea-make-a-statement-womens-football-weekly",
-      "source": "The Guardian",
-      "published_at": "2026-12-15T12:18:47Z"
+      "published_at": "2026-12-17T11:53:02Z"
     },
     {
       "tag": "BBC SPORT",
-      "text": "'A lot of confusion' - why isn't Earps starting for London City?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss",
+      "text": "Earps saves five penalties in London City shootout win",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-15T07:16:16Z"
+      "published_at": "2026-12-17T10:06:15Z"
     },
     {
       "tag": "UWCL",
-      "text": "Champions League jeopardy - Women's Football Weekly podcast",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-14T18:09:00Z"
+      "text": "Athenea del Castillo inspires Real Madrid to 6-1 Champions League rout of Roma",
+      "url": "https://shekicks.net/athenea-del-castillo-inspires-real-madrid-to-6-1-champions-league-rout-of-roma/",
+      "source": "SheKicks",
+      "published_at": "2026-12-17T06:49:08Z"
+    },
+    {
+      "tag": "ARSENAL",
+      "text": "Chelsea seal top-four spot, City and Arsenal in playoffs, Bayern stun Barça: WCL league phase finale – as it happened",
+      "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+      "source": "The Guardian",
+      "published_at": "2026-12-16T22:25:19Z"
     }
   ]
 }

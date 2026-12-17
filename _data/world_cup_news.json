@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:15:45Z",
+  "updated_at": "2026-12-17T13:08:45Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -40,6 +40,36 @@
     }
   ],
   "news": [
+    {
+      "tag": "WORLD CUP",
+      "title": "England's World Cup group stage TV picks revealed",
+      "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T13:00:10Z",
+      "date": "2026-12-17",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Le Tissier dreaming of World Cup with England",
+      "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T08:14:46Z",
+      "date": "2026-12-17",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Lauletta’s XI: World Cup draw thoughts and random NWSL musings",
+      "summary": "Here are 11 thoughts from the World Cup draw plus the latest from around NWSL. Let’s dig in I – The U.S. should coast through Group H Yes, stranger things have happened. But the United…",
+      "url": "https://equalizersoccer.com/2026/12/16/laulettas-xi-world-cup-draw-thoughts-and-random-nwsl-musings/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-16T19:10:30Z",
+      "date": "2026-12-16",
+      "relevance": "world_cup"
+    },
     {
       "tag": "WORLD CUP",
       "title": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
@@ -88,36 +118,6 @@
       "source": "The Equalizer",
       "published_at": "2026-12-12T21:48:36Z",
       "date": "2026-12-12",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
-      "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026…",
-      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T16:23:43Z",
-      "date": "2026-12-12",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "Matildas’ World Cup group with Spain and Argentina could be a blessing in disguise | Sam Lewis",
-      "summary": "Australia to also face Malawi in Group C in 2027 global tournament Joe Montemurro’s side to begin campaign against reigning champions “Brilliant, that’s what you want.” That was coach Joe…",
-      "url": "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T00:08:31Z",
-      "date": "2026-12-12",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
-      "summary": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023…",
-      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T22:42:40Z",
-      "date": "2026-12-11",
       "relevance": "world_cup"
     }
   ],
