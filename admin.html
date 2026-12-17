@@ -926,6 +926,27 @@ lang: he
       <!-- SPOTLIGHT #4: LEAH WILLIAMSON (ARSENAL) -->
       <div id="spotlight-view-williamson" class="hidden space-y-5">
 
+        <!-- FULL COLUMN DRAFT READER & EDITOR (LEAH WILLIAMSON) -->
+        <div class="bg-white dark:bg-[#121215] border border-red-500/40 rounded-xl overflow-hidden shadow-sm">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 טיוטת הטור — ליאה וויליאמסון (קריאה + עריכה)</h3>
+              <p class="text-[11px] text-neutral-500">הטקסט שלך (עם תיקוני המספרים והכתיב בלבד, בלי גרפים) · נשמר אוטומטית בדפדפן</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="williamson-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="williamson-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-red-600 hover:bg-red-500 text-white">✏️ ערוך טקסט</button>
+              <button id="williamson-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="williamson-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="williamson-full-preview" dir="rtl" class="p-5 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-3 max-h-[640px] overflow-y-auto"></div>
+          <div id="williamson-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="williamson-full-textarea" rows="18" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+          </div>
+        </div>
+
         <!-- Narrative & Data Thesis Card -->
         <div class="bg-red-50/70 dark:bg-[#221012]/70 border border-red-500/35 rounded-xl p-4 text-xs leading-relaxed text-neutral-700 dark:text-red-100/90 space-y-1.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -3612,8 +3633,72 @@ lang: he
       </div>`;
   }
 
+  const WILLIAMSON_DRAFT_KEY = "wsl_admin_williamson_full_draft_v1";
+  let williamsonDraftEditing = false;
+
+  function getWilliamsonDraftText() {
+    try {
+      const saved = localStorage.getItem(WILLIAMSON_DRAFT_KEY);
+      if (saved && saved.trim()) return saved;
+    } catch (_) {}
+    return WILLIAMSON_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderWilliamsonDraft() {
+    const prev = document.getElementById("williamson-full-preview");
+    const ta = document.getElementById("williamson-full-textarea");
+    const txt = getWilliamsonDraftText();
+    if (prev) prev.innerHTML = typeof renderMw12Markdown === "function" ? renderMw12Markdown(txt) : renderSimpleMdHtml(txt);
+    if (ta && !williamsonDraftEditing) ta.value = txt;
+  }
+
+  document.getElementById("williamson-full-toggle-edit")?.addEventListener("click", () => {
+    williamsonDraftEditing = !williamsonDraftEditing;
+    const prev = document.getElementById("williamson-full-preview");
+    const wrap = document.getElementById("williamson-full-editor-wrap");
+    const ta = document.getElementById("williamson-full-textarea");
+    const btn = document.getElementById("williamson-full-toggle-edit");
+    if (williamsonDraftEditing) {
+      if (ta) ta.value = getWilliamsonDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      btn.textContent = "👁 חזור לתצוגת קריאה";
+    } else {
+      renderWilliamsonDraft();
+      wrap?.classList.add("hidden");
+      prev?.classList.remove("hidden");
+      btn.textContent = "✏️ ערוך טקסט";
+    }
+  });
+
+  document.getElementById("williamson-full-textarea")?.addEventListener("input", e => {
+    try { localStorage.setItem(WILLIAMSON_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("williamson-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("williamson-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getWilliamsonDraftText());
+    const btn = document.getElementById("williamson-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("williamson-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getWilliamsonDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "leah_williamson_column_draft.md";
+    a.click();
+  });
+
   function renderWilliamsonSpotlight() {
     if (!WILLIAMSON_SPOTLIGHT) return;
+    renderWilliamsonDraft();
     renderWilliamsonScatter();
 
     const lwHmWrap = document.getElementById("lw-heatmap-wrap");
