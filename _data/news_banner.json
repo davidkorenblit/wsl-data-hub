@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:08:45Z",
+  "updated_at": "2026-12-18T12:49:16Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -13,6 +13,27 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "ARSENAL",
+      "text": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T08:00:04Z"
+    },
+    {
+      "tag": "NWSL",
+      "text": "Analyzing the recruitment of NWSL teams in 2026: Part One",
+      "url": "https://equalizersoccer.com/2026/12/17/analyzing-the-recruitment-of-all-16-nwsl-teams-in-2026-part-one/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-17T22:56:32Z"
+    },
+    {
+      "tag": "NWSL",
+      "text": "USWNT announces January 2027 NWSL-only camp roster",
+      "url": "https://equalizersoccer.com/2026/12/17/uswnt-announces-january-2027-nwsl-only-camp-roster/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-17T16:01:00Z"
+    },
     {
       "tag": "CHELSEA",
       "text": "Brighton vs Chelsea Prediction: WSL Betting Tips",
@@ -33,41 +54,6 @@
       "url": "https://shekicks.net/aston-villa-vs-london-city-lionesses-prediction-our-wsl-betting-tips/",
       "source": "SheKicks",
       "published_at": "2026-12-17T12:51:15Z"
-    },
-    {
-      "tag": "SPURS",
-      "text": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
-      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
-      "source": "The Guardian",
-      "published_at": "2026-12-17T12:10:37Z"
-    },
-    {
-      "tag": "ARSENAL",
-      "text": "Russo scores hat-trick as Arsenal thrash Inter",
-      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-17T11:53:02Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "Earps saves five penalties in London City shootout win",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-17T10:06:15Z"
-    },
-    {
-      "tag": "UWCL",
-      "text": "Athenea del Castillo inspires Real Madrid to 6-1 Champions League rout of Roma",
-      "url": "https://shekicks.net/athenea-del-castillo-inspires-real-madrid-to-6-1-champions-league-rout-of-roma/",
-      "source": "SheKicks",
-      "published_at": "2026-12-17T06:49:08Z"
-    },
-    {
-      "tag": "ARSENAL",
-      "text": "Chelsea seal top-four spot, City and Arsenal in playoffs, Bayern stun Barça: WCL league phase finale – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-      "source": "The Guardian",
-      "published_at": "2026-12-16T22:25:19Z"
     }
   ]
 }
