@@ -81,7 +81,9 @@
       "group": "H",
       "image": "/assets/images/world_cup/trinity_rodman.jpg",
       "article_url_he": "/world-cup/trinity-rodman/",
-      "is_published": false
+      "badge_he": "כתבת צבע · לקריאה",
+      "badge_en": "Feature · Read (HE)",
+      "is_published": true
     }
   ],
   "groups": [

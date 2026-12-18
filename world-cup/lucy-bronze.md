@@ -103,6 +103,27 @@ lang: he
     border: 1px solid rgba(217, 174, 84, 0.48);
     box-shadow: inset 0 1px 0 rgba(253, 230, 138, 0.2), 0 4px 14px rgba(0,0,0,0.45);
   }
+  .career-panel {
+    background: linear-gradient(180deg, #0c1218 0%, #090d12 100%);
+    box-shadow: inset 0 1px 0 rgba(16, 185, 129, 0.2), 0 16px 40px rgba(0, 0, 0, 0.35);
+  }
+  .career-rail {
+    position: relative;
+  }
+  .career-rail::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    bottom: 8px;
+    right: 11px;
+    width: 2px;
+    background: linear-gradient(180deg, rgba(251, 191, 36, 0.7) 0%, rgba(16, 185, 129, 0.55) 55%, rgba(251, 191, 36, 0.3) 100%);
+  }
+  .career-node-dot {
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 0 0 4px #0b1016, 0 0 12px rgba(251, 191, 36, 0.45);
+  }
 </style>
 
 <article class="max-w-4xl mx-auto" dir="rtl">
@@ -774,12 +795,95 @@ lang: he
     </div>
   </section>
 
+  <!-- CAREER PATH & DEFINING MOMENTS -->
+  <section id="lucy-career-path" class="mb-12" aria-label="מסלול הקריירה והרגעים הגדולים של לוסי ברונז">
+    <div class="career-panel rounded-2xl border border-emerald-500/30 overflow-hidden text-white">
+      <div class="px-5 sm:px-7 py-4 border-b border-emerald-500/20 bg-black/40 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-emerald-300/90 font-bold">
+            CAREER PATH & DEFINING MOMENTS · מסלול הקריירה
+          </div>
+          <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight mt-0.5">
+            מסנדרלנד עד פסגת אירופה — התחנות והרגעים של לוסי ברונז
+          </h2>
+        </div>
+        <div class="text-[11px] font-mono text-neutral-400">
+          2007 – 2026 · 7 מועדונים · 3 מדינות
+        </div>
+      </div>
+
+      <div class="p-5 sm:p-7">
+        <ol class="career-rail space-y-5">
+          <li class="relative pr-9">
+            <span class="career-node-dot absolute right-1.5 top-1.5 w-3 h-3 rounded-full bg-amber-400"></span>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="text-[11px] font-mono font-bold text-amber-300">2007–2010</span>
+              <span class="text-sm sm:text-base font-bold text-white">סנדרלנד & אוניברסיטת צפון קרוליינה (UNC)</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-amber-400/15 text-amber-200 border border-amber-400/30">אליפות NCAA</span>
+            </div>
+            <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+              בגיל 17 נבחרה לשחקנית המשחק בגמר ה-FA Cup מול ארסנל, ואז טסה לארה"ב והפכה לבריטית הראשונה בהיסטוריה שזוכה באליפות המכללות (NCAA 2009) עם UNC.
+            </p>
+          </li>
+
+          <li class="relative pr-9">
+            <span class="career-node-dot absolute right-1.5 top-1.5 w-3 h-3 rounded-full bg-emerald-400"></span>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="text-[11px] font-mono font-bold text-emerald-300">2010–2017</span>
+              <span class="text-sm sm:text-base font-bold text-white">אברטון ← ליברפול ← מנצ'סטר סיטי</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/15 text-emerald-200 border border-emerald-500/30">3× WSL · 2× PFA</span>
+            </div>
+            <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+              שיקמה עצמה לבד מקרע ב-ACL בגיל 20, זכתה בשתי אליפויות אנגליה רצופות בליברפול (2013, 2014) ובאליפות וגביעים בסיטי, ובמקביל התפוצצה במונדיאל 2015 בקנדה (מדליית ארד) עם שער ענק מול נורווגיה.
+            </p>
+          </li>
+
+          <li class="relative pr-9">
+            <span class="career-node-dot absolute right-1.5 top-1.5 w-3 h-3 rounded-full bg-amber-400"></span>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="text-[11px] font-mono font-bold text-amber-300">2017–2020</span>
+              <span class="text-sm sm:text-base font-bold text-white">אולימפיק ליון — שושלת שלושת הטרבלים</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-amber-400/15 text-amber-200 border border-amber-400/30">3× UWCL ברציפות</span>
+            </div>
+            <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+              3 עונות, 3 זכיות רצופות בליגת האלופות, 3 אליפויות צרפת. נבחרה לשחקנית השנה באירופה (UEFA 2019), זכתה בכדור הכסף במונדיאל 2019 ובפרס The Best של פיפ"א ב-2020 (המגנה הראשונה אי פעם).
+            </p>
+          </li>
+
+          <li class="relative pr-9">
+            <span class="career-node-dot absolute right-1.5 top-1.5 w-3 h-3 rounded-full bg-emerald-400"></span>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="text-[11px] font-mono font-bold text-emerald-300">2020–2024</span>
+              <span class="text-sm sm:text-base font-bold text-white">חזרה לסיטי ← ברצלונה & אלופת אירופה</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/15 text-emerald-200 border border-emerald-500/30">EURO 2022 · 2× UWCL</span>
+            </div>
+            <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+              הניפה את יורו 2022 בוומבלי (כולל שער בחצי הגמר מול שוודיה), והשלימה בברצלונה שתי זכיות נוספות באלופות (2023, 2024) וקוואדרופל היסטורי — תוך שהיא משחקת גם עם קרע במיניסקוס.
+            </p>
+          </li>
+
+          <li class="relative pr-9">
+            <span class="career-node-dot absolute right-1.5 top-1.5 w-3 h-3 rounded-full bg-amber-400"></span>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="text-[11px] font-mono font-bold text-amber-300">2024–2026</span>
+              <span class="text-sm sm:text-base font-bold text-white">צ'לסי, יורו 2025 עם שוק שבורה ו-150 הופעות</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-amber-400/15 text-amber-200 border border-amber-400/30">EURO 2025 · 150 Caps</span>
+            </div>
+            <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">
+              זכתה בטרבל מקומי בצ'לסי (2024/25), הגנה על תואר אלופת אירופה ביורו 2025 בשוויץ כשהיא משחקת עם שוק שבורה וכובשת פנדל מכריע מול שוודיה, חשפה בפומבי את אבחנת האוטיזם וה-ADHD שלה, ועברה לתפקד גם כבלמית מובילה לקראת ברזיל 2027.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
   <!-- Bottom Navigation -->
   <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-neutral-200 dark:border-neutral-800 text-xs font-mono">
     <a href="{{ '/world-cup/' | relative_url }}" class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400 hover:underline font-semibold">
       <span>→ חזרה לעמוד גביע העולם ברזיל 2027</span>
     </a>
-    <span class="text-neutral-400">כתבות צבע · 1 מתוך 6 פתוחות</span>
+    <span class="text-neutral-400">כתבות צבע · 2 מתוך 6 פתוחות</span>
   </div>
 
 </article>
