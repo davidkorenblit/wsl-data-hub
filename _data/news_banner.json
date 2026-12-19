@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:49:16Z",
+  "updated_at": "2026-12-19T12:12:52Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -14,46 +14,60 @@
   },
   "items": [
     {
+      "tag": "NWSL",
+      "text": "Analyzing the recruitment of NWSL teams in 2026: Part Two",
+      "url": "https://equalizersoccer.com/2026/12/18/analyzing-the-recruitment-of-nwsl-teams-in-2026-part-two/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-18T20:56:13Z"
+    },
+    {
+      "tag": "SHEKICKS",
+      "text": "Eintracht Frankfurt sink SC Freiburg 3-0 with three first-half goals",
+      "url": "https://shekicks.net/eintracht-frankfurt-sink-sc-freiburg-3-0-with-three-first-half-goals/",
+      "source": "SheKicks",
+      "published_at": "2026-12-18T20:48:21Z"
+    },
+    {
       "tag": "ARSENAL",
-      "text": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
-      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "text": "Nick Cushing officially departs Denver Summit, takes job at Arsenal",
+      "url": "https://equalizersoccer.com/2026/12/18/nick-cushing-officially-departs-denver-summit-takes-job-at-arsenal/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-18T18:21:05Z"
+    },
+    {
+      "tag": "ARSENAL",
+      "text": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
       "source": "The Guardian",
-      "published_at": "2026-12-18T08:00:04Z"
+      "published_at": "2026-12-18T17:00:12Z"
     },
     {
-      "tag": "NWSL",
-      "text": "Analyzing the recruitment of NWSL teams in 2026: Part One",
-      "url": "https://equalizersoccer.com/2026/12/17/analyzing-the-recruitment-of-all-16-nwsl-teams-in-2026-part-one/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-17T22:56:32Z"
-    },
-    {
-      "tag": "NWSL",
-      "text": "USWNT announces January 2027 NWSL-only camp roster",
-      "url": "https://equalizersoccer.com/2026/12/17/uswnt-announces-january-2027-nwsl-only-camp-roster/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-17T16:01:00Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Brighton vs Chelsea Prediction: WSL Betting Tips",
-      "url": "https://shekicks.net/brighton-vs-chelsea-betting-tips-our-wsl-prediction/",
-      "source": "SheKicks",
-      "published_at": "2026-12-17T13:01:15Z"
-    },
-    {
-      "tag": "ENGLAND",
-      "text": "England's World Cup group stage TV picks revealed",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+      "tag": "ARSENAL",
+      "text": "Why Arsenal spent £850k to make Cushing head coach",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-17T13:00:10Z"
+      "published_at": "2026-12-18T17:00:07Z"
     },
     {
-      "tag": "ASTON VILLA",
-      "text": "Aston Villa vs London City Lionesses Prediction: Our WSL Betting Tips",
-      "url": "https://shekicks.net/aston-villa-vs-london-city-lionesses-prediction-our-wsl-betting-tips/",
+      "tag": "MAN UTD",
+      "text": "Manchester United vs Tottenham Hotspur prediction: our WSL betting tips",
+      "url": "https://shekicks.net/manchester-united-vs-tottenham-hotspur-prediction-wsl-betting-tips/",
       "source": "SheKicks",
-      "published_at": "2026-12-17T12:51:15Z"
+      "published_at": "2026-12-18T14:45:21Z"
+    },
+    {
+      "tag": "WEST HAM",
+      "text": "West Ham vs Birmingham City Prediction: Our WSL Betting Tips",
+      "url": "https://shekicks.net/west-ham-vs-birmingham-city-prediction-our-wsl-betting-tips/",
+      "source": "SheKicks",
+      "published_at": "2026-12-18T14:20:26Z"
+    },
+    {
+      "tag": "ARSENAL",
+      "text": "Arsenal to face PSG in Champions League play-off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-18T12:57:18Z"
     }
   ]
 }

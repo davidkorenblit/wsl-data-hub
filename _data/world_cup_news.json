@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:49:16Z",
+  "updated_at": "2026-12-19T12:12:52Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -92,16 +92,6 @@
     },
     {
       "tag": "WORLD CUP",
-      "title": "The English coaches set to battle the Lionesses in Brazil",
-      "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-14T08:00:26Z",
-      "date": "2026-12-14",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
       "title": "Have Hayes' once-intimidating USA lost their aura?",
       "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
@@ -117,6 +107,16 @@
       "url": "https://equalizersoccer.com/2026/12/12/easiest-group-group-of-death-how-concacaf-teams-fared-in-the-world-cup-draw/",
       "source": "The Equalizer",
       "published_at": "2026-12-12T21:48:36Z",
+      "date": "2026-12-12",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+      "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026…",
+      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T16:23:43Z",
       "date": "2026-12-12",
       "relevance": "world_cup"
     }
