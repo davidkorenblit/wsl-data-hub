@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:12:52Z",
+  "updated_at": "2026-12-20T12:20:30Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -14,60 +14,39 @@
   },
   "items": [
     {
-      "tag": "NWSL",
-      "text": "Analyzing the recruitment of NWSL teams in 2026: Part Two",
-      "url": "https://equalizersoccer.com/2026/12/18/analyzing-the-recruitment-of-nwsl-teams-in-2026-part-two/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-18T20:56:13Z"
-    },
-    {
-      "tag": "SHEKICKS",
-      "text": "Eintracht Frankfurt sink SC Freiburg 3-0 with three first-half goals",
-      "url": "https://shekicks.net/eintracht-frankfurt-sink-sc-freiburg-3-0-with-three-first-half-goals/",
-      "source": "SheKicks",
-      "published_at": "2026-12-18T20:48:21Z"
-    },
-    {
       "tag": "ARSENAL",
-      "text": "Nick Cushing officially departs Denver Summit, takes job at Arsenal",
-      "url": "https://equalizersoccer.com/2026/12/18/nick-cushing-officially-departs-denver-summit-takes-job-at-arsenal/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-18T18:21:05Z"
-    },
-    {
-      "tag": "ARSENAL",
-      "text": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
-      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+      "text": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
       "source": "The Guardian",
-      "published_at": "2026-12-18T17:00:12Z"
+      "published_at": "2026-12-20T12:17:04Z"
     },
     {
-      "tag": "ARSENAL",
-      "text": "Why Arsenal spent £850k to make Cushing head coach",
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "tag": "WSL",
+      "text": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-18T17:00:07Z"
+      "published_at": "2026-12-19T18:37:52Z"
     },
     {
-      "tag": "MAN UTD",
-      "text": "Manchester United vs Tottenham Hotspur prediction: our WSL betting tips",
-      "url": "https://shekicks.net/manchester-united-vs-tottenham-hotspur-prediction-wsl-betting-tips/",
-      "source": "SheKicks",
-      "published_at": "2026-12-18T14:45:21Z"
-    },
-    {
-      "tag": "WEST HAM",
-      "text": "West Ham vs Birmingham City Prediction: Our WSL Betting Tips",
-      "url": "https://shekicks.net/west-ham-vs-birmingham-city-prediction-our-wsl-betting-tips/",
-      "source": "SheKicks",
-      "published_at": "2026-12-18T14:20:26Z"
-    },
-    {
-      "tag": "ARSENAL",
-      "text": "Arsenal to face PSG in Champions League play-off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "tag": "CHELSEA",
+      "text": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-18T12:57:18Z"
+      "published_at": "2026-12-19T18:37:44Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Potter winner sends Chelsea seven points clear with 2-1 victory at Brighton",
+      "url": "https://shekicks.net/potter-winner-sends-chelsea-seven-points-clear-with-2-1-victory-at-brighton/",
+      "source": "SheKicks",
+      "published_at": "2026-12-19T17:49:41Z"
+    },
+    {
+      "tag": "ASTON VILLA",
+      "text": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "source": "The Guardian",
+      "published_at": "2026-12-19T15:36:58Z"
     }
   ]
 }
