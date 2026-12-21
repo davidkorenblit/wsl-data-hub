@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:20:30Z",
+  "updated_at": "2026-12-21T15:26:26Z",
   "window_hours": 24,
   "language": "en",
   "sources": [
@@ -14,39 +14,60 @@
   },
   "items": [
     {
-      "tag": "ARSENAL",
-      "text": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
-      "source": "The Guardian",
-      "published_at": "2026-12-20T12:17:04Z"
+      "tag": "WEST HAM",
+      "text": "Holloway and Effa Effa earn Birmingham City 2-1 win at West Ham",
+      "url": "https://shekicks.net/holloway-and-effa-effa-earn-birmingham-city-2-1-win-at-west-ham/",
+      "source": "SheKicks",
+      "published_at": "2026-12-21T11:48:30Z"
     },
     {
       "tag": "WSL",
-      "text": "Earps saves penalty on WSL return in narrow London City win over Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-19T18:37:52Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-19T18:37:44Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Potter winner sends Chelsea seven points clear with 2-1 victory at Brighton",
-      "url": "https://shekicks.net/potter-winner-sends-chelsea-seven-points-clear-with-2-1-victory-at-brighton/",
-      "source": "SheKicks",
-      "published_at": "2026-12-19T17:49:41Z"
-    },
-    {
-      "tag": "ASTON VILLA",
-      "text": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "text": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
       "source": "The Guardian",
-      "published_at": "2026-12-19T15:36:58Z"
+      "published_at": "2026-12-21T11:23:09Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+      "source": "The Guardian",
+      "published_at": "2026-12-21T11:08:29Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "'I felt I was representing all girls' - life as a female Premier League official",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-21T06:49:31Z"
+    },
+    {
+      "tag": "WSL",
+      "text": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-20T22:21:59Z"
+    },
+    {
+      "tag": "EVERTON",
+      "text": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
+      "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
+      "source": "The Guardian",
+      "published_at": "2026-12-20T21:38:38Z"
+    },
+    {
+      "tag": "WEST HAM",
+      "text": "Birmingham beat West Ham to end five-game losing run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-20T20:17:05Z"
+    },
+    {
+      "tag": "LIVERPOOL",
+      "text": "Palace earn draw at Liverpool but drop into relegation play-off spot",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-20T20:05:15Z"
     }
   ]
 }
