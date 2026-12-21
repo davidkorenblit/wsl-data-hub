@@ -11,6 +11,13 @@ Whenever a session requires **pulling existing data from the database** or **che
    - **Guided Exercise Mode:** translate the user's analytical idea into a clear SQL exercise (tables, filters, expected output schema) so the user writes the SQL manually.
    - **Independent Thinking Mode:** let the user draft both the pseudo-logic and the SQL query themselves; provide review, hints, and refinements only when asked.
 
+## DB Access, Approval & Script Reuse
+
+- **Sync local repo first:** At the start of a new session (before checking local `_data/` or querying the DB for recent matchweeks), run `git pull --ff-only` to pull any automated GitHub Actions updates.
+- **DB first — no external fallback:** Never pull or scrape data from FotMob or the web when that data belongs in the database.
+- **Re-prompt on unapproved DB access:** If a DB permission/network request is not approved or times out, pause and re-prompt the user for approval instead of silently falling back to web/FotMob pulls.
+- **No duplicate one-off DB scripts:** Do not keep writing the same boilerplate DB connection/query script from scratch — reuse a single standard DB query script/helper.
+
 ## SQL Review Rubric (User-Written SQL)
 
 When reviewing SQL written manually by the user, always evaluate across three dimensions:

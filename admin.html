@@ -1120,8 +1120,8 @@ lang: he
         <div class="bg-white dark:bg-[#121215] border border-blue-500/40 rounded-xl overflow-hidden shadow-sm">
           <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 טיוטת הטור — אלי קארפנטר וצ'לסי (קריאה + עריכה)</h3>
-              <p class="text-[11px] text-neutral-500">משלב את הפתיחה שלך, הניתוח הטקטי מ־MW12, מספרי המיקומים ווידאו ה־Freeze-Frame · נשמר אוטומטית בדפדפן</p>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 טיוטת הטור המשולבת — צ'לסי, אלי קארפנטר והמערך של בומפסטור (קריאה + עריכה)</h3>
+              <p class="text-[11px] text-neutral-500">משלב את שני הטקסטים: קארפנטר/ברונז, וולש+פוטר, קישור מחליף, השוואת מעברים 25/26 מול 26/27 וצפיפות קווים · נשמר אוטומטית בדפדפן</p>
             </div>
             <div class="flex flex-wrap items-center gap-1.5">
               <span id="carpenter-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
@@ -1136,6 +1136,107 @@ lang: he
               class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
           </div>
         </div>
+
+        <!-- NEW: 25/26 vs 26/27 Transitions, Walsh+Potter On/Off & Compactness Collapsible Tables -->
+        <details open class="bg-white dark:bg-[#121215] border border-indigo-500/35 rounded-xl overflow-hidden shadow-sm">
+          <summary class="px-4 py-3 cursor-pointer select-none flex flex-wrap items-center justify-between gap-2 border-b border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-[#18181c]">
+            <div>
+              <span class="text-sm font-bold text-neutral-900 dark:text-white">📊 השכבה השנייה (DB מאומת עד MW13): מעברים 25/26 מול 26/27 · וולש+פוטר · צפיפות קווים</span>
+              <p class="text-[11px] text-neutral-500">נתונים מ־Supabase `raw.shots` / `raw.match_player_stats` ו־S3 Bronze (132 מש' 25/26 + MW1–MW13 26/27)</p>
+            </div>
+            <span class="text-[11px] font-mono text-indigo-500">לחץ לפתיחה/סגירה</span>
+          </summary>
+          <div class="p-4 space-y-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <!-- Transitions 25/26 vs 26/27 -->
+              <div class="border border-neutral-200 dark:border-neutral-800 rounded-lg overflow-hidden">
+                <div class="px-3 py-2 bg-neutral-100 dark:bg-[#18181c] text-xs font-bold text-neutral-800 dark:text-neutral-200">⚡ הגנת מעברים (FastBreak) — 25/26 מול 26/27</div>
+                <table class="w-full text-xs text-right border-collapse">
+                  <thead class="bg-neutral-50 dark:bg-[#141418] text-neutral-500 border-b border-neutral-200 dark:border-neutral-800">
+                    <tr>
+                      <th class="px-2.5 py-1.5">תקופה</th>
+                      <th class="px-2.5 py-1.5">ספיגות/מש'</th>
+                      <th class="px-2.5 py-1.5">xGA/מש'</th>
+                      <th class="px-2.5 py-1.5">בעיטות FB</th>
+                      <th class="px-2.5 py-1.5">שערי FB</th>
+                      <th class="px-2.5 py-1.5">FB xGA/מש'</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-neutral-200 dark:divide-neutral-800/70 font-mono">
+                    <tr><td class="px-2.5 py-1.5 font-sans">25/26 מלא (22 מש')</td><td class="px-2.5 py-1.5">0.91</td><td class="px-2.5 py-1.5">1.16</td><td class="px-2.5 py-1.5">23 (1.05)</td><td class="px-2.5 py-1.5 text-rose-500">3</td><td class="px-2.5 py-1.5 text-rose-500">0.241 (20.7%)</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">25/26 עד MW13 (13 מש')</td><td class="px-2.5 py-1.5">0.62</td><td class="px-2.5 py-1.5">1.01</td><td class="px-2.5 py-1.5">14 (1.08)</td><td class="px-2.5 py-1.5 text-amber-500">1</td><td class="px-2.5 py-1.5 text-amber-500">0.203</td></tr>
+                    <tr class="bg-emerald-500/10 font-semibold"><td class="px-2.5 py-1.5 font-sans">26/27 עד MW13 (13 מש')</td><td class="px-2.5 py-1.5 text-emerald-500">0.54</td><td class="px-2.5 py-1.5 text-emerald-500">0.71</td><td class="px-2.5 py-1.5 text-emerald-500">3 (0.23)</td><td class="px-2.5 py-1.5 text-emerald-500">0</td><td class="px-2.5 py-1.5 text-emerald-500">0.020 (-92%!)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Walsh + Potter On/Off & Midfield 5 -->
+              <div class="border border-neutral-200 dark:border-neutral-800 rounded-lg overflow-hidden">
+                <div class="px-3 py-2 bg-neutral-100 dark:bg-[#18181c] text-xs font-bold text-neutral-800 dark:text-neutral-200">🎛️ וולש + פוטר On/Off והקישור (MW1–MW13)</div>
+                <table class="w-full text-xs text-right border-collapse">
+                  <thead class="bg-neutral-50 dark:bg-[#141418] text-neutral-500 border-b border-neutral-200 dark:border-neutral-800">
+                    <tr>
+                      <th class="px-2.5 py-1.5">שחקנית / צמד</th>
+                      <th class="px-2.5 py-1.5">דק' / מש'</th>
+                      <th class="px-2.5 py-1.5">avg X</th>
+                      <th class="px-2.5 py-1.5">הגנה/90</th>
+                      <th class="px-2.5 py-1.5">עברו/90</th>
+                      <th class="px-2.5 py-1.5">תרומה בולטת</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-neutral-200 dark:divide-neutral-800/70 font-mono">
+                    <tr class="bg-blue-500/10"><td class="px-2.5 py-1.5 font-sans font-semibold">וולש + פוטר פותחות</td><td class="px-2.5 py-1.5">8 מש'</td><td class="px-2.5 py-1.5">57.9 / 50.1</td><td class="px-2.5 py-1.5">—</td><td class="px-2.5 py-1.5">—</td><td class="px-2.5 py-1.5 font-sans text-emerald-500 font-semibold">7W-1D-0L (2.75 PPG)</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">בלי שתיהן יחד</td><td class="px-2.5 py-1.5">5 מש'</td><td class="px-2.5 py-1.5">—</td><td class="px-2.5 py-1.5">—</td><td class="px-2.5 py-1.5">—</td><td class="px-2.5 py-1.5 font-sans text-amber-500">3W-2D-0L (2.20 PPG)</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">אלקסיה פוטר</td><td class="px-2.5 py-1.5">688'</td><td class="px-2.5 py-1.5">50.09m</td><td class="px-2.5 py-1.5 text-emerald-500 font-semibold">5.49</td><td class="px-2.5 py-1.5 text-emerald-500">0.39</td><td class="px-2.5 py-1.5 font-sans">עוגן אחורי (7.8m מאחורי וולש)</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">קירה וולש</td><td class="px-2.5 py-1.5">871'</td><td class="px-2.5 py-1.5">57.90m</td><td class="px-2.5 py-1.5">2.69</td><td class="px-2.5 py-1.5">0.62</td><td class="px-2.5 py-1.5 font-sans">8.16 שליש אחרון/90 (#1)</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">סיוקה נוסקן</td><td class="px-2.5 py-1.5">661'</td><td class="px-2.5 py-1.5">67.81m</td><td class="px-2.5 py-1.5">2.18</td><td class="px-2.5 py-1.5">0.82</td><td class="px-2.5 py-1.5 font-sans">0.67 xG+xA/90 · 8.71 רחבה/90</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">ויקה קפטיין</td><td class="px-2.5 py-1.5">772'</td><td class="px-2.5 py-1.5">63.87m</td><td class="px-2.5 py-1.5">3.61</td><td class="px-2.5 py-1.5">0.93</td><td class="px-2.5 py-1.5 font-sans">54.8% באגף/כיס ימין</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">ארין קאתברט (מדגם קטן)</td><td class="px-2.5 py-1.5">237'</td><td class="px-2.5 py-1.5">64.04m</td><td class="px-2.5 py-1.5">3.80</td><td class="px-2.5 py-1.5 text-rose-500">1.27</td><td class="px-2.5 py-1.5 font-sans">10.14 חילוצים/90 · 14m מעל פוטר</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Compactness + CB Comparison strip -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div class="border border-neutral-200 dark:border-neutral-800 rounded-lg overflow-hidden">
+                <div class="px-3 py-2 bg-neutral-100 dark:bg-[#18181c] text-xs font-bold text-neutral-800 dark:text-neutral-200">🛡️ השוואת בלמיות — 25/26 (ברייט/גירמה) מול 26/27 (MW1–MW13)</div>
+                <table class="w-full text-xs text-right border-collapse">
+                  <thead class="bg-neutral-50 dark:bg-[#141418] text-neutral-500 border-b border-neutral-200 dark:border-neutral-800">
+                    <tr>
+                      <th class="px-2.5 py-1.5">בלמית (עונה)</th>
+                      <th class="px-2.5 py-1.5">דק'</th>
+                      <th class="px-2.5 py-1.5">avg X</th>
+                      <th class="px-2.5 py-1.5">הגנה/90</th>
+                      <th class="px-2.5 py-1.5">עברו/90</th>
+                      <th class="px-2.5 py-1.5">ספיגות/פתיחה</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-neutral-200 dark:divide-neutral-800/70 font-mono">
+                    <tr><td class="px-2.5 py-1.5 font-sans">מילי ברייט (25/26)</td><td class="px-2.5 py-1.5">1,184'</td><td class="px-2.5 py-1.5">36.12m</td><td class="px-2.5 py-1.5">8.97</td><td class="px-2.5 py-1.5 text-amber-500">0.46</td><td class="px-2.5 py-1.5">0.86 (1.32 xGA)</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">נעמי גירמה (25/26)</td><td class="px-2.5 py-1.5">756'</td><td class="px-2.5 py-1.5">42.01m</td><td class="px-2.5 py-1.5">6.43</td><td class="px-2.5 py-1.5 text-rose-500">0.83</td><td class="px-2.5 py-1.5 text-rose-500">1.43</td></tr>
+                    <tr class="bg-sky-500/10"><td class="px-2.5 py-1.5 font-sans font-semibold">לוסי ברונז (26/27)</td><td class="px-2.5 py-1.5">1,058'</td><td class="px-2.5 py-1.5">48.28m</td><td class="px-2.5 py-1.5 text-emerald-500 font-semibold">9.70</td><td class="px-2.5 py-1.5 text-emerald-500">0.26</td><td class="px-2.5 py-1.5">0.58</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">וירלה בורמן (26/27)</td><td class="px-2.5 py-1.5">724'</td><td class="px-2.5 py-1.5">41.33m</td><td class="px-2.5 py-1.5">6.59</td><td class="px-2.5 py-1.5">0.66</td><td class="px-2.5 py-1.5 text-emerald-500">0.43</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">קדישה בוקאנן (26/27)</td><td class="px-2.5 py-1.5">636'</td><td class="px-2.5 py-1.5">36.80m</td><td class="px-2.5 py-1.5">5.80</td><td class="px-2.5 py-1.5 text-emerald-500">0.14</td><td class="px-2.5 py-1.5">0.50</td></tr>
+                    <tr><td class="px-2.5 py-1.5 font-sans">נטלי ביורן (26/27)</td><td class="px-2.5 py-1.5">278'</td><td class="px-2.5 py-1.5">36.26m</td><td class="px-2.5 py-1.5">5.18</td><td class="px-2.5 py-1.5 text-emerald-500">0.00</td><td class="px-2.5 py-1.5">0.67</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="border border-neutral-200 dark:border-neutral-800 rounded-lg p-3 text-xs space-y-2">
+                <div class="font-bold text-neutral-800 dark:text-neutral-200">📐 צפיפות קווים ומבנה חוד (2026/27 · 105×68m · MW1–MW13)</div>
+                <div class="grid grid-cols-4 gap-2 text-center font-mono">
+                  <div class="p-2 rounded bg-neutral-100 dark:bg-[#18181c]"><div class="text-[10px] text-neutral-500 font-sans">בלמיות</div><div class="font-bold text-blue-500">40.7m</div></div>
+                  <div class="p-2 rounded bg-neutral-100 dark:bg-[#18181c]"><div class="text-[10px] text-neutral-500 font-sans">פיבוט</div><div class="font-bold text-indigo-500">54.0m</div></div>
+                  <div class="p-2 rounded bg-neutral-100 dark:bg-[#18181c]"><div class="text-[10px] text-neutral-500 font-sans">עשיריות</div><div class="font-bold text-purple-500">65.2m</div></div>
+                  <div class="p-2 rounded bg-neutral-100 dark:bg-[#18181c]"><div class="text-[10px] text-neutral-500 font-sans">חוד</div><div class="font-bold text-emerald-500">70.2m</div></div>
+                </div>
+                <p class="text-neutral-600 dark:text-neutral-300 leading-relaxed">• <strong>פריסה אנכית משוקללת (CB→חוד):</strong> <span class="font-mono font-semibold text-emerald-500">26.6m</span> (לא משוקלל: <span class="font-mono">29.5m</span>).</p>
+                <p class="text-neutral-600 dark:text-neutral-300 leading-relaxed">• <strong>חלוצה בודדת (8 מש'):</strong> <span class="font-mono">6W-2D-0L</span> · <span class="font-mono">21–2</span> · <span class="font-mono text-emerald-500">0.62 xGA/מש'</span> | <strong>2 חלוצות (4 מש'):</strong> <span class="font-mono">3W-1D-0L</span> · <span class="font-mono">13–4</span> · <span class="font-mono text-amber-500">0.84 xGA/מש'</span>.</p>
+              </div>
+            </div>
+          </div>
+        </details>
 
         <!-- Narrative & Tactical Thesis Card -->
         <div class="bg-blue-50/70 dark:bg-[#0d1626]/70 border border-blue-500/35 rounded-xl p-4 text-xs leading-relaxed text-neutral-700 dark:text-blue-100/90 space-y-1.5">
@@ -3813,7 +3914,7 @@ lang: he
   let ecSortCol = "xa_p90";
   let ecSortDir = "desc";
 
-  const CARPENTER_DRAFT_KEY = "wsl_admin_carpenter_full_draft_v2";
+  const CARPENTER_DRAFT_KEY = "wsl_admin_carpenter_full_draft_v3";
   let carpenterDraftEditing = false;
 
   function getCarpenterDraftText() {
