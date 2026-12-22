@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:26:26Z",
+  "updated_at": "2026-12-22T14:03:48Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -112,12 +112,12 @@
     },
     {
       "tag": "WORLD CUP",
-      "title": "Matildas’ World Cup group with Spain and Argentina could be a blessing in disguise | Sam Lewis",
-      "summary": "Australia to also face Malawi in Group C in 2027 global tournament Joe Montemurro’s side to begin campaign against reigning champions “Brilliant, that’s what you want.” That was coach Joe…",
-      "url": "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T00:08:31Z",
-      "date": "2026-12-12",
+      "title": "BBC Women's Football Weekly",
+      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-11T22:08:00Z",
+      "date": "2026-12-11",
       "relevance": "world_cup"
     }
   ],
@@ -178,15 +178,15 @@
       "relevance": "world_cup"
     },
     {
-      "tag": "WORLD CUP",
-      "title": "Ranking USWNT players’ roster importance & how the 2027 Women’s World Cup draw works",
-      "summary": "On this episode of Full Time , host Jillian Sakovits joins The Athletic’s Meg Linehan and Tamerra Griffin to rank the USWNT roster by importance and discuss their ‘squad ladder’ analysis…",
-      "url": "https://shows.acast.com/full-time-a-show-about-womens-soccer/episodes/ranking-uswnt-players-roster-importance-how-the-2027-womens",
+      "tag": "INTL",
+      "title": "USWNT 2027 January camp roster: Why Andi Sullivan is back & a first call-up for Ally Lemos",
+      "summary": "On Thursday, Emma Hayes announced her 26-player USWNT roster for the upcoming January 2027 training camp in Southern California. So, who made the cut and what will be at stake during this…",
+      "url": "https://shows.acast.com/full-time-a-show-about-womens-soccer/episodes/uswnt-2027-january-camp-roster-why-andi-sullivan-is-back",
       "source": "Full Time (The Athletic)",
       "duration": "42 min",
-      "published_at": "2026-12-08T11:29:03Z",
-      "date": "2026-12-08",
-      "relevance": "world_cup"
+      "published_at": "2026-12-18T10:35:55Z",
+      "date": "2026-12-18",
+      "relevance": "international"
     }
   ]
 }

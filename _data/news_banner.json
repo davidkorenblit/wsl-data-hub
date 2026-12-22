@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T15:26:26Z",
-  "window_hours": 24,
+  "updated_at": "2026-12-22T14:03:48Z",
+  "window_hours": 48,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -13,6 +13,34 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "GUARDIAN",
+      "text": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T12:25:34Z"
+    },
+    {
+      "tag": "ARSENAL",
+      "text": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/22/arsenal-nick-cushing-tottenham-manchester-city-womens-football-weekly-podcast",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T11:54:45Z"
+    },
+    {
+      "tag": "GERMANY",
+      "text": "Peddemors scores and assists as VfL Wolfsburg beat Union Berlin 4-1",
+      "url": "https://shekicks.net/peddemors-scores-and-assists-as-vfl-wolfsburg-beat-union-berlin-4-1/",
+      "source": "SheKicks",
+      "published_at": "2026-12-22T08:48:56Z"
+    },
+    {
+      "tag": "NWSL",
+      "text": "A visual look at the 2027 NWSL schedule",
+      "url": "https://equalizersoccer.com/2026/12/21/a-visual-look-at-the-2027-nwsl-schedule/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-21T20:36:45Z"
+    },
     {
       "tag": "WEST HAM",
       "text": "Holloway and Effa Effa earn Birmingham City 2-1 win at West Ham",
@@ -28,13 +56,6 @@
       "published_at": "2026-12-21T11:23:09Z"
     },
     {
-      "tag": "CHELSEA",
-      "text": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-      "source": "The Guardian",
-      "published_at": "2026-12-21T11:08:29Z"
-    },
-    {
       "tag": "BBC SPORT",
       "text": "'I felt I was representing all girls' - life as a female Premier League official",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
@@ -47,27 +68,6 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "published_at": "2026-12-20T22:21:59Z"
-    },
-    {
-      "tag": "EVERTON",
-      "text": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
-      "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
-      "source": "The Guardian",
-      "published_at": "2026-12-20T21:38:38Z"
-    },
-    {
-      "tag": "WEST HAM",
-      "text": "Birmingham beat West Ham to end five-game losing run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-20T20:17:05Z"
-    },
-    {
-      "tag": "LIVERPOOL",
-      "text": "Palace earn draw at Liverpool but drop into relegation play-off spot",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-20T20:05:15Z"
     }
   ]
 }
