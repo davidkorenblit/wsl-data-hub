@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:03:48Z",
+  "updated_at": "2026-12-23T13:51:24Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -42,6 +42,26 @@
   "news": [
     {
       "tag": "WORLD CUP",
+      "title": "Sam Kerr’s Chelsea backflip puts her back in global spotlight in time for a last hurrah | Sam Lewis",
+      "summary": "The Matildas striker’s brief stay at Gotham FC makes more sense with a Women’s Champions League up for grabs before a World Cup next year Farewell, Gotham FC. We hardly knew ye. Barely six…",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/23/sam-kerr-chelsea-gotham-backflip-football-matildas",
+      "source": "The Guardian",
+      "published_at": "2026-12-23T06:10:33Z",
+      "date": "2026-12-23",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T16:41:08Z",
+      "date": "2026-12-22",
+      "relevance": "world_cup"
+    },
+    {
+      "tag": "WORLD CUP",
       "title": "England's World Cup group stage TV picks revealed",
       "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
@@ -72,26 +92,6 @@
     },
     {
       "tag": "WORLD CUP",
-      "title": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
-      "summary": "American viewers will have to pay to watch the men’s and women’s tournaments until at least 2034. Fifa no longer seems to care about the growth of the game The 2026 World Cup final drew…",
-      "url": "https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox",
-      "source": "The Guardian",
-      "published_at": "2026-12-14T12:17:33Z",
-      "date": "2026-12-14",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "Have Hayes' once-intimidating USA lost their aura?",
-      "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-13T08:42:42Z",
-      "date": "2026-12-13",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
       "title": "Easiest Group? Group of Death? How Concacaf teams fared in the World Cup draw",
       "summary": "The World Cup begins in 194 days. Here is a look at each Concacaf team's group.",
       "url": "https://equalizersoccer.com/2026/12/12/easiest-group-group-of-death-how-concacaf-teams-fared-in-the-world-cup-draw/",
@@ -102,21 +102,21 @@
     },
     {
       "tag": "WORLD CUP",
-      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
-      "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026…",
-      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T16:23:43Z",
-      "date": "2026-12-12",
+      "title": "USWNT learned World Cup group opponents, now what?",
+      "summary": "U.S. drawn into Group H with Sweden, Philippines and Republic of Ireland",
+      "url": "https://equalizersoccer.com/2026/12/11/uswnt-learned-world-cup-group-opponents-now-what/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-11T20:22:47Z",
+      "date": "2026-12-11",
       "relevance": "world_cup"
     },
     {
       "tag": "WORLD CUP",
-      "title": "BBC Women's Football Weekly",
-      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+      "title": "England drawn with Colombia for 2027 Women's World Cup",
+      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-11T22:08:00Z",
+      "published_at": "2026-12-11T17:44:45Z",
       "date": "2026-12-11",
       "relevance": "world_cup"
     }
