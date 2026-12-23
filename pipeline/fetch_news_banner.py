@@ -78,6 +78,12 @@ RSS_FEEDS: List[Dict[str, str]] = [
         "url": "https://news.google.com/rss/search?q=(%22WSL%22+OR+%22Women%27s+Super+League%22+OR+%22Chelsea+Women%22+OR+%22Tottenham+Women%22+OR+%22Arsenal+Women%22)+(sign+OR+signs+OR+signing+OR+transfer+OR+loan+OR+joins)+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
         "transfers_only": "1",
     },
+    {
+        "source": "Global Transfers Feed",
+        "short_tag": "TRANSFERS",
+        "url": "https://news.google.com/rss/search?q=(%22NWSL%22+OR+%22Liga+F%22+OR+%22Barcelona+Femeni%22+OR+%22Lyon+Women%22+OR+%22OL+Lyonnes%22+OR+%22Bayern+Munich+Women%22)+(sign+OR+signs+OR+signing+OR+transfer+OR+loan+OR+joins)+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "transfers_only": "1",
+    },
 ]
 
 # Transfer & rumour detection patterns (used for daily Transfers & Rumours digest)
@@ -897,7 +903,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             window_days=args.transfers_days,
             max_items=10,
         )
-        tr_sources = list(dict.fromkeys([*active_sources, "WSL Transfers Feed"]))
+        tr_sources = list(dict.fromkeys([*active_sources, "WSL Transfers Feed", "Global Transfers Feed"]))
         tr_payload = build_transfers_payload(
             pairs=tr_pairs,
             now=now,

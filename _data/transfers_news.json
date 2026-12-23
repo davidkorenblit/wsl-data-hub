@@ -1,12 +1,13 @@
 {
-  "updated_at": "2026-12-23T11:53:33Z",
+  "updated_at": "2026-12-23T12:00:10Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
     "The Guardian",
     "SheKicks",
     "The Equalizer",
-    "WSL Transfers Feed"
+    "WSL Transfers Feed",
+    "Global Transfers Feed"
   ],
   "labels": {
     "he": "העברות ושמועות",
@@ -47,6 +48,28 @@
       "date": "2026-12-23"
     },
     {
+      "tag": "TRANSFERS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Portland Thorns Sign Collegiate Standout Midfielder Amanda Schlueter - Portland Thorns",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSDZnUXp3T1VOalJsdWpPbzJaMWlBUlpscEdxVWxRdmdvWXBQT0swRkM0NWlIeGQtRXRHQ1A4c0FlaUlkWm9Bd19qa010YUY0WnJQS0ZuMGhnWlZzWlhYdC1CQ3MzczNWaXY4UHNiVEdPUkdXVjlDNUk0MnJ2dTFhSGswbTh5dFY3cWltVklXQ0JHYjRvbHhjYjR6cDI?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-22T20:17:22Z",
+      "date": "2026-12-22"
+    },
+    {
+      "tag": "NWSL",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "NWSL's Denver Summit set to sign Kenza Dali from San Diego Wave - sources - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVREZTNwNlhEYm1rZnoxeUVlTE52TFNCYXlmN0h3dDNFNjEtY01uN2lCVFZGVThUZW5PUVR4UHktemdKUVFUdnFOZHpGYkVBVEJPZGpHR3NoYjNJVEg3RHU3RTd4emhSR05OUkJ4RFRsdnZlQlVwSS0ycUY0THBkWlA0blRUSGxLS0FVdFdLaHlSTFB3R3duMXNxTmMwcGRuOVE?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-22T14:59:00Z",
+      "date": "2026-12-22"
+    },
+    {
       "tag": "SPURS",
       "status": "official",
       "status_he": "רשמי",
@@ -58,6 +81,17 @@
       "date": "2026-12-22"
     },
     {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "MSU's Kaleigh McPherson signs with NWSL's Orlando Pride SC - WLNS 6 News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0ljVVF4LXF3c1ZCbWx6ajVvN0dXdFc5SG9jLW5IdVVERDA3d0ZEQ2VjSnAyZkxOVnpyWXNMcGdIM2lkMWpvSWVDdjNsMUtKZFk5V2pKTTN4SWthRFhySWRCV1BOZkhQV0Q3blZvNE1hdzg1WTlMUG1lZ0ZIZ05UeU5HWGxuS2x0aTBIVklkWVZmMm5LVzNfTQ?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-21T23:38:21Z",
+      "date": "2026-12-21"
+    },
+    {
       "tag": "CHELSEA",
       "status": "official",
       "status_he": "רשמי",
@@ -66,6 +100,17 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkFxeU9acThDdU9EaTNBaHdndlJ4RG51eFpuZWY1U1RfWmF1QW1IVjNZRWE3MldKbjZJdzJYZm8tQkhyNFIyaVRuTVVEVHJsTS1jTzVONldMa0s0djFmaHVNdzA4UHhlaW5YUWg5UG5HMWNaRXhDWUxjUVJieXY0eUFicV91TlFzU2RrUzJVZ1Q1WjZadWpSQURfWQ?oc=5",
       "source": "WSL Transfers Feed",
       "published_at": "2026-12-21T19:42:27Z",
+      "date": "2026-12-21"
+    },
+    {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "URFC Announces the Re-Signing of Defender Tatumn Milazzo Through the 2028 NWSL Season - Real Salt Lake",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRFVTbVItX0pLeDBTSDNNMU1qMFZhVDA3UVU1YTZrM2lCTDNHTzItSi1uQTV0QWdPTlJlRDZ0dTZ6OWd1cTI2VzFfSkE1aW56Z3BYZ1lOTDZrTkJuTDB3U1FCUS1NRThIemtsZGRoLTA3UG1vUW1Lei1RaTN4WExqV3Z4QzVWd09HMWtpMTJJVGdOdlNzS0NkdDNON21NcGkwZmtDeEJ2TG1yRGE0bklSYi10aTJhYXNCd1Y3SnFR?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-21T17:00:28Z",
       "date": "2026-12-21"
     },
     {
