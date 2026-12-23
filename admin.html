@@ -361,8 +361,11 @@ lang: he
           <button type="button" data-spotlight="carpenter" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-blue-500/20">
             #5 צ'לסי · אלי קארפנטר / ברונז ⚡
           </button>
+          <button type="button" data-spotlight="toone" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-rose-500/20">
+            #6 מנ' יונייטד · אלה טון 7️⃣
+          </button>
           <span class="px-2.5 py-1.5 text-[11px] font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800/80 text-neutral-500 dark:text-neutral-400">
-            +9 קבוצות בהכנה
+            +8 קבוצות בהכנה
           </span>
         </div>
       </div>
@@ -1135,6 +1138,29 @@ lang: he
           </div>
         </div>
       </div> <!-- /spotlight-view-carpenter -->
+
+      <!-- SPOTLIGHT #6: ELLA TOONE & MANCHESTER UNITED -->
+      <div id="spotlight-view-toone" class="hidden space-y-5">
+        <div class="bg-white dark:bg-[#121215] border border-rose-500/40 rounded-xl overflow-hidden shadow-sm max-w-4xl mx-auto">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 תצוגה סופית לטור #06: אלה טון ומנ' יונייטד (קריאה + עריכה)</h3>
+              <p class="text-[11px] text-neutral-500">תצוגה נקייה של הטור בלבד (כולל פסקת הנבחרת למונדיאל 2027 וויז'ואל החנק המרחבי משובץ בתוך הטקסט)</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="toone-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="toone-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-rose-600 hover:bg-rose-500 text-white">✏️ ערוך טקסט</button>
+              <button id="toone-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="toone-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="toone-full-preview" dir="rtl" class="p-6 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-4"></div>
+          <div id="toone-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="toone-full-textarea" rows="24" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500"></textarea>
+          </div>
+        </div>
+      </div> <!-- /spotlight-view-toone -->
     </div>
 
 
@@ -2361,10 +2387,12 @@ lang: he
     document.getElementById("spotlight-view-goodwin")?.classList.toggle("hidden", name !== "goodwin");
     document.getElementById("spotlight-view-williamson")?.classList.toggle("hidden", name !== "williamson");
     document.getElementById("spotlight-view-carpenter")?.classList.toggle("hidden", name !== "carpenter");
+    document.getElementById("spotlight-view-toone")?.classList.toggle("hidden", name !== "toone");
     if (name === "hurtre") renderHurtreSpotlight();
     if (name === "goodwin") renderGoodwinSpotlight();
     if (name === "williamson") renderWilliamsonSpotlight();
     if (name === "carpenter") renderCarpenterSpotlight();
+    if (name === "toone") renderTooneSpotlight();
   }
 
   document.querySelectorAll(".spotlight-switch-btn").forEach(btn => {
@@ -3932,6 +3960,149 @@ lang: he
       else { ecSortCol = col; ecSortDir = (col === "player_name" || col === "team_name" || col === "dp_p90") ? "asc" : "desc"; }
       renderCarpenterSpotlight();
     });
+  });
+
+  // =========================================================================
+  // SPOTLIGHT #6: ELLA TOONE & MANCHESTER UNITED
+  // =========================================================================
+  const TOONE_SPOTLIGHT = {{ site.data.ella_toone_analysis | jsonify }};
+  const TOONE_DRAFT_KEY = "wsl_admin_toone_full_draft_v1";
+  let tooneDraftEditing = false;
+
+  const TOONE_CROWDING_VISUAL_HTML = `
+    <div class="my-4 bg-neutral-50 dark:bg-[#0d1117] border border-rose-500/35 rounded-xl overflow-hidden shadow-sm">
+      <div class="px-4 py-2.5 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div class="text-xs font-bold text-neutral-900 dark:text-white">📐 מפת החנק המרחבי במנ' יונייטד (2026/27 · 105×68 מ')</div>
+          <div class="text-[11px] text-neutral-500">טון (64.6 מ') וטרלנד (64.6 מ') עומדות על אותו קו בדיוק, בזמן שמיאזאווה (126 נגיעות בכיס) וזיגיוטי אולמה סוגרות מאחור</div>
+        </div>
+        <span class="text-[10px] font-mono text-rose-500">S3 Heatmaps · Attacking →</span>
+      </div>
+      <div class="p-3.5">
+        <div class="w-full overflow-x-auto">
+          <svg viewBox="0 0 760 320" class="w-full min-w-[520px] h-auto rounded-lg" dir="ltr">
+            <rect x="20" y="16" width="700" height="270" rx="8" fill="#0d231a" stroke="#1e4d38" stroke-width="2"/>
+            <line x1="370" y1="16" x2="370" y2="286" stroke="#2d6a4f" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <circle cx="370" cy="151" r="36" fill="none" stroke="#2d6a4f" stroke-width="1.3"/>
+            <rect x="20" y="76" width="90" height="150" fill="none" stroke="#2d6a4f" stroke-width="1.3"/>
+            <rect x="610" y="76" width="110" height="150" fill="none" stroke="#2d6a4f" stroke-width="1.3"/>
+            <!-- Toone Left Half-Space Pocket x:55-80 (386..553), y:15-32 (75..143) -->
+            <rect x="386" y="75" width="167" height="68" rx="8" fill="#ef4444" fill-opacity="0.16" stroke="#f87171" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <text x="470" y="90" text-anchor="middle" fill="#fca5a5" font-size="9.5" font-weight="bold">הכיס השמאלי של טון (x:55–80m)</text>
+
+            <!-- Vertical line at 64.6m (x = 20 + 64.6/105*700 = 450.7) -->
+            <line x1="450.7" y1="20" x2="450.7" y2="282" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <text x="454" y="276" fill="#fde68a" font-size="9.5" font-family="monospace">64.6m (אותו קו!)</text>
+
+            <!-- Sandberg (47.3, 13.0) => x=335, y=67 -->
+            <circle cx="335" cy="67" r="6" fill="#94a3b8"/>
+            <text x="335" y="55" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="bold">סנדברג (47.3m)</text>
+
+            <!-- Medina (56.1, 11.7) => x=394, y=62 -->
+            <circle cx="394" cy="62" r="6" fill="#94a3b8"/>
+            <text x="424" y="52" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="bold">מדינה (56.1m · 89% שמאל)</text>
+
+            <!-- Janssen (37.6, 23.4) => x=271, y=109 -->
+            <circle cx="271" cy="109" r="6.5" fill="#38bdf8"/>
+            <text x="271" y="97" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="bold">יאנסן (111 נגיעות בכיס)</text>
+
+            <!-- Miyazawa (48.6, 30.9) => x=344, y=139 -->
+            <circle cx="344" cy="139" r="8" fill="#60a5fa" stroke="#ffffff" stroke-width="1.4"/>
+            <rect x="218" y="150" width="142" height="28" rx="5" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1"/>
+            <text x="289" y="162" text-anchor="middle" fill="#e0f2fe" font-size="9.5" font-weight="bold">מיאזאווה (48.6m)</text>
+            <text x="289" y="173" text-anchor="middle" fill="#93c5fd" font-size="9" font-family="monospace">126 נגיעות בכיס (×2.4 מטון!)</text>
+
+            <!-- Zigiotti Olme (55.8, 37.3) => x=392, y=164 -->
+            <circle cx="392" cy="164" r="7" fill="#a78bfa"/>
+            <text x="392" y="182" text-anchor="middle" fill="#ddd6fe" font-size="9.5" font-weight="bold">זיגיוטי אולמה (55.8m)</text>
+
+            <!-- Ella Toone (64.6, 28.2) => x=450.7, y=128 -->
+            <circle cx="450.7" cy="128" r="8.5" fill="#ef4444" stroke="#ffffff" stroke-width="2"/>
+            <rect x="466" y="109" width="128" height="30" rx="5" fill="#991b1b" stroke="#fca5a5" stroke-width="1.2"/>
+            <text x="530" y="122" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="bold">אלה טון #7</text>
+            <text x="530" y="134" text-anchor="middle" fill="#fecaca" font-size="9.5" font-family="monospace">64.6m · 5.8% ברחבה</text>
+
+            <!-- Terland (64.6, 36.3) => x=450.9, y=160 -->
+            <circle cx="450.9" cy="160" r="8" fill="#f59e0b" stroke="#ffffff" stroke-width="1.8"/>
+            <rect x="466" y="150" width="132" height="30" rx="5" fill="#78350f" stroke="#fcd34d" stroke-width="1.2"/>
+            <text x="532" y="163" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="bold">אליזבת טרלנד (#9)</text>
+            <text x="532" y="175" text-anchor="middle" fill="#fde68a" font-size="9.5" font-family="monospace">64.6m (לא מותחת בלמיות)</text>
+
+            <text x="24" y="304" fill="#9ca3af" font-size="10" font-family="monospace">0m (שער יונייטד)</text>
+            <text x="348" y="304" fill="#9ca3af" font-size="10" font-family="monospace">52.5m (חצי)</text>
+            <text x="632" y="304" fill="#9ca3af" font-size="10" font-family="monospace">105m (שער יריבה →)</text>
+          </svg>
+        </div>
+      </div>
+    </div>`;
+
+  function getTooneDraftText() {
+    try {
+      const saved = localStorage.getItem(TOONE_DRAFT_KEY);
+      if (saved && saved.trim()) return saved;
+    } catch (_) {}
+    return TOONE_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderTooneDraft() {
+    const prev = document.getElementById("toone-full-preview");
+    const ta = document.getElementById("toone-full-textarea");
+    const txt = getTooneDraftText();
+    if (prev) {
+      let rendered = typeof renderMw12Markdown === "function" ? renderMw12Markdown(txt) : renderSimpleMdHtml(txt);
+      rendered = rendered.replace(/<p>\s*\[VISUAL:TOONE_CROWDING\]\s*<\/p>|\[VISUAL:TOONE_CROWDING\]/g, TOONE_CROWDING_VISUAL_HTML);
+      prev.innerHTML = rendered;
+    }
+    if (ta && !tooneDraftEditing) ta.value = txt;
+  }
+
+  function renderTooneSpotlight() {
+    if (!TOONE_SPOTLIGHT) return;
+    renderTooneDraft();
+  }
+
+  document.getElementById("toone-full-toggle-edit")?.addEventListener("click", () => {
+    tooneDraftEditing = !tooneDraftEditing;
+    const prev = document.getElementById("toone-full-preview");
+    const wrap = document.getElementById("toone-full-editor-wrap");
+    const ta = document.getElementById("toone-full-textarea");
+    const btn = document.getElementById("toone-full-toggle-edit");
+    if (tooneDraftEditing) {
+      if (ta) ta.value = getTooneDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      btn.textContent = "👁 חזור לתצוגת קריאה";
+    } else {
+      renderTooneDraft();
+      wrap?.classList.add("hidden");
+      prev?.classList.remove("hidden");
+      btn.textContent = "✏️ ערוך טקסט";
+    }
+  });
+
+  document.getElementById("toone-full-textarea")?.addEventListener("input", e => {
+    try { localStorage.setItem(TOONE_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("toone-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("toone-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getTooneDraftText());
+    const btn = document.getElementById("toone-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("toone-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getTooneDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "ella_toone_column_draft.md";
+    a.click();
   });
 
   document.getElementById("copy-ec-wide-md")?.addEventListener("click", async () => {
