@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T14:03:48Z",
-  "window_hours": 48,
+  "updated_at": "2026-12-23T11:53:33Z",
+  "window_hours": 24,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -14,60 +14,60 @@
   },
   "items": [
     {
+      "tag": "CHELSEA",
+      "text": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "source": "The Guardian",
+      "published_at": "2026-12-23T10:00:31Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Sam Kerr’s Chelsea backflip puts her back in global spotlight in time for a last hurrah | Sam Lewis",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/23/sam-kerr-chelsea-gotham-backflip-football-matildas",
+      "source": "The Guardian",
+      "published_at": "2026-12-23T06:10:33Z"
+    },
+    {
+      "tag": "BRIGHTON",
+      "text": "Ruiz leaves Brighton after only four months",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-23T00:14:21Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Kerr to rejoin Chelsea - just six months after leaving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T19:28:20Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T16:41:08Z"
+    },
+    {
+      "tag": "CHELSEA",
+      "text": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T16:32:04Z"
+    },
+    {
       "tag": "GUARDIAN",
-      "text": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "text": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
       "source": "The Guardian",
-      "published_at": "2026-12-22T12:25:34Z"
+      "published_at": "2026-12-22T15:47:35Z"
     },
     {
-      "tag": "ARSENAL",
-      "text": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
-      "url": "https://www.theguardian.com/football/audio/2026/dec/22/arsenal-nick-cushing-tottenham-manchester-city-womens-football-weekly-podcast",
-      "source": "The Guardian",
-      "published_at": "2026-12-22T11:54:45Z"
-    },
-    {
-      "tag": "GERMANY",
-      "text": "Peddemors scores and assists as VfL Wolfsburg beat Union Berlin 4-1",
-      "url": "https://shekicks.net/peddemors-scores-and-assists-as-vfl-wolfsburg-beat-union-berlin-4-1/",
-      "source": "SheKicks",
-      "published_at": "2026-12-22T08:48:56Z"
-    },
-    {
-      "tag": "NWSL",
-      "text": "A visual look at the 2027 NWSL schedule",
-      "url": "https://equalizersoccer.com/2026/12/21/a-visual-look-at-the-2027-nwsl-schedule/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-21T20:36:45Z"
-    },
-    {
-      "tag": "WEST HAM",
-      "text": "Holloway and Effa Effa earn Birmingham City 2-1 win at West Ham",
-      "url": "https://shekicks.net/holloway-and-effa-effa-earn-birmingham-city-2-1-win-at-west-ham/",
-      "source": "SheKicks",
-      "published_at": "2026-12-21T11:48:30Z"
-    },
-    {
-      "tag": "WSL",
-      "text": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-      "source": "The Guardian",
-      "published_at": "2026-12-21T11:23:09Z"
-    },
-    {
-      "tag": "BBC SPORT",
-      "text": "'I felt I was representing all girls' - life as a female Premier League official",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+      "tag": "SPURS",
+      "text": "Scotland forward Davidson to join Tottenham",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "published_at": "2026-12-21T06:49:31Z"
-    },
-    {
-      "tag": "WSL",
-      "text": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-20T22:21:59Z"
+      "published_at": "2026-12-22T14:43:21Z"
     }
   ]
 }

@@ -36,6 +36,7 @@ from typing import Dict, List, Optional, Sequence, Tuple
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUTPUT_PATH = PROJECT_ROOT / "_data" / "news_banner.json"
 DEFAULT_WORLD_CUP_OUTPUT_PATH = PROJECT_ROOT / "_data" / "world_cup_news.json"
+DEFAULT_TRANSFERS_OUTPUT_PATH = PROJECT_ROOT / "_data" / "transfers_news.json"
 
 logging.basicConfig(
     level=logging.INFO,
@@ -71,7 +72,33 @@ RSS_FEEDS: List[Dict[str, str]] = [
         "short_tag": "HER FOOTBALL",
         "url": "https://herfootballhub.com/feed/",
     },
+    {
+        "source": "WSL Transfers Feed",
+        "short_tag": "TRANSFERS",
+        "url": "https://news.google.com/rss/search?q=(%22WSL%22+OR+%22Women%27s+Super+League%22+OR+%22Chelsea+Women%22+OR+%22Tottenham+Women%22+OR+%22Arsenal+Women%22)+(sign+OR+signs+OR+signing+OR+transfer+OR+loan+OR+joins)+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+        "transfers_only": "1",
+    },
 ]
+
+# Transfer & rumour detection patterns (used for daily Transfers & Rumours digest)
+TRANSFER_OFFICIAL_RE = re.compile(
+    r"\b(?:sign(?:s|ed|ing)?(?!\s+off\b)|join(?:s|ed|ing)?|rejoin(?:s|ed|ing)?|complete(?:s|d)?\s+(?:move|signing|deal|transfer)|"
+    r"announce(?:s|d)?\s+(?:signing|arrival|transfer)|loan(?:ed|s)?\s+(?:to|from|move|deal)|"
+    r"new\s+(?:contract|deal)|contract\s+extension|extend(?:s|ed)?\s+(?:contract|deal|stay)|"
+    r"re-?sign(?:s|ed)?|permanent\s+(?:move|deal|transfer)|departs|leaves\s+(?:club|chelsea|arsenal|spurs|united|city|brighton|everton|liverpool|villa|west\s+ham|leicester|palace|birmingham|charlton)|"
+    r"agrees?\s+(?:to\s+join|deal|terms))\b",
+    flags=re.IGNORECASE,
+)
+TRANSFER_RUMOUR_RE = re.compile(
+    r"\b(?:rumour|rumor|linked\s+with|target(?:s|ing)?|bid(?:s|ding)?|interest(?:ed)?\s+in|"
+    r"in\s+talks|talks\s+(?:to|over|with)|eye(?:s|ing)?|chas(?:e|ing)|close\s+to\s+(?:signing|deal|move)|"
+    r"set\s+to\s+(?:sign|join)|poised\s+to|nearing|pre-?contract|free\s+agent|transfer\s+(?:window|news|roundup|gossip|tracker|latest))\b",
+    flags=re.IGNORECASE,
+)
+TRANSFER_EXCLUDE_RE = re.compile(
+    r"\b(?:podcast|women'?s\s+football\s+weekly|highlights|all\s+the\s+goals|match\s+report|talking\s+points|power\s+rankings|schedule|camp\s+roster|sign\s+off|rhinos|rugby|warriors|st\s+helens|hull\s+kr|hull\s+fc)\b",
+    flags=re.IGNORECASE,
+)
 
 # Curated women's football podcast RSS feeds for the World Cup Hub
 PODCAST_FEEDS: List[Dict[str, str]] = [
@@ -655,6 +682,110 @@ def build_world_cup_payload(
     }
 
 
+def classify_transfer_item(item: NewsItem) -> Optional[str]:
+    """Classify an article as 'official', 'rumour', or None if not transfer-related."""
+    if "/audio/" in item.url or "/videos/" in item.url:
+        return None
+    if TRANSFER_EXCLUDE_RE.search(item.title):
+        return None
+    # Match primarily against the headline so general match reports aren't false positives
+    has_rumour = bool(TRANSFER_RUMOUR_RE.search(item.title))
+    has_official = bool(TRANSFER_OFFICIAL_RE.search(item.title))
+    if not has_official and not has_rumour:
+        return None
+    if has_rumour and not re.search(r"\b(?:signs|signed|joins|joined|rejoins|completes|announced|extends|re-signs|leaves|departs)\b", item.title, flags=re.IGNORECASE):
+        return "rumour"
+    return "official" if has_official else "rumour"
+
+
+def _strip_outlet_suffix(title: str) -> str:
+    """Remove trailing ' - Outlet Name' added by Google News RSS."""
+    return re.sub(r"\s+[-–—]\s+[^-–—]{2,40}$", "", title).strip()
+
+
+def _is_duplicate_transfer(a: NewsItem, b: NewsItem) -> bool:
+    """Stricter deduplication for transfer headlines (collapses multi-outlet coverage of same signing)."""
+    ta = _strip_outlet_suffix(a.title)
+    tb = _strip_outlet_suffix(b.title)
+    if is_similar_title(ta, tb, threshold=0.34):
+        return True
+    tok_a = title_tokens(ta) - {"transfer", "deal", "move", "permanent", "return", "returns", "club", "wsl", "super", "league"}
+    tok_b = title_tokens(tb) - {"transfer", "deal", "move", "permanent", "return", "returns", "club", "wsl", "super", "league"}
+    shared = tok_a & tok_b
+    # Same club tag + 2 shared proper/content words (e.g. "kerr" + "chelsea" or "sam" + "kerr") => same story
+    if a.tag == b.tag and len(shared) >= 2:
+        return True
+    if len(shared) >= 3:
+        return True
+    return False
+
+
+def select_transfer_items(
+    items: List[NewsItem],
+    now: datetime,
+    window_days: int = 10,
+    max_items: int = 10,
+) -> Tuple[List[Tuple[NewsItem, str]], int]:
+    """Select deduplicated transfer signings and rumours within the lookback window."""
+    cutoff = now - timedelta(days=window_days)
+    recent = [i for i in items if i.published_at >= cutoff]
+    # Prefer primary outlets (BBC, Guardian, SheKicks, Equalizer) over Google News aggregator on same day
+    recent.sort(key=lambda i: (i.feed_priority >= 5, -i.published_at.timestamp(), i.feed_priority))
+
+    seen_urls: set[str] = set()
+    selected: List[Tuple[NewsItem, str]] = []
+
+    for item in recent:
+        status = classify_transfer_item(item)
+        if not status:
+            continue
+        norm_url = canonicalize_url(item.url)
+        if norm_url in seen_urls:
+            continue
+        if any(_is_duplicate_transfer(item, existing) for existing, _ in selected):
+            continue
+        seen_urls.add(norm_url)
+        selected.append((item, status))
+        if len(selected) >= max_items:
+            break
+
+    # Final chronological sort (newest first)
+    selected.sort(key=lambda pair: -pair[0].published_at.timestamp())
+    return selected, window_days
+
+
+def build_transfers_payload(
+    pairs: List[Tuple[NewsItem, str]],
+    now: datetime,
+    window_days: int,
+    active_sources: List[str],
+) -> Dict[str, object]:
+    """Build `_data/transfers_news.json` payload for the daily Transfers & Rumours strip."""
+    return {
+        "updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "window_days": window_days,
+        "sources": active_sources,
+        "labels": {
+            "he": "העברות ושמועות",
+            "en": "TRANSFERS",
+        },
+        "items": [
+            {
+                "tag": item.tag,
+                "status": status,
+                "status_he": "רשמי" if status == "official" else "שמועה",
+                "status_en": "OFFICIAL" if status == "official" else "RUMOUR",
+                "text": item.title,
+                "url": item.url,
+                "source": item.source,
+                "published_at": item.published_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "date": item.published_at.strftime("%Y-%m-%d"),
+            }
+            for item, status in pairs
+        ],
+    }
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Fetch daily women's football news for the site banner.")
     parser.add_argument("--hours", type=int, default=24, help="Primary lookback window in hours (default: 24)")
@@ -668,6 +799,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         help="Optional output JSON path for World Cup 2027 news & podcasts (e.g. _data/world_cup_news.json)",
     )
     parser.add_argument("--wc-days", type=int, default=14, help="Lookback window in days for World Cup feed (default: 14)")
+    parser.add_argument(
+        "--transfers-output",
+        type=Path,
+        default=None,
+        help="Optional output JSON path for daily WSL transfers & rumours (e.g. _data/transfers_news.json)",
+    )
+    parser.add_argument("--transfers-days", type=int, default=10, help="Lookback window in days for Transfers feed (default: 10)")
     parser.add_argument("--dry-run", action="store_true", help="Print resulting JSON without writing to disk")
     args = parser.parse_args(argv)
 
@@ -675,13 +813,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ssl_ctx = build_ssl_context()
 
     all_items: List[NewsItem] = []
+    transfer_pool_items: List[NewsItem] = []
     active_sources: List[str] = []
 
     for idx, feed in enumerate(RSS_FEEDS):
         feed_items = fetch_feed(feed, feed_priority=idx, ssl_context=ssl_ctx, kind="article")
         if feed_items:
-            all_items.extend(feed_items)
-            active_sources.append(feed["source"])
+            transfer_pool_items.extend(feed_items)
+            if not feed.get("transfers_only"):
+                all_items.extend(feed_items)
+                active_sources.append(feed["source"])
 
     if not all_items:
         logger.error("No items retrieved from any RSS feed. Keeping existing %s untouched.", args.output)
@@ -746,6 +887,34 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 len(wc_news),
                 len(wc_pods),
                 args.world_cup_output,
+            )
+
+    # Optional Daily Transfers & Rumours digest
+    if args.transfers_output is not None:
+        tr_pairs, tr_days = select_transfer_items(
+            transfer_pool_items,
+            now=now,
+            window_days=args.transfers_days,
+            max_items=10,
+        )
+        tr_sources = list(dict.fromkeys([*active_sources, "WSL Transfers Feed"]))
+        tr_payload = build_transfers_payload(
+            pairs=tr_pairs,
+            now=now,
+            window_days=tr_days,
+            active_sources=tr_sources,
+        )
+        tr_rendered = json.dumps(tr_payload, ensure_ascii=False, indent=2) + "\n"
+        if args.dry_run:
+            print(tr_rendered)
+        else:
+            args.transfers_output.parent.mkdir(parents=True, exist_ok=True)
+            args.transfers_output.write_text(tr_rendered, encoding="utf-8")
+            logger.info(
+                "Wrote %d transfer/rumour items (window=%dd) to %s",
+                len(tr_pairs),
+                tr_days,
+                args.transfers_output,
             )
 
     return 0

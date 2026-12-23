@@ -1,0 +1,83 @@
+{
+  "updated_at": "2026-12-23T11:53:33Z",
+  "window_days": 10,
+  "sources": [
+    "BBC Sport",
+    "The Guardian",
+    "SheKicks",
+    "The Equalizer",
+    "WSL Transfers Feed"
+  ],
+  "labels": {
+    "he": "העברות ושמועות",
+    "en": "TRANSFERS"
+  },
+  "items": [
+    {
+      "tag": "ARSENAL",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "When does the WSL transfer window open? - Arsenal.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXBDSXhPa3JDS2lMbG94TEVINVZZMWZvNTcybUw2VkVQZ0JJLWJBNHNaVnVWb2xmbkNqWmFkNHFaRzRNeGgzT0RwdG55cHhORU9vMVlDbVZlMlRyaGd3Y21kMFAzRHJXM0F3blpOSy1XU3lJbG5PMUJtY0plR2VjNlhhbHA1UnM?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-23T10:08:35Z",
+      "date": "2026-12-23"
+    },
+    {
+      "tag": "CHELSEA",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "source": "The Guardian",
+      "published_at": "2026-12-23T10:00:31Z",
+      "date": "2026-12-23"
+    },
+    {
+      "tag": "BRIGHTON",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Ruiz leaves Brighton after only four months",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-23T00:14:21Z",
+      "date": "2026-12-23"
+    },
+    {
+      "tag": "SPURS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Scotland forward Davidson to join Tottenham",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T14:43:21Z",
+      "date": "2026-12-22"
+    },
+    {
+      "tag": "CHELSEA",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Veerle Buurman Signs a New Contract with Chelsea Women - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkFxeU9acThDdU9EaTNBaHdndlJ4RG51eFpuZWY1U1RfWmF1QW1IVjNZRWE3MldKbjZJdzJYZm8tQkhyNFIyaVRuTVVEVHJsTS1jTzVONldMa0s0djFmaHVNdzA4UHhlaW5YUWg5UG5HMWNaRXhDWUxjUVJieXY0eUFicV91TlFzU2RrUzJVZ1Q1WjZadWpSQURfWQ?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-21T19:42:27Z",
+      "date": "2026-12-21"
+    },
+    {
+      "tag": "ARSENAL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Nick Cushing officially departs Denver Summit, takes job at Arsenal",
+      "url": "https://equalizersoccer.com/2026/12/18/nick-cushing-officially-departs-denver-summit-takes-job-at-arsenal/",
+      "source": "The Equalizer",
+      "published_at": "2026-12-18T18:21:05Z",
+      "date": "2026-12-18"
+    }
+  ]
+}
