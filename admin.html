@@ -364,8 +364,11 @@ lang: he
           <button type="button" data-spotlight="toone" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-rose-500/20">
             #6 מנ' יונייטד · אלה טון 7️⃣
           </button>
+          <button type="button" data-spotlight="westham" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-fuchsia-500/20">
+            #7 ווסטהאם · אסאיי וגאגו ⚒️
+          </button>
           <span class="px-2.5 py-1.5 text-[11px] font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800/80 text-neutral-500 dark:text-neutral-400">
-            +8 קבוצות בהכנה
+            +7 קבוצות בהכנה
           </span>
         </div>
       </div>
@@ -1161,6 +1164,29 @@ lang: he
           </div>
         </div>
       </div> <!-- /spotlight-view-toone -->
+
+      <!-- SPOTLIGHT #7: WEST HAM · ASSEYI & GAGO -->
+      <div id="spotlight-view-westham" class="hidden space-y-5">
+        <div class="bg-white dark:bg-[#121215] border border-fuchsia-500/40 rounded-xl overflow-hidden shadow-sm max-w-4xl mx-auto">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 תצוגה סופית לטור #07: ווסטהאם, אסאיי וגאגו (קריאה + עריכה)</h3>
+              <p class="text-[11px] text-neutral-500">תצוגה נקייה של הטור בלבד (כולל וילה 25/26 עם הנסן וקנדל ותרשים מדד התלות משובץ בתוך הטקסט)</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="westham-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="westham-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-fuchsia-700 hover:bg-fuchsia-600 text-white">✏️ ערוך טקסט</button>
+              <button id="westham-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="westham-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="westham-full-preview" dir="rtl" class="p-6 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-4"></div>
+          <div id="westham-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="westham-full-textarea" rows="24" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-fuchsia-500"></textarea>
+          </div>
+        </div>
+      </div> <!-- /spotlight-view-westham -->
     </div>
 
 
@@ -2388,11 +2414,13 @@ lang: he
     document.getElementById("spotlight-view-williamson")?.classList.toggle("hidden", name !== "williamson");
     document.getElementById("spotlight-view-carpenter")?.classList.toggle("hidden", name !== "carpenter");
     document.getElementById("spotlight-view-toone")?.classList.toggle("hidden", name !== "toone");
+    document.getElementById("spotlight-view-westham")?.classList.toggle("hidden", name !== "westham");
     if (name === "hurtre") renderHurtreSpotlight();
     if (name === "goodwin") renderGoodwinSpotlight();
     if (name === "williamson") renderWilliamsonSpotlight();
     if (name === "carpenter") renderCarpenterSpotlight();
     if (name === "toone") renderTooneSpotlight();
+    if (name === "westham") renderWesthamSpotlight();
   }
 
   document.querySelectorAll(".spotlight-switch-btn").forEach(btn => {
@@ -4102,6 +4130,115 @@ lang: he
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "ella_toone_column_draft.md";
+    a.click();
+  });
+
+  // =========================================================================
+  // SPOTLIGHT #7: WEST HAM · ASSEYI & GAGO
+  // =========================================================================
+  const WESTHAM_SPOTLIGHT = {{ site.data.west_ham_analysis | jsonify }};
+  const WESTHAM_DRAFT_KEY = "wsl_admin_westham_full_draft_v1";
+  let westhamDraftEditing = false;
+
+  const WHU_DEPENDENCY_VISUAL_HTML = `
+    <div class="my-4 bg-neutral-50 dark:bg-[#0d1117] border border-fuchsia-500/35 rounded-xl overflow-hidden shadow-sm">
+      <div class="px-4 py-2.5 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div class="text-xs font-bold text-neutral-900 dark:text-white">📊 מדד התלות בחצי התחתון (מקומות 7–14 · MW1–MW13)</div>
+          <div class="text-[11px] text-neutral-500">אחוז שערי הקבוצה שמגיעים מצמד המבקיעות המוביל · אסאיי + גאגו (85.7%) בליגה משל עצמן</div>
+        </div>
+        <span class="text-[10px] font-mono text-fuchsia-500">WSL 26/27 · DB Verified</span>
+      </div>
+      <div class="p-4 space-y-2.5 text-xs" dir="rtl">
+        ${[
+          { team: "ווסטהאם (#8 · 16 נק')", duo: "אסאיי (7) + גאגו (5)", pct: 85.7, sub: "12 / 14 שערים", hi: true },
+          { team: "ליברפול (#7 · 16 נק')", duo: "אולסון (9) + קפוקס (3)", pct: 54.5, sub: "12 / 22 שערים", hi: false },
+          { team: "ברמינגהאם (#12 · 9 נק')", duo: "הורטרה (7) + הרון/כובשות", pct: 50.0, sub: "8 / 16 שערים", hi: false },
+          { team: "צ'רלטון (#14 · 1 נק')", duo: "דייווידסון + האטון", pct: 50.0, sub: "3 / 6 שערים", hi: false },
+          { team: "קריסטל פאלאס (#13 · 8 נק')", duo: "לארקין + לויד-סמית'", pct: 46.7, sub: "7 / 15 שערים", hi: false },
+          { team: "אסטון וילה (#10 · 14 נק')", duo: "ונגסגארד + גרנט", pct: 46.2, sub: "6 / 13 שערים", hi: false },
+          { team: "אברטון (#11 · 12 נק')", duo: "מקנמארה + מייס", pct: 40.0, sub: "4 / 10 שערים", hi: false },
+          { team: "ברייטון (#9 · 15 נק')", duo: "סייקה + קירבי", pct: 36.8, sub: "7 / 19 שערים", hi: false },
+        ].map(r => `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between gap-2 text-[11px]">
+              <span class="${r.hi ? 'font-extrabold text-fuchsia-700 dark:text-fuchsia-300' : 'font-semibold text-neutral-700 dark:text-neutral-300'}">${r.team} · <span class="font-normal text-neutral-500">${r.duo}</span></span>
+              <span class="font-mono ${r.hi ? 'font-extrabold text-fuchsia-600 dark:text-fuchsia-300' : 'text-neutral-500'}">${r.pct.toFixed(1)}% (${r.sub})</span>
+            </div>
+            <div class="w-full h-4 rounded-md bg-neutral-200/80 dark:bg-neutral-800 overflow-hidden">
+              <div style="width:${r.pct}%" class="h-full rounded-md ${r.hi ? 'bg-gradient-to-l from-fuchsia-700 to-sky-500' : 'bg-neutral-400/70 dark:bg-neutral-600'}"></div>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </div>`;
+
+  function getWesthamDraftText() {
+    try {
+      const saved = localStorage.getItem(WESTHAM_DRAFT_KEY);
+      if (saved && saved.trim()) return saved;
+    } catch (_) {}
+    return WESTHAM_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderWesthamDraft() {
+    const prev = document.getElementById("westham-full-preview");
+    const ta = document.getElementById("westham-full-textarea");
+    const txt = getWesthamDraftText();
+    if (prev) {
+      let rendered = typeof renderMw12Markdown === "function" ? renderMw12Markdown(txt) : renderSimpleMdHtml(txt);
+      rendered = rendered.replace(/<p>\s*\[VISUAL:WHU_DEPENDENCY_BARS\]\s*<\/p>|\[VISUAL:WHU_DEPENDENCY_BARS\]/g, WHU_DEPENDENCY_VISUAL_HTML);
+      prev.innerHTML = rendered;
+    }
+    if (ta && !westhamDraftEditing) ta.value = txt;
+  }
+
+  function renderWesthamSpotlight() {
+    if (!WESTHAM_SPOTLIGHT) return;
+    renderWesthamDraft();
+  }
+
+  document.getElementById("westham-full-toggle-edit")?.addEventListener("click", () => {
+    westhamDraftEditing = !westhamDraftEditing;
+    const prev = document.getElementById("westham-full-preview");
+    const wrap = document.getElementById("westham-full-editor-wrap");
+    const ta = document.getElementById("westham-full-textarea");
+    const btn = document.getElementById("westham-full-toggle-edit");
+    if (westhamDraftEditing) {
+      if (ta) ta.value = getWesthamDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      btn.textContent = "👁 חזור לתצוגת קריאה";
+    } else {
+      renderWesthamDraft();
+      wrap?.classList.add("hidden");
+      prev?.classList.remove("hidden");
+      btn.textContent = "✏️ ערוך טקסט";
+    }
+  });
+
+  document.getElementById("westham-full-textarea")?.addEventListener("input", e => {
+    try { localStorage.setItem(WESTHAM_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("westham-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("westham-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getWesthamDraftText());
+    const btn = document.getElementById("westham-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("westham-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getWesthamDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "west_ham_asseyi_gago_draft.md";
     a.click();
   });
 
