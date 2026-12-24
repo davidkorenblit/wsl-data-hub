@@ -6,7 +6,7 @@ team_slug: "everton"
 team_meta: "WSL 2026/27 · דוח מצב מעודכן: אשליית פתיחת העונה, רובי מייס והאנטי-ברייטון"
 permalink: /teams/everton/
 lang: he
-alt_url: /en/teams/everton/
+alt_url: /en/
 ---
 
 <div class="space-y-6 text-neutral-800 dark:text-neutral-200 leading-relaxed text-base sm:text-lg font-sans">

@@ -6,7 +6,7 @@ team_slug: "birmingham-city"
 team_meta: "WSL 2026/27 · מיקום: 13 (2 נק', 7 שערי זכות) · דוח מצב מעודכן: מחזור 5"
 permalink: /teams/birmingham-city/
 lang: he
-alt_url: /en/teams/birmingham-city/
+alt_url: /en/
 ---
 
 <div class="space-y-8 text-neutral-800 dark:text-neutral-200 leading-relaxed text-base sm:text-lg font-sans">

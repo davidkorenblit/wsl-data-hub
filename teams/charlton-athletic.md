@@ -6,7 +6,7 @@ team_slug: "charlton-athletic"
 team_meta: "WSL 2026/27 · דוח מצב מעודכן: אנטומיה של הפקרות הגנתית, מלכודת ה-4-1-4-1 וקריסת המעברים"
 permalink: /teams/charlton-athletic/
 lang: he
-alt_url: /en/teams/charlton-athletic/
+alt_url: /en/
 ---
 
 <div class="space-y-6 text-neutral-800 dark:text-neutral-200 leading-relaxed text-base sm:text-lg font-sans">

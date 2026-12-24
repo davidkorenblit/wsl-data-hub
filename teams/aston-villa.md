@@ -6,7 +6,7 @@ team_slug: "aston-villa"
 team_meta: "WSL 2026/27 · מיקום: 12 (3 נק', הפרש שערים 7-) · דוח מצב מעודכן: מחזור 5"
 permalink: /teams/aston-villa/
 lang: he
-alt_url: /en/teams/aston-villa/
+alt_url: /en/
 ---
 
 <div class="space-y-8 text-neutral-800 dark:text-neutral-200 leading-relaxed text-base sm:text-lg font-sans">

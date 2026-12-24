@@ -6,7 +6,7 @@ team_slug: "liverpool"
 team_meta: "WSL 2026/27 · מיקום: 6 (7 נק', הפרש שערים +3) · דוח מצב מעודכן: מחזור 5"
 permalink: /teams/liverpool/
 lang: he
-alt_url: /en/teams/liverpool/
+alt_url: /en/
 ---
 
 <div class="space-y-8 text-neutral-800 dark:text-neutral-200 leading-relaxed text-base sm:text-lg font-sans">

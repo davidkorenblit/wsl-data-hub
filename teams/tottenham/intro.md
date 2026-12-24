@@ -6,7 +6,7 @@ team_slug: "tottenham"
 team_meta: "WSL 2026/27 · ארכיון: טקסט פתיחת העונה וזהות המועדון"
 permalink: /teams/tottenham/intro/
 lang: he
-alt_url: /en/teams/tottenham/intro/
+alt_url: /en/teams/tottenham/
 ---
 
 <div class="space-y-6 text-neutral-800 dark:text-neutral-200 leading-relaxed text-base sm:text-lg font-sans">
