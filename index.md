@@ -187,11 +187,11 @@ alt_url: /en/
       </div>
 
       <div class="flex items-center gap-2 self-start lg:self-end shrink-0">
-        <a href="{{ '/spotlights/ella-toone/' | relative_url }}" class="px-3 py-1.5 rounded-lg bg-[#0f2922] dark:bg-[#ecd59f] text-white dark:text-[#0b1f1a] text-xs font-semibold hover:opacity-90 transition-opacity">
-          לקריאת #06 · אלה טון / יונייטד ←
+        <a href="{{ '/spotlights/west-ham-asseyi-gago/' | relative_url }}" class="px-3 py-1.5 rounded-lg bg-[#0f2922] dark:bg-[#ecd59f] text-white dark:text-[#0b1f1a] text-xs font-semibold hover:opacity-90 transition-opacity">
+          לקריאת #07 · ווסטהאם / אסאיי וגאגו ←
         </a>
         <div class="px-3 py-1.5 rounded-lg bg-white/75 dark:bg-black/25 border border-[#b48e42]/30 dark:border-[#d9b976]/25 text-xs font-mono text-[#7c5d1f] dark:text-[#ecd59f] tabular-nums">
-          <span class="text-[#0f2922] dark:text-white font-bold">6</span>
+          <span class="text-[#0f2922] dark:text-white font-bold">7</span>
           <span class="text-[#2d5a4b]/60 dark:text-emerald-200/60 mx-0.5">/</span>
           <span>14</span>
           <span class="text-[#284b40] dark:text-emerald-100/75 font-sans mr-1.5">נחשפו</span>
@@ -221,11 +221,15 @@ alt_url: /en/
         <span class="text-[10px] font-mono font-bold text-[#0f2922] dark:text-[#ecd59f] leading-none mb-1">05</span>
         <span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300 leading-none">CHE</span>
       </a>
-      <a href="{{ '/spotlights/ella-toone/' | relative_url }}" class="year-end-slot-live rounded-md py-2 px-1 flex flex-col items-center justify-center text-center" title="#06 מנ' יונייטד · אלה טון (חדש! פתוח לקריאה)">
+      <a href="{{ '/spotlights/ella-toone/' | relative_url }}" class="year-end-slot-live rounded-md py-2 px-1 flex flex-col items-center justify-center text-center" title="#06 מנ' יונייטד · אלה טון (פתוח לקריאה)">
         <span class="text-[10px] font-mono font-bold text-[#0f2922] dark:text-[#ecd59f] leading-none mb-1">06</span>
         <span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300 leading-none">MUN</span>
       </a>
-      {% for i in (7..14) %}
+      <a href="{{ '/spotlights/west-ham-asseyi-gago/' | relative_url }}" class="year-end-slot-live rounded-md py-2 px-1 flex flex-col items-center justify-center text-center" title="#07 ווסטהאם · אסאיי וגאגו (חדש! פתוח לקריאה)">
+        <span class="text-[10px] font-mono font-bold text-[#0f2922] dark:text-[#ecd59f] leading-none mb-1">07</span>
+        <span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300 leading-none">WHU</span>
+      </a>
+      {% for i in (8..14) %}
       <div class="year-end-slot rounded-md py-2 px-1 flex flex-col items-center justify-center text-center select-none" title="ייחשף בקרוב #{{ i }}">
         <span class="text-[10px] font-mono text-[#8a6823] dark:text-[#d9b976]/70 leading-none mb-1">{% if i < 10 %}0{% endif %}{{ i }}</span>
         <span class="text-[11px] text-[#2d5a4b]/50 dark:text-emerald-100/45 leading-none">✦</span>
