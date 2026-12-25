@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T13:51:24Z",
-  "window_hours": 24,
+  "updated_at": "2026-12-25T12:38:54Z",
+  "window_hours": 72,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -15,10 +15,31 @@
   "items": [
     {
       "tag": "GUARDIAN",
-      "text": "The 100 best footballers of 2026: put your questions to our football team",
+      "text": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
       "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
       "source": "The Guardian",
-      "published_at": "2026-12-23T12:00:32Z"
+      "published_at": "2026-12-24T15:39:45Z"
+    },
+    {
+      "tag": "BRIGHTON",
+      "text": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+      "source": "The Guardian",
+      "published_at": "2026-12-24T12:17:26Z"
+    },
+    {
+      "tag": "NWSL",
+      "text": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
+      "source": "The Guardian",
+      "published_at": "2026-12-24T03:18:04Z"
+    },
+    {
+      "tag": "BBC SPORT",
+      "text": "Who is in Ballon d'Or contention at halfway point?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-23T17:45:27Z"
     },
     {
       "tag": "CHELSEA",
@@ -47,27 +68,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "published_at": "2026-12-22T19:28:20Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-22T16:41:08Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-      "source": "The Guardian",
-      "published_at": "2026-12-22T16:32:04Z"
-    },
-    {
-      "tag": "GUARDIAN",
-      "text": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-      "source": "The Guardian",
-      "published_at": "2026-12-22T15:47:35Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:51:24Z",
+  "updated_at": "2026-12-25T12:38:54Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -82,16 +82,6 @@
     },
     {
       "tag": "WORLD CUP",
-      "title": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
-      "summary": "Faye Carruthers is joined by Suzy Wrack , Tom Garry and Marva Kreel to dissect the 2027 World Cup draw, review the return of the WSL and discuss the magic of the Women’s FA Cup The road to…",
-      "url": "https://www.theguardian.com/football/audio/2026/dec/15/england-learn-world-cup-fate-and-chelsea-make-a-statement-womens-football-weekly",
-      "source": "The Guardian",
-      "published_at": "2026-12-15T12:18:47Z",
-      "date": "2026-12-15",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
       "title": "Easiest Group? Group of Death? How Concacaf teams fared in the World Cup draw",
       "summary": "The World Cup begins in 194 days. Here is a look at each Concacaf team's group.",
       "url": "https://equalizersoccer.com/2026/12/12/easiest-group-group-of-death-how-concacaf-teams-fared-in-the-world-cup-draw/",
@@ -119,6 +109,16 @@
       "published_at": "2026-12-11T17:44:45Z",
       "date": "2026-12-11",
       "relevance": "world_cup"
+    },
+    {
+      "tag": "NWSL",
+      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward…",
+      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
+      "source": "The Guardian",
+      "published_at": "2026-12-24T03:18:04Z",
+      "date": "2026-12-24",
+      "relevance": "international"
     }
   ],
   "podcasts": [
@@ -167,17 +167,6 @@
       "relevance": "world_cup"
     },
     {
-      "tag": "WORLD CUP",
-      "title": "Good Vibes FC: World Cup Draw Preview",
-      "summary": "It's the final Good Vibes of the year! Sam and Lynn discuss tomorrow’s World Cup Draw, how things are looking for the USWNT, and what teams Sam and Lynn think could be dark horses. Thanks…",
-      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
-      "source": "The Women's Game",
-      "duration": "45 min",
-      "published_at": "2026-12-10T17:00:00Z",
-      "date": "2026-12-10",
-      "relevance": "world_cup"
-    },
-    {
       "tag": "INTL",
       "title": "USWNT 2027 January camp roster: Why Andi Sullivan is back & a first call-up for Ally Lemos",
       "summary": "On Thursday, Emma Hayes announced her 26-player USWNT roster for the upcoming January 2027 training camp in Southern California. So, who made the cut and what will be at stake during this…",
@@ -186,6 +175,17 @@
       "duration": "42 min",
       "published_at": "2026-12-18T10:35:55Z",
       "date": "2026-12-18",
+      "relevance": "international"
+    },
+    {
+      "tag": "INTL",
+      "title": "Teaming Up with Becky Sauerbrunn: Brandi Chastain",
+      "summary": "Becky chats with one of the most iconic USWNT players of all time to discuss the ripple effect of the 99ers in women's sports and the establishment of Bay FC. See Privacy Policy at…",
+      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
+      "source": "The Women's Game",
+      "duration": "36 min",
+      "published_at": "2026-12-14T11:00:00Z",
+      "date": "2026-12-14",
       "relevance": "international"
     }
   ]

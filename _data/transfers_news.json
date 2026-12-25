@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:51:24Z",
+  "updated_at": "2026-12-25T12:38:54Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -15,14 +15,58 @@
   },
   "items": [
     {
+      "tag": "TRANSFERS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Pride sign Michigan State midfielder Kaleigh McPherson - Orlando Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjhrZUozQkZZWHFzS2cxaFhqbEQ3RXlQeDgzZVItYUdTRko4bHRLckY0RVB3cUpabG9EYlNLLW5rX2FmeVJzbEFuRmtQcjBWc0JHR0hYNHlZeXVjNTNWYy16MURXUTVsbG9FeTlfanVWVVNDbTBiVEViM1dpSjA4S2VZaGhQWTBVWmJ2VGFtYTdBX3ZlRjI4YzY3dkR3RHhmN3pNRkMzVWJ0QQ?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-25T01:08:22Z",
+      "date": "2026-12-25"
+    },
+    {
+      "tag": "TRANSFERS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Meet Kenza Dali: Star Midfielder Joins Denver - - Burgundy Wave",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlZpOHd0WXE4Z19WWDBuTU1iYzhDTnlZLWRGOWpDRHN1R1FBcGFEeVN5TkpJWExtclBTQTVUZmtfSG8tWk1yQzM2VjlSYUo3UWphdVN0RVFzbkNYLUJKQ2lXWDgtUXlNS2tyVlFkczZjbm0wMWotdlV6UkN2S1VQQkQyLUpVUDRh?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-24T17:47:29Z",
+      "date": "2026-12-24"
+    },
+    {
       "tag": "ARSENAL",
       "status": "rumour",
       "status_he": "שמועה",
       "status_en": "RUMOUR",
-      "text": "When does the WSL transfer window open? - Arsenal.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXBDSXhPa3JDS2lMbG94TEVINVZZMWZvNTcybUw2VkVQZ0JJLWJBNHNaVnVWb2xmbkNqWmFkNHFaRzRNeGgzT0RwdG55cHhORU9vMVlDbVZlMlRyaGd3Y21kMFAzRHJXM0F3blpOSy1XU3lJbG5PMUJtY0plR2VjNlhhbHA1UnM?oc=5",
+      "text": "When does the January transfer window opens for Arsenal’s men and women? - Daily Cannon",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DaHdxclprZ1RZZjRWdUpia1FVeF9walhrcy1lbkt4SFkwTXhYZndWV0pEYTYyZ19tS2VTaW8zMlVCN1VHbm95V05FcTBXUGcxX0ZnOFphVm11YVhKU2JOel9vclJ3aTd5NEtHc2dn?oc=5",
       "source": "WSL Transfers Feed",
-      "published_at": "2026-12-23T10:08:35Z",
+      "published_at": "2026-12-24T17:01:00Z",
+      "date": "2026-12-24"
+    },
+    {
+      "tag": "NWSL",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "NWSL free agent Sophia Wilson will not return to the Portland Thorns - The Athletic - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORTBlUDhrZDNVcGJqQ3hjb1lZcGluTU1XZmJIQ29DVUZEOUliUTJXYnJsUWVfRGlNVG5VTjEzWURnblk2TmxsNjJrV0dtY213dWgtM3lpSnpKSllOWFFYYVV5dEozY0JzMGFpQTByZGJYQWU4eXYybzhKZUtGYjRVS0R0SFd3YUQwS3d1UGhHT0d0dnNIc01oTG9JWVVqWlE3cEVJbTV3MA?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-23T22:32:21Z",
+      "date": "2026-12-23"
+    },
+    {
+      "tag": "USWNT",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Reign in talks to sign USWNT forward Michelle Cooper from Current for $1.5 million: Sources - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLXFuRFl1VTdJX09KdXU0VkhlbEstQUhLZU9Pb1JFcjFGX0tMa0UzN2dKVUJYMHFGS3A0X1pyVEVmcC1PYU5rc3hiTnloQTNWTlJTeWtfa1JSZkE2SlczZEhlUnA2RTdHWU50TEYwZ0JFbW1ZMEdQdGJfZTNkQUNWRlZ2OEhRWGxPUjRSdTNQYXZSLVlxT2Z3X2lGMWEyVndHcmtZWWJpSjE1NXJHZ05ieg?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-23T21:24:58Z",
       "date": "2026-12-23"
     },
     {
@@ -34,6 +78,17 @@
       "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
       "source": "The Guardian",
       "published_at": "2026-12-23T10:00:31Z",
+      "date": "2026-12-23"
+    },
+    {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Caitlin Clark joined a $100 million NWSL expansion pursuit as the Indiana Fever star explored a future be - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNeV9PRzZOOG8xVG5vMUM4bDh4MV82Zk8zS0E2MXk5cHRXS21EX0lCZGwzRmc0T0htenNWay1iNEtQUGMyZFZLTlpadUFfTjNRTU52TXZNeUFjNU55VU8ycldacTJXQ0hPdXN1LWtEYlVKVk03WjFkOUFSeWJlUWdWUllRcGRWVzRDN3M2OGdRemd5aWF6bzVNellaRmpBQXJsc3Nyb2EtTHNoV3FCMm5JYzIzMjlvRmtzZVczejE1SHVaeW00UUZ6eGhPaHAxdzFKbS1QNWdMRDdOZjVkZXczdlc3MTloeVpOc01MZi0yZEtzU0dmaklZZFVZNUZZR1pyTzRUeDFwVGZMRGFLeXJhLWhweURqRHRrWE4za3VaYlBhbTdXYXdEQTE3SlNCTkhfcm5Vd0ltOVdwSzF1T2pWRdIBxgJBVV95cUxNMG1JUk5hdTYyandQc3Jab3Jwb1hfeExQRmVxMU5kRzBSNEtWNnhKVHJSd0dybnMzMnBWX2xXOXdwdzVkMW1zMlY0S09jNDN6Tm0xR29aeFZHbDJmUTF5WE5BMUtsdURtTEhZdXNZaWhTcVBObDlsVlZ1N0ZMSmVpdFV2UkJ6WnBmc29oQmtnT2NpeUxPRDNJd09iN0xxUnIyc285OFhGSnNtTlhjWXJDdWtlaFNldmFvVmhkMGdDcFFCLUpRNzdEYUR4UHBjTGc1b3lJQWM3N3c5bENzNlR6SlBUMkV2THBxSk5BcVBVbFBUcWZhWWZpRVpqMWZBM1BZWW41a0ZKOURDbTJfVHFEbi1rREVQcGJlMHhpNF9HbFJaMUdPbEZwbHVEeXJ2RTYwREhCSlZQejlWR0tYZHFhUWVUWm54dw?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-23T00:32:00Z",
       "date": "2026-12-23"
     },
     {
@@ -57,17 +112,6 @@
       "source": "BBC Sport",
       "published_at": "2026-12-22T14:43:21Z",
       "date": "2026-12-22"
-    },
-    {
-      "tag": "CHELSEA",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Veerle Buurman Signs a New Contract with Chelsea Women - OneFootball",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkFxeU9acThDdU9EaTNBaHdndlJ4RG51eFpuZWY1U1RfWmF1QW1IVjNZRWE3MldKbjZJdzJYZm8tQkhyNFIyaVRuTVVEVHJsTS1jTzVONldMa0s0djFmaHVNdzA4UHhlaW5YUWg5UG5HMWNaRXhDWUxjUVJieXY0eUFicV91TlFzU2RrUzJVZ1Q1WjZadWpSQURfWQ?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-21T19:42:27Z",
-      "date": "2026-12-21"
     },
     {
       "tag": "ARSENAL",
