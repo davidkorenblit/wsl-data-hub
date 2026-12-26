@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:38:54Z",
+  "updated_at": "2026-12-26T11:56:49Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -91,26 +91,6 @@
       "relevance": "world_cup"
     },
     {
-      "tag": "WORLD CUP",
-      "title": "USWNT learned World Cup group opponents, now what?",
-      "summary": "U.S. drawn into Group H with Sweden, Philippines and Republic of Ireland",
-      "url": "https://equalizersoccer.com/2026/12/11/uswnt-learned-world-cup-group-opponents-now-what/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-11T20:22:47Z",
-      "date": "2026-12-11",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "England drawn with Colombia for 2027 Women's World Cup",
-      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T17:44:45Z",
-      "date": "2026-12-11",
-      "relevance": "world_cup"
-    },
-    {
       "tag": "NWSL",
       "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
       "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward…",
@@ -118,6 +98,26 @@
       "source": "The Guardian",
       "published_at": "2026-12-24T03:18:04Z",
       "date": "2026-12-24",
+      "relevance": "international"
+    },
+    {
+      "tag": "WSL",
+      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "summary": "England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again “Mentality monsters” was the nickname given to Emma Hayes’s all-conquering…",
+      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+      "source": "The Guardian",
+      "published_at": "2026-12-21T11:23:09Z",
+      "date": "2026-12-21",
+      "relevance": "international"
+    },
+    {
+      "tag": "LIVERPOOL",
+      "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
+      "summary": "Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published_at": "2026-12-20T20:05:15Z",
+      "date": "2026-12-20",
       "relevance": "international"
     }
   ],
@@ -153,17 +153,6 @@
       "duration": "44 min",
       "published_at": "2026-12-15T12:18:47Z",
       "date": "2026-12-15",
-      "relevance": "world_cup"
-    },
-    {
-      "tag": "WORLD CUP",
-      "title": "2027 Women’s World Cup draw reaction: What USWNT’s group means for title hopes",
-      "summary": "On Friday, the 2027 Women’s World Cup draw took place in Rio de Janeiro, Brazil. The tournament just got even more real, with the group-stage opponents now set and the schedule taking…",
-      "url": "https://shows.acast.com/full-time-a-show-about-womens-soccer/episodes/2027-womens-world-cup-draw-reaction-what-uswnts-group-means",
-      "source": "Full Time (The Athletic)",
-      "duration": "35 min",
-      "published_at": "2026-12-11T21:11:10Z",
-      "date": "2026-12-11",
       "relevance": "world_cup"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:38:54Z",
+  "updated_at": "2026-12-26T11:56:49Z",
   "window_hours": 72,
   "language": "en",
   "sources": [
@@ -13,6 +13,13 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "SHEKICKS",
+      "text": "Germany coach Christian Wück calls 2026 nearly a perfect year",
+      "url": "https://shekicks.net/christian-wuck-germany-2026-nearly-perfect-year/",
+      "source": "SheKicks",
+      "published_at": "2026-12-25T20:15:00Z"
+    },
     {
       "tag": "GUARDIAN",
       "text": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
@@ -40,34 +47,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "published_at": "2026-12-23T17:45:27Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T10:00:31Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Sam Kerr’s Chelsea backflip puts her back in global spotlight in time for a last hurrah | Sam Lewis",
-      "url": "https://www.theguardian.com/football/blog/2026/dec/23/sam-kerr-chelsea-gotham-backflip-football-matildas",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T06:10:33Z"
-    },
-    {
-      "tag": "BRIGHTON",
-      "text": "Ruiz leaves Brighton after only four months",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-23T00:14:21Z"
-    },
-    {
-      "tag": "CHELSEA",
-      "text": "Kerr to rejoin Chelsea - just six months after leaving",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-22T19:28:20Z"
     }
   ]
 }

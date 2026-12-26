@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:38:54Z",
+  "updated_at": "2026-12-26T11:56:49Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -48,25 +48,25 @@
       "date": "2026-12-24"
     },
     {
+      "tag": "TRANSFERS",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Seattle Reign reportedly in talks for Michelle Cooper - Azat TV",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vR0tVcURFZFVvNmRjeFgzSnVZYzdWN2U2cWp6SU5QcmtPLUJqVFlYXzNaTDJMbTU0emQ5QThHbFZWbFM0Qy01MlNNZWZHUkp5TU9QMGxPbVlRXzNNWHAtQ1YydWNJN1p5SzBvdEFoejFIT3kx?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-24T04:30:00Z",
+      "date": "2026-12-24"
+    },
+    {
       "tag": "NWSL",
       "status": "rumour",
       "status_he": "שמועה",
       "status_en": "RUMOUR",
-      "text": "NWSL free agent Sophia Wilson will not return to the Portland Thorns - The Athletic - The New York Times",
+      "text": "NWSL free agent Sophia Wilson will not return to the Portland Thorns - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORTBlUDhrZDNVcGJqQ3hjb1lZcGluTU1XZmJIQ29DVUZEOUliUTJXYnJsUWVfRGlNVG5VTjEzWURnblk2TmxsNjJrV0dtY213dWgtM3lpSnpKSllOWFFYYVV5dEozY0JzMGFpQTByZGJYQWU4eXYybzhKZUtGYjRVS0R0SFd3YUQwS3d1UGhHT0d0dnNIc01oTG9JWVVqWlE3cEVJbTV3MA?oc=5",
       "source": "Global Transfers Feed",
       "published_at": "2026-12-23T22:32:21Z",
-      "date": "2026-12-23"
-    },
-    {
-      "tag": "USWNT",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Reign in talks to sign USWNT forward Michelle Cooper from Current for $1.5 million: Sources - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLXFuRFl1VTdJX09KdXU0VkhlbEstQUhLZU9Pb1JFcjFGX0tMa0UzN2dKVUJYMHFGS3A0X1pyVEVmcC1PYU5rc3hiTnloQTNWTlJTeWtfa1JSZkE2SlczZEhlUnA2RTdHWU50TEYwZ0JFbW1ZMEdQdGJfZTNkQUNWRlZ2OEhRWGxPUjRSdTNQYXZSLVlxT2Z3X2lGMWEyVndHcmtZWWJpSjE1NXJHZ05ieg?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-23T21:24:58Z",
       "date": "2026-12-23"
     },
     {
