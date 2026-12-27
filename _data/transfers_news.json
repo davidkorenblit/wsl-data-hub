@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:56:49Z",
+  "updated_at": "2026-12-27T12:08:03Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -14,6 +14,17 @@
     "en": "TRANSFERS"
   },
   "items": [
+    {
+      "tag": "EVERTON",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "LCFC Women: Jutta Rantala Joins Everton - LCFC | Official Website",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMYjFJSk9uaUt6TTc5bXp1RHprZE1HdHl3WE02X0F6N2xpMERhYWt2M2YwSDFyb0lpSG5SbWVWNldpa3QzcTBPbDR1REVzWTM5UzV5N0xrREpKTElNYlphZDBZaGxKZ3ZobVBGNUFGdjdDUXgwbmxzSHNCYV95QQ?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-25T09:00:23Z",
+      "date": "2026-12-25"
+    },
     {
       "tag": "TRANSFERS",
       "status": "official",
@@ -52,10 +63,10 @@
       "status": "rumour",
       "status_he": "שמועה",
       "status_en": "RUMOUR",
-      "text": "Seattle Reign reportedly in talks for Michelle Cooper - Azat TV",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vR0tVcURFZFVvNmRjeFgzSnVZYzdWN2U2cWp6SU5QcmtPLUJqVFlYXzNaTDJMbTU0emQ5QThHbFZWbFM0Qy01MlNNZWZHUkp5TU9QMGxPbVlRXzNNWHAtQ1YydWNJN1p5SzBvdEFoejFIT3kx?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-24T04:30:00Z",
+      "text": "Northampton Town Seal Player Agreement Ahead Of Transfer Window - Football Lowdown",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSER4eEJ0UUZIMndsSU1SdE16X0hqVHJ3U2dfVUZMc28wNWFrd3V6SFlkYzBvT2J5anZ1UUljb29RbGxxT2pHRTNVa0dmbWdGdDJsSDJTa09KdDZZbFJPNGNTQkhtTnFocG1GeVg4ZXhPNHhiUmtxMG1mS0dQbVhXVG1zM0ZKcmc0LUlYS2NsbFFBVjc4LWhZ?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-24T11:30:39Z",
       "date": "2026-12-24"
     },
     {
@@ -78,17 +89,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
       "source": "The Guardian",
       "published_at": "2026-12-23T10:00:31Z",
-      "date": "2026-12-23"
-    },
-    {
-      "tag": "NWSL",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Caitlin Clark joined a $100 million NWSL expansion pursuit as the Indiana Fever star explored a future be - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNeV9PRzZOOG8xVG5vMUM4bDh4MV82Zk8zS0E2MXk5cHRXS21EX0lCZGwzRmc0T0htenNWay1iNEtQUGMyZFZLTlpadUFfTjNRTU52TXZNeUFjNU55VU8ycldacTJXQ0hPdXN1LWtEYlVKVk03WjFkOUFSeWJlUWdWUllRcGRWVzRDN3M2OGdRemd5aWF6bzVNellaRmpBQXJsc3Nyb2EtTHNoV3FCMm5JYzIzMjlvRmtzZVczejE1SHVaeW00UUZ6eGhPaHAxdzFKbS1QNWdMRDdOZjVkZXczdlc3MTloeVpOc01MZi0yZEtzU0dmaklZZFVZNUZZR1pyTzRUeDFwVGZMRGFLeXJhLWhweURqRHRrWE4za3VaYlBhbTdXYXdEQTE3SlNCTkhfcm5Vd0ltOVdwSzF1T2pWRdIBxgJBVV95cUxNMG1JUk5hdTYyandQc3Jab3Jwb1hfeExQRmVxMU5kRzBSNEtWNnhKVHJSd0dybnMzMnBWX2xXOXdwdzVkMW1zMlY0S09jNDN6Tm0xR29aeFZHbDJmUTF5WE5BMUtsdURtTEhZdXNZaWhTcVBObDlsVlZ1N0ZMSmVpdFV2UkJ6WnBmc29oQmtnT2NpeUxPRDNJd09iN0xxUnIyc285OFhGSnNtTlhjWXJDdWtlaFNldmFvVmhkMGdDcFFCLUpRNzdEYUR4UHBjTGc1b3lJQWM3N3c5bENzNlR6SlBUMkV2THBxSk5BcVBVbFBUcWZhWWZpRVpqMWZBM1BZWW41a0ZKOURDbTJfVHFEbi1rREVQcGJlMHhpNF9HbFJaMUdPbEZwbHVEeXJ2RTYwREhCSlZQejlWR0tYZHFhUWVUWm54dw?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-23T00:32:00Z",
       "date": "2026-12-23"
     },
     {

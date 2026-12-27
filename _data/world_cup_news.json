@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:56:49Z",
+  "updated_at": "2026-12-27T12:08:03Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -81,14 +81,14 @@
       "relevance": "world_cup"
     },
     {
-      "tag": "WORLD CUP",
-      "title": "Easiest Group? Group of Death? How Concacaf teams fared in the World Cup draw",
-      "summary": "The World Cup begins in 194 days. Here is a look at each Concacaf team's group.",
-      "url": "https://equalizersoccer.com/2026/12/12/easiest-group-group-of-death-how-concacaf-teams-fared-in-the-world-cup-draw/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-12T21:48:36Z",
-      "date": "2026-12-12",
-      "relevance": "world_cup"
+      "tag": "GUARDIAN",
+      "title": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement",
+      "summary": "Matildas star shares news in set of wintry photos on social media, saying ‘I didn’t snow love could be this good’ Get our breaking news email , free app or daily news podcast The…",
+      "url": "https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement",
+      "source": "The Guardian",
+      "published_at": "2026-12-26T23:20:56Z",
+      "date": "2026-12-26",
+      "relevance": "international"
     },
     {
       "tag": "NWSL",
