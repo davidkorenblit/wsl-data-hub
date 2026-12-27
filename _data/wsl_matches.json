@@ -1378,7 +1378,7 @@
   {
     "id": 5981712,
     "round": 13,
-    "date": "2026-12-20T12:00:00.000Z",
+    "date": "2026-12-20T12:00:00Z",
     "home": "Charlton (W)",
     "home_id": 231502,
     "home_score": 0,
@@ -1394,7 +1394,7 @@
   {
     "id": 5981716,
     "round": 13,
-    "date": "2026-12-20T12:00:00.000Z",
+    "date": "2026-12-20T12:00:00Z",
     "home": "Manchester City (W)",
     "home_id": 231488,
     "home_score": 5,
@@ -1410,7 +1410,7 @@
   {
     "id": 5981715,
     "round": 13,
-    "date": "2026-12-20T14:00:00.000Z",
+    "date": "2026-12-20T14:00:00Z",
     "home": "Liverpool (W)",
     "home_id": 258665,
     "home_score": 1,
@@ -1426,7 +1426,7 @@
   {
     "id": 5981717,
     "round": 13,
-    "date": "2026-12-20T14:00:00.000Z",
+    "date": "2026-12-20T14:00:00Z",
     "home": "West Ham United (W)",
     "home_id": 231497,
     "home_score": 1,
@@ -1442,7 +1442,7 @@
   {
     "id": 5981713,
     "round": 13,
-    "date": "2026-12-20T14:30:00.000Z",
+    "date": "2026-12-20T14:30:00Z",
     "home": "Manchester United (W)",
     "home_id": 954396,
     "home_score": 0,
