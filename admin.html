@@ -1196,7 +1196,7 @@ lang: he
         <!-- Direct Verified Sources Drawer for David (Both Players) -->
         <details class="max-w-4xl mx-auto rounded-xl border border-sky-500/35 bg-white dark:bg-[#121215] overflow-hidden shadow-xs" dir="rtl">
           <summary class="cursor-pointer select-none px-4 py-2.5 text-xs font-bold text-sky-700 dark:text-sky-300 hover:bg-sky-500/5 flex items-center justify-between">
-            <span>🔗 מקורות ראשוניים לקריאה בזמן השלמת פסקאות הצבע שלך (לקסי לויד סמית' + אנאבל בלנשארד)</span>
+            <span>🔗 מקורות ראשוניים וראיונות מקור (לקסי לויד סמית' + אנאבל בלנשארד)</span>
             <span class="font-mono text-[10px] text-neutral-400">פתח קישורים ▾</span>
           </summary>
           <div class="p-4 border-t border-neutral-200 dark:border-neutral-800 text-xs grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -1225,11 +1225,11 @@ lang: he
           <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 class="text-sm font-bold text-neutral-900 dark:text-white">📰 טור #08 המאוחד: קריסטל פאלאס, לקסי לויד סמית' ואנאבל בלנשארד</h3>
-              <p class="text-[11px] text-neutral-500">הפתיחה האישית שלך + 3 בלנקים מודגשים להשלמתך (`[✍️ בלנק להשלמה אישית שלך...]`) + כל הדאטה והוויז'ואלים של שתיהן</p>
+              <p class="text-[11px] text-neutral-500">טיוטה מלאה בקול הכתיבה שלך (סיפורי הצבע של שתיהן + ניתוח מקצועי נקי + 4 וויז'ואלים משובצים)</p>
             </div>
             <div class="flex flex-wrap items-center gap-1.5">
               <span id="palace-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
-              <button id="palace-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-sky-600 hover:bg-sky-500 text-white">✏️ ערוך והשלם בלנקים</button>
+              <button id="palace-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-sky-600 hover:bg-sky-500 text-white">✏️ ערוך טקסט</button>
               <button id="palace-full-reset" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800" title="איפוס לטיוטה המאוחדת מהשרת">↺ איפוס</button>
               <button id="palace-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
               <button id="palace-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
@@ -4303,7 +4303,7 @@ lang: he
   // SPOTLIGHT #8: CRYSTAL PALACE · LLOYD-SMITH & BLANCHARD (UNIFIED)
   // =========================================================================
   const PALACE_SPOTLIGHT = {{ site.data.crystal_palace_analysis | jsonify }};
-  const PALACE_DRAFT_KEY = "wsl_admin_palace_unified_draft_v1";
+  const PALACE_DRAFT_KEY = "wsl_admin_palace_unified_draft_v2";
   let palaceDraftEditing = false;
 
   const LEXI_DATA_CHECK_HTML = `
@@ -4348,7 +4348,7 @@ lang: he
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch pt-1">
         <div class="lg:col-span-7 rounded-xl bg-[#0b1713] border border-emerald-500/25 p-3">
           <div class="flex items-center justify-between text-[11px] mb-2">
-            <span class="font-bold text-emerald-300">📐 טביעת הרגל המרחבית (S3 · 648 נגיעות + 19 בעיטות)</span>
+            <span class="font-bold text-emerald-300">📐 מפת הנגיעות והאיומים העונה (648 נגיעות + 19 בעיטות)</span>
             <span class="font-mono text-neutral-400">תוקפת משמאל לימין →</span>
           </div>
           <svg viewBox="0 0 560 280" class="w-full h-auto rounded-lg" dir="ltr">
@@ -4393,7 +4393,7 @@ lang: he
         <!-- Right column: Tactical Split Table (Back 5 LWB vs Back 4 LW/LM) -->
         <div class="lg:col-span-5 rounded-xl bg-white/5 border border-white/10 p-3.5 flex flex-col justify-between space-y-3">
           <div>
-            <div class="text-xs font-bold text-amber-300 mb-1">⚡ הסוד מה־DB: שתי שחקניות בעונה אחת</div>
+            <div class="text-xs font-bold text-amber-300 mb-1">⚡ הנתונים מראים זווית אחרת: שתי שחקניות בעונה אחת</div>
             <p class="text-[11px] text-neutral-300 leading-relaxed">
               ג'ו פוטר הציבה אותה 51.3% מהזמן כווינג בקית בקו 5 מול הגדולות. בשנייה שהיא חוזרת לקו 4 בכנף שמאל, המספרים מתפוצצים:
             </p>
@@ -4536,7 +4536,7 @@ lang: he
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch pt-1">
         <div class="lg:col-span-7 rounded-xl bg-[#0b1713] border border-amber-500/25 p-3">
           <div class="flex items-center justify-between text-[11px] mb-2">
-            <span class="font-bold text-amber-300">📐 מפת ה־10 הדו רגלית (S3 · 497 נגיעות + 22 בעיטות)</span>
+            <span class="font-bold text-amber-300">📐 מפת ה־10 הדו רגלית (497 נגיעות + 22 בעיטות)</span>
             <span class="font-mono text-neutral-400">תוקפת משמאל לימין →</span>
           </div>
           <svg viewBox="0 0 560 280" class="w-full h-auto rounded-lg" dir="ltr">
@@ -4734,7 +4734,7 @@ lang: he
       renderPalaceDraft();
       wrap?.classList.add("hidden");
       prev?.classList.remove("hidden");
-      btn.textContent = "✏️ ערוך והשלם בלנקים";
+      btn.textContent = "✏️ ערוך טקסט";
     }
   });
 
