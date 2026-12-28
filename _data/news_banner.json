@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:08:03Z",
+  "updated_at": "2026-12-28T14:52:00Z",
   "window_hours": 72,
   "language": "en",
   "sources": [
@@ -13,6 +13,20 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "TRANSFERS",
+      "text": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "source": "The Guardian",
+      "published_at": "2026-12-28T10:00:16Z"
+    },
+    {
+      "tag": "MAN CITY",
+      "text": "Manchester City’s Mary Fowler announces engagement to Nathan Cleary",
+      "url": "https://shekicks.net/mary-fowler-engagement-nathan-cleary-manchester-city/",
+      "source": "SheKicks",
+      "published_at": "2026-12-27T15:26:00Z"
+    },
     {
       "tag": "WSL",
       "text": "Five WSL players we should all know about for 2027",
@@ -33,20 +47,6 @@
       "url": "https://shekicks.net/christian-wuck-germany-2026-nearly-perfect-year/",
       "source": "SheKicks",
       "published_at": "2026-12-25T20:15:00Z"
-    },
-    {
-      "tag": "GUARDIAN",
-      "text": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "source": "The Guardian",
-      "published_at": "2026-12-24T15:39:45Z"
-    },
-    {
-      "tag": "BRIGHTON",
-      "text": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "source": "The Guardian",
-      "published_at": "2026-12-24T12:17:26Z"
     }
   ]
 }

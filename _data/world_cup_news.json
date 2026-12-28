@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:08:03Z",
+  "updated_at": "2026-12-28T14:52:00Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -164,17 +164,6 @@
       "duration": "42 min",
       "published_at": "2026-12-18T10:35:55Z",
       "date": "2026-12-18",
-      "relevance": "international"
-    },
-    {
-      "tag": "INTL",
-      "title": "Teaming Up with Becky Sauerbrunn: Brandi Chastain",
-      "summary": "Becky chats with one of the most iconic USWNT players of all time to discuss the ripple effect of the 99ers in women's sports and the establishment of Bay FC. See Privacy Policy at…",
-      "url": "https://podcasts.apple.com/us/podcast/the-womens-game/id1733926389",
-      "source": "The Women's Game",
-      "duration": "36 min",
-      "published_at": "2026-12-14T11:00:00Z",
-      "date": "2026-12-14",
       "relevance": "international"
     }
   ]

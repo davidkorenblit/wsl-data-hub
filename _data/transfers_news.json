@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:08:03Z",
+  "updated_at": "2026-12-28T14:52:00Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -14,6 +14,28 @@
     "en": "TRANSFERS"
   },
   "items": [
+    {
+      "tag": "TRANSFERS",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "source": "The Guardian",
+      "published_at": "2026-12-28T10:00:16Z",
+      "date": "2026-12-28"
+    },
+    {
+      "tag": "CHELSEA",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-27T16:15:21Z",
+      "date": "2026-12-27"
+    },
     {
       "tag": "EVERTON",
       "status": "official",
@@ -57,28 +79,6 @@
       "source": "WSL Transfers Feed",
       "published_at": "2026-12-24T17:01:00Z",
       "date": "2026-12-24"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Northampton Town Seal Player Agreement Ahead Of Transfer Window - Football Lowdown",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSER4eEJ0UUZIMndsSU1SdE16X0hqVHJ3U2dfVUZMc28wNWFrd3V6SFlkYzBvT2J5anZ1UUljb29RbGxxT2pHRTNVa0dmbWdGdDJsSDJTa09KdDZZbFJPNGNTQkhtTnFocG1GeVg4ZXhPNHhiUmtxMG1mS0dQbVhXVG1zM0ZKcmc0LUlYS2NsbFFBVjc4LWhZ?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-24T11:30:39Z",
-      "date": "2026-12-24"
-    },
-    {
-      "tag": "NWSL",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "NWSL free agent Sophia Wilson will not return to the Portland Thorns - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORTBlUDhrZDNVcGJqQ3hjb1lZcGluTU1XZmJIQ29DVUZEOUliUTJXYnJsUWVfRGlNVG5VTjEzWURnblk2TmxsNjJrV0dtY213dWgtM3lpSnpKSllOWFFYYVV5dEozY0JzMGFpQTByZGJYQWU4eXYybzhKZUtGYjRVS0R0SFd3YUQwS3d1UGhHT0d0dnNIc01oTG9JWVVqWlE3cEVJbTV3MA?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-23T22:32:21Z",
-      "date": "2026-12-23"
     },
     {
       "tag": "CHELSEA",
