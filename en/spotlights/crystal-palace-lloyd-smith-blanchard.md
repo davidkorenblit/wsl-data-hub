@@ -41,7 +41,7 @@ alt_url: /spotlights/crystal-palace-lloyd-smith-blanchard/
       Try thinking of any other form of entertainment that affects you so intensely in the moment, and yet changes almost nothing in your actual life five minutes after the screen turns off or the next evening.
     </p>
     <p>
-      It is not just the physical rush, the endorphins, or the hormones watching a match releases in your brain. Mostly, we love sport because it holds so much room for human stories.<br>
+      It is not just the tension, the pulse, or the adrenaline watching a match releases in your brain. Mostly, we connect to sport because it holds so much room for human stories.<br>
       And the WSL is a goldmine of stories.
     </p>
     <p>
@@ -83,7 +83,7 @@ alt_url: /spotlights/crystal-palace-lloyd-smith-blanchard/
     <p>Then came July 2024.</p>
 
     <p>
-      In the exact month she signed for Bristol City to take her career up a level, her family suffered an unimaginable tragedy: her 20-year-old younger brother, Jesse, was fatally shot back home in Peckham.
+      In the exact month she signed for Bristol City to take her career up a level, her family suffered an unimaginable tragedy when her 20-year-old younger brother, Jesse, passed away tragically in Peckham.
     </p>
 
     <p>
@@ -275,7 +275,7 @@ alt_url: /spotlights/crystal-palace-lloyd-smith-blanchard/
             <span class="text-sm font-bold text-white">Family Tragedy, Explosion at Bristol City &amp; The Golden Boot</span>
             <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-white/10 text-neutral-200 border border-white/15">🥇 WSL 2 Golden Boot · 21 league goals in 40m</span>
           </div>
-          <p class="text-xs text-neutral-300 leading-relaxed">In July 2024, the month she joined Bristol City, her 20-year-old brother Jesse was fatally shot in Peckham. Playing for Jesse, she hit 10 league goals in 24/25 and 11 in 25/26 (0.66/90), sealing the Golden Boot with a final-day hat-trick.</p>
+          <p class="text-xs text-neutral-300 leading-relaxed">In July 2024, the month she joined Bristol City, her 20-year-old brother Jesse passed away tragically in Peckham. Playing for Jesse, she hit 10 league goals in 24/25 and 11 in 25/26 (0.66/90), sealing the Golden Boot with a final-day hat-trick.</p>
         </div>
         <div class="relative pl-7 border-l-2 border-emerald-500/35">
           <span class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-sky-400"></span>

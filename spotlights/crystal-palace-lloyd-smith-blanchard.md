@@ -37,15 +37,15 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
   <!-- Personal Intro -->
   <section class="space-y-4 text-[15px] sm:text-base leading-relaxed text-neutral-800 dark:text-neutral-200 mb-9">
     <p>
-      האהבה לספורט היא לא רק בגלל הערך הרגשי שיש בענף, ויש.<br>
+      החיבור לספורט הוא לא רק בגלל הערך הרגשי שיש בענף, ויש.<br>
       תחשבו על עוד בילוי ובידור שמשפיע כל כך הרבה, ובו בזמן כל כך מעט על הרגעים אחרי שהמסך נסגר או בערב שאחרי.
     </p>
     <p>
-      האהבה לספורט היא לא רק בגלל ההיבטים הפיזיים, האנדורפינים וההורמונים שהצפייה במשחק משחררת במוח. היא בעיקר כי יש שם כל כך הרבה מקום לסיפורים.<br>
+      החיבור לספורט הוא לא רק בגלל המתח, הדופק והאדרנלין שהצפייה במשחק משחררת במוח. הוא בעיקר כי יש שם כל כך הרבה מקום לסיפורים.<br>
       וה־WSL היא חתיכת מקור לסיפורים.
     </p>
     <p>
-      מקצועית, פאלאס של העונה די אכזבה. הן משחקות מדי פעם ממש יפה, ויש להן שילוב התקפי שכשהוא מתחבר, הוא נראה נהדר. ההגנה לא יציבה בשיט, והקישור "מה".
+      מקצועית, פאלאס של העונה די אכזבה. הן משחקות מדי פעם ממש יפה, ויש להן שילוב התקפי שכשהוא מתחבר, הוא נראה נהדר. ההגנה לא יציבה בכלל, והקישור "מה".
     </p>
     <p>
       אבל בתוך המועדון הזה מסתתרות שתי שחקניות שהסיפור שלהן סופר מעניין: <strong>לקסי לויד סמית'</strong>, ששיחקה במחלקות הנוער הגדולות בלונדון וניסתה לפרוץ ללא הצלחה מרובה עד שעשתה את כל הסיבוב מלמטה, ו<strong>אנאבל בלנשארד</strong>, כישרון יוצא דופן שפשוט כל כך כיף לראות אותה משחקת.
@@ -65,7 +65,7 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
     </p>
 
     <p>
-      משם היא גדלה בתוך כלובי הבטון של מרכז דמילולה טיילור. אחיה הקטן ג'סי ניסה ללמד אותה תרגילי <code class="font-mono text-xs">Around the World</code> עם הכדור (לטענתה היא עדיין מנסה להצליח את זה), והיא התמכרה לדבר אחד: לבודד שחקנית על הקו ב־<code class="font-mono text-xs">1v1</code>, לזרוק כתף ולעבור אותה על מטר מרובע כשכל השכונה על הגדרות צועקת ומרימה עם <code class="font-mono text-xs">ratings and energy</code>. על מה שפקהאם נתנה לה היא אמרה משפט שאי אפשר באמת לתרגם לעברית בלי להרוס אותו: <code class="font-mono text-xs">"You just get a bit about you"</code>. חספוס כזה. עמוד שדרה.
+      משם היא גדלה בתוך כלובי הבטון של מרכז דמילולה טיילור. אחיה הקטן ג'סי ניסה ללמד אותה תרגילי <code class="font-mono text-xs">Around the World</code> עם הכדור (לטענתה היא עדיין מנסה להצליח את זה), והיא נדלקה על דבר אחד: לבודד שחקנית על הקו ב־<code class="font-mono text-xs">1v1</code>, לזרוק כתף ולעבור אותה על מטר מרובע כשכל השכונה על הגדרות צועקת ומרימה עם <code class="font-mono text-xs">ratings and energy</code>. על מה שפקהאם נתנה לה היא אמרה משפט שאי אפשר באמת לתרגם לעברית בלי להרוס אותו: <code class="font-mono text-xs">"You just get a bit about you"</code>. חספוס כזה. עמוד שדרה.
     </p>
 
     <p>
@@ -83,11 +83,11 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
     <p>ואז הגיע יולי 2024.</p>
 
     <p>
-      באותו חודש בדיוק שבו היא חתמה בבריסטול סיטי כדי לעשות את קפיצת המדרגה שלה, המשפחה שלה חטפה את הטרגדיה הכי נוראית שיש: אחיה הקטן ג'סי, בן 20 בלבד, נורה למוות בפקהאם.
+      באותו חודש בדיוק שבו היא חתמה בבריסטול סיטי כדי לעשות את קפיצת המדרגה שלה, המשפחה שלה חטפה את הטרגדיה הכי נוראית שיש: אחיה הקטן ג'סי, בן 20 בלבד, נהרג בטרגדיה בפקהאם.
     </p>
 
     <p>
-      אני לא יודע איך קמים מהמיטה אחרי דבר כזה, בטח לא איך עולים לשחק כדורגל כל שבוע. לויד סמית' עלתה לדשא עם ג'סי על הלב, ופשוט התפוצצה. משחקנית של 2 שערי ליגה בשנתיים, היא הפכה לחלוצת האגף הכי קטלנית בליגה השנייה: <code class="font-mono text-xs">10</code> שערי ליגה ב־19 משחקים בעונה הראשונה בבריסטול, ועוד <code class="font-mono text-xs">11</code> שערים ב־21 משחקים בעונת <code class="font-mono text-xs">2025/26</code>. במחזור הסיום במאי 2026 מול שפילד יונייטד היא תפרה שלושער ראשון בקריירה כדי לקחת את <strong>נעל הזהב של ה־WSL 2</strong>, ובסיום עמדה מול המצלמה בדמעות ואמרה שזה הרבה מעבר לכדורגל, זה בשביל אחיה ובשביל המשפחה שלה.
+      אני לא יודע איך מתפקדים בבוקר אחרי דבר כזה, בטח לא איך עולים לשחק כדורגל כל שבוע. לויד סמית' עלתה לדשא עם ג'סי על הלב, ופשוט התפוצצה. משחקנית של 2 שערי ליגה בשנתיים, היא הפכה לחלוצת האגף הכי קטלנית בליגה השנייה: <code class="font-mono text-xs">10</code> שערי ליגה ב־19 משחקים בעונה הראשונה בבריסטול, ועוד <code class="font-mono text-xs">11</code> שערים ב־21 משחקים בעונת <code class="font-mono text-xs">2025/26</code>. במחזור הסיום במאי 2026 מול שפילד יונייטד היא תפרה שלושער ראשון בקריירה כדי לקחת את <strong>נעל הזהב של ה־WSL 2</strong>, ובסיום עמדה מול המצלמה בדמעות ואמרה שזה הרבה מעבר לכדורגל, זה בשביל אחיה ובשביל המשפחה שלה.
     </p>
 
     <p>
@@ -275,7 +275,7 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
             <span class="text-sm font-bold text-white">טרגדיה משפחתית, התפוצצות בבריסטול סיטי ונעל הזהב</span>
             <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-white/10 text-neutral-200 border border-white/15">🥇 מלכת השערים WSL 2 · 21 שערי ליגה ב־40 מש'</span>
           </div>
-          <p class="text-xs text-neutral-300 leading-relaxed">ביולי 2024, החודש שבו חתמה בבריסטול, אחיה הקטן ג'סי (בן 20) נורה למוות בפקהאם. מתוך האבל היא המריאה ל־10 שערי ליגה ב־24/25 ועוד 11 ב־25/26 (0.66 ל־90), כולל שלושער במחזור הסיום שהקדישה בדמעות לג'סי.</p>
+          <p class="text-xs text-neutral-300 leading-relaxed">ביולי 2024, החודש שבו חתמה בבריסטול, אחיה הקטן ג'סי (בן 20) נהרג בטרגדיה בפקהאם. מתוך האבל היא המריאה ל־10 שערי ליגה ב־24/25 ועוד 11 ב־25/26 (0.66 ל־90), כולל שלושער במחזור הסיום שהקדישה בדמעות לג'סי.</p>
         </div>
         <div class="relative pr-7 border-r-2 border-emerald-500/35">
           <span class="absolute -right-[7px] top-1.5 w-3 h-3 rounded-full bg-sky-400"></span>
@@ -300,7 +300,7 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
       (נשמתם? שרדתם את המספרים של הראשונה? יופי, כי הסיפור השני במועדון הזה יושב בדיוק במשבצת שלידה, והוא הפוך לגמרי).
     </p>
 
-    <p>יש לי חולשה לשחקניות שנשארות.</p>
+    <p>יש לי פינה חמה בלב לשחקניות שנשארות.</p>
 
     <p>
       אבל לפני שנאמנות וכאלה, הסיפור של אנאבל בלנשארד מתחיל בכלל כמו בדיחה סקאוזרית טובה. היא גדלה בליברפול בבית משוגע על כדורגל, עם קרבות <code class="font-mono text-xs">2v2</code> קשוחים בגינה מול שלושת האחים שלה, כשהיא בכלל אוהדת שרופה של <strong>אברטון</strong> שמסתובבת עם השם של <strong>מיקל ארטטה</strong> על הגב של החולצה הכחולה (כן, ארטטה של אברטון, בחירה של מביני עניין בלבד).
@@ -318,11 +318,11 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
     <ul class="list-disc pr-5 space-y-2">
       <li>ב־<code class="font-mono text-xs">2023/24</code> היא פירקה את הליגה השנייה עם <strong><code class="font-mono text-xs">11</code> שערים ו־<code class="font-mono text-xs">7</code> בישולים ב־<code class="font-mono text-xs">19</code> משחקים בלבד</strong> (כולל שלושערים מול דורהאם ומול לונדון סיטי), לקחה אליפות והעלתה את פאלאס ל־WSL לראשונה בתולדותיה כשחקנית העונה של האוהדים.</li>
       <li>באוקטובר 2024 היא כבשה צמד ב־0:2 בחוץ על האקסית לסטר ונרשמה בספרי ההיסטוריה ככובשת <strong>השער הראשון אי פעם של קריסטל פאלאס ב־WSL</strong> (וגם הניצחון הראשון שלה).</li>
-      <li>ואז הגיע הרגע שבאמת גורם לך לאהוב אותה: בסוף עונת <code class="font-mono text-xs">2024/25</code> פאלאס ירדה ליגה, והחוזה של בלנשארד נגמר. בעידן שבו כל שחקנית במצבה אורזת תוך יומיים וחותמת בקבוצת אמצע טבלה כדי להישאר ב־WSL, בלנשארד חתמה על חוזה חדש, נשארה בליגה השנייה, שיחקה את כל 22 המשחקים (<code class="font-mono text-xs">7.54</code> ציון עונתי, שחקנית העונה של האוהדים בפעם השנייה, וראיון נהדר בפודקאסט <code class="font-mono text-xs">Crossways</code> עם איאן רייט וסטף הוטון) והעלתה את פאלאס בחזרה מהדלת הראשית.</li>
+      <li>ואז הגיע הרגע שבאמת גורם לך להעריך אותה: בסוף עונת <code class="font-mono text-xs">2024/25</code> פאלאס ירדה ליגה, והחוזה של בלנשארד נגמר. בעידן שבו כל שחקנית במצבה אורזת תוך יומיים וחותמת בקבוצת אמצע טבלה כדי להישאר ב־WSL, בלנשארד חתמה על חוזה חדש, נשארה בליגה השנייה, שיחקה את כל 22 המשחקים (<code class="font-mono text-xs">7.54</code> ציון עונתי, שחקנית העונה של האוהדים בפעם השנייה, וראיון נהדר בפודקאסט <code class="font-mono text-xs">Crossways</code> עם איאן רייט וסטף הוטון) והעלתה את פאלאס בחזרה מהדלת הראשית.</li>
     </ul>
 
     <p>
-      <code class="font-mono text-xs">118</code> הופעות, <code class="font-mono text-xs">31</code> שערים ו־<code class="font-mono text-xs">18</code> בישולים (<code class="font-mono text-xs">49</code> מעורבויות שער) במדי קריסטל פאלאס. אגדת מועדון בגיל 25. ומי שראה בנובמבר האחרון את הוולה המופלא שלה ברגל שמאל מהאוויר מול לונדון סיטי ליונסס (אותו שער שזכה בצדק ב<strong>שער החודש של ה־WSL לנובמבר 2026</strong>, וגרם לי לכתוב <a href="{{ '/weekly/mw11/' | relative_url }}" class="text-amber-700 dark:text-amber-400 underline font-semibold">בטור של מחזור 11</a> שהוא היה תאווה לעיניים) קיבל תזכורת חיה לכמה קלאס יש לה ברגליים.
+      <code class="font-mono text-xs">118</code> הופעות, <code class="font-mono text-xs">31</code> שערים ו־<code class="font-mono text-xs">18</code> בישולים (<code class="font-mono text-xs">49</code> מעורבויות שער) במדי קריסטל פאלאס. אגדת מועדון בגיל 25. ומי שראה בנובמבר האחרון את הוולה המופלא שלה ברגל שמאל מהאוויר מול לונדון סיטי ליונסס (אותו שער שזכה בצדק ב<strong>שער החודש של ה־WSL לנובמבר 2026</strong>, וגרם לי לכתוב <a href="{{ '/weekly/mw11/' | relative_url }}" class="text-amber-700 dark:text-amber-400 underline font-semibold">בטור של מחזור 11</a> שהוא היה תענוג לעיניים) קיבל תזכורת חיה לכמה קלאס יש לה ברגליים.
     </p>
 
     <h3 class="text-lg sm:text-xl font-bold text-neutral-900 dark:text-white pt-3">
@@ -376,7 +376,7 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
         <div class="rounded-xl bg-white/5 border border-white/10 p-3 text-center">
           <div class="text-lg sm:text-xl font-black font-mono text-sky-300">13 ימין / 9 שמאל</div>
           <div class="text-[11px] text-neutral-200 font-semibold">דו רגליות ב־22 איומים</div>
-          <div class="text-[10px] font-mono text-amber-300 mt-0.5">פצצה בימין בברייטון + שער החודש בשמאל מול לס"ל</div>
+          <div class="text-[10px] font-mono text-amber-300 mt-0.5">טיל בימין בברייטון + שער החודש בשמאל מול לס"ל</div>
         </div>
         <div class="rounded-xl bg-white/5 border border-white/10 p-3 text-center">
           <div class="text-lg sm:text-xl font-black font-mono text-rose-300">55.0% / 3.48</div>
@@ -426,7 +426,7 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
           <div>
             <div class="text-xs font-bold text-amber-300 mb-1">⚡ המפנה של נובמבר: לפני ואחרי מחזור 8</div>
             <p class="text-[11px] text-neutral-300 leading-relaxed">
-              ב־7 המחזורים הראשונים היא נחנקה רחוק מהשער. מ־MW8 ג'ו פוטר שחררה אותה למעלה (וב־MW11 ו־MW13 כחלוצה שנייה ב־4-4-2):
+              ב־7 המחזורים הראשונים היא נתקעה רחוק מהשער. מ־MW8 ג'ו פוטר שחררה אותה למעלה (וב־MW11 ו־MW13 כחלוצה שנייה ב־4-4-2):
             </p>
           </div>
           <table class="w-full text-[11px] text-right border-collapse font-mono">
@@ -456,7 +456,7 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
 
     <p>והנתונים סביב סגנון המשחק שלה מסבירים בדיוק למה השילוב ההתקפי של פאלאס נראה כל כך טוב כשהוא מתחבר:</p>
     <ul class="list-disc pr-5 space-y-2">
-      <li><strong>דו רגליות אמיתית (<code class="font-mono text-xs">59%</code> ימין / <code class="font-mono text-xs">41%</code> שמאל):</strong> מתוך 22 הבעיטות שלה בליגה העונה, <strong>13 הן ברגל ימין ו־9 ברגל שמאל</strong>. את הפצצה מ־25.6 מטר לחיבור מול ברייטון במחזור 8 (<code class="font-mono text-xs">0.039 xG</code> שקפץ ל־<code class="font-mono text-xs">0.336 xGOT</code>, פי 8.6 מאיכות המצב!) היא ירתה ב<strong>רגל ימין</strong> (ובה גם הדביקה קורה מול סיטי ולוקחת כדורים חופשיים ישירים). את וולה שער החודש מול לס"ל (<code class="font-mono text-xs">0.420 xG</code> שהפך ל־<code class="font-mono text-xs">0.726 xGOT</code>) היא שלחה מהאוויר ב<strong>רגל שמאל</strong>. אי אפשר לסגור לה רגל חזקה כי פשוט אין לה רגל חלשה.</li>
+      <li><strong>דו רגליות אמיתית (<code class="font-mono text-xs">59%</code> ימין / <code class="font-mono text-xs">41%</code> שמאל):</strong> מתוך 22 הבעיטות שלה בליגה העונה, <strong>13 הן ברגל ימין ו־9 ברגל שמאל</strong>. את הטיל מ־25.6 מטר לחיבור מול ברייטון במחזור 8 (<code class="font-mono text-xs">0.039 xG</code> שקפץ ל־<code class="font-mono text-xs">0.336 xGOT</code>, פי 8.6 מאיכות המצב!) היא שלחה ב<strong>רגל ימין</strong> (ובה גם הדביקה קורה מול סיטי ולוקחת כדורים חופשיים ישירים). את וולה שער החודש מול לס"ל (<code class="font-mono text-xs">0.420 xG</code> שהפך ל־<code class="font-mono text-xs">0.726 xGOT</code>) היא שלחה מהאוויר ב<strong>רגל שמאל</strong>. אי אפשר לסגור לה רגל חזקה כי פשוט אין לה רגל חלשה.</li>
       <li><strong>עמידות ללחץ על שטח צפוף (<code class="font-mono text-xs">#3</code> מבין מספרי ה־10 ב־WSL):</strong> מתוך כל 12 מספרי ה־10 הקבועות בליגה (מינימום 300 דקות), בלנשארד מדורגת <strong>מקום #3 באחוזי הצלחה בדריבל (<code class="font-mono text-xs">55.0%</code>, <code class="font-mono text-xs">11/20</code>)</strong>, לפני אלכסיה פוטייאס (<code class="font-mono text-xs">45.7%</code>), ויקטוריה פלובה (<code class="font-mono text-xs">46.9%</code>), פראן קירבי (<code class="font-mono text-xs">45.0%</code>), אלה טון (<code class="font-mono text-xs">52.9%</code>) ואאובה פוג'ינו (<code class="font-mono text-xs">52.6%</code>). ה־<code class="font-mono text-xs">2v2</code> מהגינה בליברפול לא משקר.</li>
       <li><strong>קשרית 10 שעובדת בשני הצדדים (<code class="font-mono text-xs">#4</code> בליגה בפעולות הגנה):</strong> השנה שבה שיחקה עמוק יותר בליגה השנייה הפכה אותה לשחקנית של שני צדי המגרש, עם <strong>מקום #4 מבין כל מספרי ה־10 בליגה בפעולות הגנה ל־90 (<code class="font-mono text-xs">3.48</code>, יותר מכפול מאלה טון <code class="font-mono text-xs">1.67</code> ומעל קירבי <code class="font-mono text-xs">2.32</code>, פלובה <code class="font-mono text-xs">2.10</code> ופוטייאס <code class="font-mono text-xs">2.58</code>)</strong> ו־<code class="font-mono text-xs">4.39</code> חילוצים ל־90.</li>
       <li><strong>הגשר המרחבי ללויד סמית' (<code class="font-mono text-xs">497</code> נגיעות העונה):</strong> <code class="font-mono text-xs">37.4%</code> מהנגיעות שלה הן במרכז המגרש (כולל <code class="font-mono text-xs">10.7%</code> ישירות ב־<code class="font-mono text-xs">Zone 14</code> על סף הרחבה) ו־<strong><code class="font-mono text-xs">44.3%</code> נוטות לאגף שמאל</strong>, בדיוק לאזור שבו היא בונה את המשולשים עם החיתוכים פנימה של לויד סמית'.</li>
@@ -529,7 +529,7 @@ alt_url: /en/spotlights/crystal-palace-lloyd-smith-blanchard/
   <section class="space-y-4 text-[15px] sm:text-base leading-relaxed text-neutral-800 dark:text-neutral-200 mb-10 rounded-xl bg-sky-50/60 dark:bg-[#0e1a24]/70 border border-sky-500/30 p-5 sm:p-6">
     <h2 class="text-lg sm:text-xl font-bold text-neutral-900 dark:text-white">השורה התחתונה</h2>
     <p>
-      קריסטל פאלאס לא תהפוך פתאום לקבוצת צמרת העונה. ההגנה שלה כנראה תמשיך לעשות לנו התקפי לב, הקישור האחורי יישאר "מה", וג'ו פוטר תמשיך לאלתר בין קו 5 לקו 4 כדי לגרד נקודות ולשרוד בליגה הזאת.
+      קריסטל פאלאס לא תהפוך פתאום לקבוצת צמרת העונה. ההגנה שלה כנראה תמשיך לעשות לנו דפיקות לב, הקישור האחורי יישאר "מה", וג'ו פוטר תמשיך לאלתר בין קו 5 לקו 4 כדי לגרד נקודות ולשרוד בליגה הזאת.
     </p>
     <p>
       ובכל זאת, כשאני מדליק משחק של פאלאס בצהרי יום ראשון, אני לא מדליק אותו בשביל לראות שלמות טקטית. אני מדליק אותו כי באותו אגף שמאלי משחקות יחד ילדה ששילמה 5 פאונד בשבת בפקהאם והפכה את הטרגדיה הכי כואבת בעולם לנעל זהב, ואוהדת אברטון עם חולצה של מיקל ארטטה שסירבה לנטוש את המועדון שלה כשירד ליגה ומבקיעה שערים מהאוויר שנראים כמו ציור.
