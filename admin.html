@@ -370,8 +370,11 @@ lang: he
           <button type="button" data-spotlight="palace" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-sky-500/20">
             #8 קריסטל פאלאס · לויד סמית' ובלנשארד 🦅
           </button>
+          <button type="button" data-spotlight="keating" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-rose-500/20">
+            #9 ליברפול · קיארה קיטינג 🧤
+          </button>
           <span class="px-2.5 py-1.5 text-[11px] font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800/80 text-neutral-500 dark:text-neutral-400">
-            +6 קבוצות בהכנה
+            +5 קבוצות בהכנה
           </span>
         </div>
       </div>
@@ -1242,6 +1245,30 @@ lang: he
           </div>
         </div>
       </div> <!-- /spotlight-view-palace -->
+
+      <!-- SPOTLIGHT #9: LIVERPOOL · KHIARA KEATING -->
+      <div id="spotlight-view-keating" class="hidden space-y-5">
+        <div class="bg-white dark:bg-[#121215] border border-rose-500/40 rounded-xl overflow-hidden shadow-sm max-w-4xl mx-auto">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">🧤 טור #09: ליברפול, קיארה קיטינג ושאלת השוערת הבאה של אנגליה</h3>
+              <p class="text-[11px] text-neutral-500">טיוטה מלאה בקול הכתיבה שלך + 3 גרפים אינטראקטיביים (קריירה מול מתחרות, רכבת ההרים MW1 עד MW13, ומפת הגנה מול שוערת לכל 14 קבוצות ה־WSL)</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="keating-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="keating-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-rose-600 hover:bg-rose-500 text-white">✏️ ערוך טקסט</button>
+              <button id="keating-full-reset" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800" title="איפוס לטיוטה מהשרת">↺ איפוס</button>
+              <button id="keating-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="keating-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="keating-full-preview" dir="rtl" class="p-6 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-4"></div>
+          <div id="keating-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="keating-full-textarea" rows="30" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-rose-500"></textarea>
+          </div>
+        </div>
+      </div> <!-- /spotlight-view-keating -->
     </div>
 
 
@@ -2471,6 +2498,7 @@ lang: he
     document.getElementById("spotlight-view-toone")?.classList.toggle("hidden", name !== "toone");
     document.getElementById("spotlight-view-westham")?.classList.toggle("hidden", name !== "westham");
     document.getElementById("spotlight-view-palace")?.classList.toggle("hidden", name !== "palace");
+    document.getElementById("spotlight-view-keating")?.classList.toggle("hidden", name !== "keating");
     if (name === "hurtre") renderHurtreSpotlight();
     if (name === "goodwin") renderGoodwinSpotlight();
     if (name === "williamson") renderWilliamsonSpotlight();
@@ -2478,6 +2506,7 @@ lang: he
     if (name === "toone") renderTooneSpotlight();
     if (name === "westham") renderWesthamSpotlight();
     if (name === "palace") renderPalaceSpotlight();
+    if (name === "keating") renderKeatingSpotlight();
   }
 
   document.querySelectorAll(".spotlight-switch-btn").forEach(btn => {
@@ -4767,6 +4796,375 @@ lang: he
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "crystal_palace_dual_draft.md";
+    a.click();
+  });
+
+  // =========================================================================
+  // SPOTLIGHT #9: LIVERPOOL · KHIARA KEATING
+  // =========================================================================
+  const KEATING_SPOTLIGHT = {{ site.data.liverpool_keating_analysis | jsonify }};
+  const KEATING_DRAFT_KEY = "wsl_admin_keating_draft_v1";
+  let keatingDraftEditing = false;
+
+  function buildKeatingProfileChartHtml() {
+    const peers = KEATING_SPOTLIGHT?.peers || [];
+    const career = KEATING_SPOTLIGHT?.career || [];
+
+    const barRow = (label, unit, getter, maxVal, invertColor = false) => {
+      return `
+        <div class="space-y-1.5">
+          <div class="text-[11px] font-bold text-neutral-300 flex items-center justify-between">
+            <span>${label}</span>
+            <span class="text-[10px] font-mono text-neutral-400">${unit}</span>
+          </div>
+          <div class="space-y-1">
+            ${peers.map(p => {
+              const v = getter(p);
+              const pct = Math.min(100, Math.max(4, (v / maxVal) * 100));
+              const isK = p.accent === "keating";
+              const barColor = isK
+                ? (invertColor ? "bg-rose-500" : "bg-amber-400")
+                : (p.accent === "chelsea" ? "bg-sky-400/80" : (p.accent === "city" ? "bg-cyan-400/80" : "bg-neutral-500/70"));
+              return `
+                <div class="grid grid-cols-12 items-center gap-2 text-[11px]">
+                  <div class="col-span-4 truncate ${isK ? "font-bold text-white" : "text-neutral-300"}">${p.name}</div>
+                  <div class="col-span-6 h-2.5 rounded-full bg-white/10 overflow-hidden" dir="ltr">
+                    <div class="h-full rounded-full ${barColor}" style="width:${pct.toFixed(1)}%"></div>
+                  </div>
+                  <div class="col-span-2 text-left font-mono ${isK ? "font-bold text-amber-300" : "text-neutral-300"}">${v}${unit === "%" ? "%" : ""}</div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    };
+
+    return `
+      <div class="my-6 rounded-2xl border border-rose-500/35 bg-neutral-950 text-neutral-100 p-5 sm:p-6 space-y-5 shadow-lg" dir="rtl">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-[0.18em] text-rose-300 font-bold">
+              CAREER &amp; PEER PROFILE · המסלול בקריירה מול המתחרות
+            </div>
+            <h4 class="text-base font-bold text-white mt-0.5">
+              הצניחה בסיטי, ה־19 יציאות לגובה, והפער ברגל מול המפטון וימאשיטה
+            </h4>
+          </div>
+          <span class="text-[11px] font-mono text-rose-300">WSL 2023/24 עד 2026/27</span>
+        </div>
+
+        <!-- Career Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          ${career.map(c => {
+            const isCrash = c.season === "2024/25";
+            const isNow = c.season === "2026/27";
+            const border = isCrash ? "border-rose-500/50 bg-rose-950/30" : (isNow ? "border-amber-400/50 bg-amber-950/20" : "border-white/10 bg-white/5");
+            return `
+              <div class="rounded-xl border ${border} p-3 text-center">
+                <div class="text-[11px] font-mono text-neutral-400">${c.season} · ${c.team}</div>
+                <div class="text-xl font-black font-mono mt-1 ${isCrash ? "text-rose-400" : (isNow ? "text-amber-300" : "text-emerald-300")}">
+                  ${c.save_pct !== null ? c.save_pct + "%" : c.apps + " הופ'"}
+                </div>
+                <div class="text-[10px] text-neutral-300 mt-0.5">${c.save_pct !== null ? "אחוז הצלה · " + c.ga90 + " ספיגות/90" : "4 ספיגות · שער נקי 1"}</div>
+                <div class="text-[10px] font-semibold mt-1 ${isCrash ? "text-rose-300" : "text-sky-300"}">${c.tag}</div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+
+        <!-- 4 Peer Comparison Bars -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+          <div class="rounded-xl bg-white/5 border border-white/10 p-3.5 space-y-4">
+            ${barRow("טעויות ישירות שהובילו לשער (נמוך = טוב)", "טעויות", p => p.err, 3, true)}
+            ${barRow("דיוק מסירה (2026/27)", "%", p => p.pass, 100, false)}
+          </div>
+          <div class="rounded-xl bg-white/5 border border-white/10 p-3.5 space-y-4">
+            ${barRow("יציאות לכדורי גובה (High Claims)", "יציאות", p => p.hicl, 22, false)}
+            ${barRow("% נגיעות מחוץ לרחבה (>16.5 מ')", "%", p => p.out_box, 42, false)}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function buildKeatingRollercoasterChartHtml() {
+    const log = KEATING_SPOTLIGHT?.match_log || [];
+    const W = 680, H = 250, padL = 44, padR = 24, padT = 26, padB = 46;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+    const stepX = plotW / Math.max(1, log.length);
+
+    // Map GP from [-2.4, +1.8] to Y
+    const gpMin = -2.4, gpMax = 1.8;
+    const yGp = v => padT + ((gpMax - v) / (gpMax - gpMin)) * plotH;
+    const yZero = yGp(0);
+
+    // Map Rating [4.5, 9.5] to Y
+    const yRtg = r => padT + ((9.5 - r) / (9.5 - 4.5)) * plotH;
+
+    const bars = log.map((m, i) => {
+      const cx = padL + i * stepX + stepX * 0.5;
+      const bw = Math.min(24, stepX * 0.48);
+      const yVal = yGp(m.gp);
+      const top = Math.min(yVal, yZero);
+      const h = Math.max(2, Math.abs(yVal - yZero));
+      const fill = m.mw === 11 ? "#34d399" : (m.gp >= 0 ? "rgba(16,185,129,0.65)" : "rgba(244,63,94,0.8)");
+      return `
+        <g>
+          <rect x="${(cx - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="${fill}">
+            <title>מחזור ${m.mw} מול ${m.opp} (${m.score}) | GP: ${m.gp > 0 ? "+" : ""}${m.gp} | ציון: ${m.rtg} | דיוק מסירה: ${m.pass_pct}%</title>
+          </rect>
+          <text x="${cx.toFixed(1)}" y="${H - 22}" text-anchor="middle" fill="#a3a3a3" font-size="9.5" font-family="monospace">MW${m.mw}</text>
+          <text x="${cx.toFixed(1)}" y="${H - 9}" text-anchor="middle" fill="#737373" font-size="8.5">${m.opp.slice(0, 7)}</text>
+        </g>
+      `;
+    }).join("");
+
+    const pts = log.map((m, i) => {
+      const cx = padL + i * stepX + stepX * 0.5;
+      return `${cx.toFixed(1)},${yRtg(m.rtg).toFixed(1)}`;
+    }).join(" ");
+
+    const dots = log.map((m, i) => {
+      const cx = padL + i * stepX + stepX * 0.5;
+      const cy = yRtg(m.rtg);
+      const isPeak = m.mw === 11;
+      const isTrough = m.mw === 8;
+      const col = isPeak ? "#fbbf24" : (isTrough ? "#fb7185" : "#38bdf8");
+      const lbl = isPeak ? `<text x="${cx.toFixed(1)}" y="${(cy - 9).toFixed(1)}" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="bold">9.00 צ'לסי</text>`
+        : (isTrough ? `<text x="${cx.toFixed(1)}" y="${(cy + 14).toFixed(1)}" text-anchor="middle" fill="#fb7185" font-size="10" font-weight="bold">4.93 ווסטהאם</text>` : "");
+      return `
+        <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${isPeak || isTrough ? 5 : 3.5}" fill="${col}" stroke="#09090b" stroke-width="1.5">
+          <title>מחזור ${m.mw} מול ${m.opp} (${m.score}) | ציון: ${m.rtg} | GP: ${m.gp > 0 ? "+" : ""}${m.gp}</title>
+        </circle>
+        ${lbl}
+      `;
+    }).join("");
+
+    return `
+      <div class="my-6 rounded-2xl border border-amber-500/35 bg-neutral-950 text-neutral-100 p-5 sm:p-6 space-y-4 shadow-lg" dir="rtl">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-[0.18em] text-amber-300 font-bold">
+              THE ROLLERCOASTER · גרף התנודתיות MW1 עד MW13
+            </div>
+            <h4 class="text-base font-bold text-white mt-0.5">
+              עמודות: שערים שנמנעו למשחק (Goals Prevented) · קו: ציון משחק
+            </h4>
+          </div>
+          <span class="text-[11px] font-mono text-amber-300">רחף מעל כל מחזור לפירוט</span>
+        </div>
+
+        <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto rounded-xl bg-[#0b0d12] border border-white/10" dir="ltr">
+          <line x1="${padL}" y1="${yZero.toFixed(1)}" x2="${W - padR}" y2="${yZero.toFixed(1)}" stroke="#52525b" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <text x="${padL - 6}" y="${(yZero + 3).toFixed(1)}" text-anchor="end" fill="#71717a" font-size="9" font-family="monospace">0.0</text>
+          <text x="${padL - 6}" y="${(yGp(1.5) + 3).toFixed(1)}" text-anchor="end" fill="#34d399" font-size="9" font-family="monospace">+1.5</text>
+          <text x="${padL - 6}" y="${(yGp(-2.0) + 3).toFixed(1)}" text-anchor="end" fill="#fb7185" font-size="9" font-family="monospace">-2.0</text>
+          ${bars}
+          <polyline fill="none" stroke="#38bdf8" stroke-width="2.2" points="${pts}"/>
+          ${dots}
+        </svg>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+          <div class="rounded-xl bg-white/5 border border-white/10 p-2.5">
+            <div class="text-lg font-black font-mono text-emerald-400">+2.14</div>
+            <div class="text-[11px] text-neutral-300">שערים שנמנעו (#4 בליגה)</div>
+          </div>
+          <div class="rounded-xl bg-amber-950/30 border border-amber-500/35 p-2.5">
+            <div class="text-lg font-black font-mono text-amber-300">+0.75</div>
+            <div class="text-[11px] text-neutral-300">בלי ה־0:0 מול צ'לסי (12 מש')</div>
+          </div>
+          <div class="rounded-xl bg-rose-950/30 border border-rose-500/35 p-2.5">
+            <div class="text-lg font-black font-mono text-rose-400">3 טעויות</div>
+            <div class="text-[11px] text-neutral-300">ישירות לשער (#1 הכי גרוע)</div>
+          </div>
+          <div class="rounded-xl bg-white/5 border border-white/10 p-2.5">
+            <div class="text-lg font-black font-mono text-sky-300">34.9%</div>
+            <div class="text-[11px] text-neutral-300">דיוק מסירה מול צ'לסי (15/43)</div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function buildKeatingQuadrantChartHtml() {
+    const teams = KEATING_SPOTLIGHT?.team_quadrant || [];
+    const W = 680, H = 340, padL = 54, padR = 28, padT = 28, padB = 46;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    // X: xga_pg from 0.55 (left, strong defense) to 2.75 (right, weak defense)
+    const xMin = 0.55, xMax = 2.75;
+    // Y: gp from -4.2 (bottom) to +6.6 (top)
+    const yMin = -4.2, yMax = 6.6;
+
+    const sx = v => padL + ((v - xMin) / (xMax - xMin)) * plotW;
+    const sy = v => padT + ((yMax - v) / (yMax - yMin)) * plotH;
+
+    const xMid = sx(1.50);
+    const yMid = sy(0.0);
+
+    const nodes = teams.map(t => {
+      const cx = sx(t.xga_pg);
+      const cy = sy(t.gp);
+      const isK = t.highlight === "keating";
+      const isCity = t.highlight === "city";
+      const isLcl = t.highlight === "lcl";
+      const isPeer = t.highlight === "peer";
+      const r = isK ? 8.5 : (isPeer || isCity || isLcl ? 6.5 : 4.8);
+      const fill = isK ? "#f43f5e" : (isCity ? "#22d3ee" : (isLcl ? "#f59e0b" : (isPeer ? "#34d399" : "#94a3b8")));
+      const dy = isK ? -12 : (t.team === "מנ' סיטי" ? -11 : (t.team === "לס\"ל" ? 15 : -10));
+      return `
+        <g>
+          ${isK ? `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="15" fill="rgba(244,63,94,0.22)" stroke="#fb7185" stroke-width="1" stroke-dasharray="3 2"/>` : ""}
+          <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r}" fill="${fill}" stroke="#09090b" stroke-width="1.6">
+            <title>${t.team} (${t.gk}) | xGA למשחק: ${t.xga_pg} | Goals Prevented: ${t.gp > 0 ? "+" : ""}${t.gp} | בעיטות ממתפרצות: ${t.fb}</title>
+          </circle>
+          <text x="${cx.toFixed(1)}" y="${(cy + dy).toFixed(1)}" text-anchor="middle"
+            fill="${isK ? "#fda4af" : (isPeer || isCity || isLcl ? "#f8fafc" : "#a1a1aa")}"
+            font-size="${isK ? 11 : 9.5}" font-weight="${isK ? "bold" : "normal"}">
+            ${t.team}${isK ? " (קיטינג)" : (isCity ? " (ימאשיטה)" : (isLcl ? " (לטה)" : ""))}
+          </text>
+        </g>
+      `;
+    }).join("");
+
+    return `
+      <div class="my-6 rounded-2xl border border-emerald-500/35 bg-neutral-950 text-neutral-100 p-5 sm:p-6 space-y-4 shadow-lg" dir="rtl">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-[0.18em] text-emerald-300 font-bold">
+              DEFENSE VS GOALKEEPER · הפרדת אחריות לכל 14 קבוצות ה־WSL
+            </div>
+            <h4 class="text-base font-bold text-white mt-0.5">
+              ציר אופקי: כמה הקבוצה מפקירה את השער (xGA למשחק) · ציר אנכי: כמה השוערת מצילה (Goals Prevented)
+            </h4>
+          </div>
+          <span class="text-[11px] font-mono text-emerald-300">2026/27 · MW1 עד MW13</span>
+        </div>
+
+        <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto rounded-xl bg-[#0b0f13] border border-white/10" dir="ltr">
+          <!-- Quadrant backgrounds -->
+          <rect x="${padL}" y="${padT}" width="${(xMid - padL).toFixed(1)}" height="${(yMid - padT).toFixed(1)}" fill="rgba(16,185,129,0.06)"/>
+          <rect x="${xMid.toFixed(1)}" y="${padT}" width="${(W - padR - xMid).toFixed(1)}" height="${(yMid - padT).toFixed(1)}" fill="rgba(251,191,36,0.06)"/>
+          <rect x="${padL}" y="${yMid.toFixed(1)}" width="${(xMid - padL).toFixed(1)}" height="${(H - padB - yMid).toFixed(1)}" fill="rgba(56,189,248,0.05)"/>
+          <rect x="${xMid.toFixed(1)}" y="${yMid.toFixed(1)}" width="${(W - padR - xMid).toFixed(1)}" height="${(H - padB - yMid).toFixed(1)}" fill="rgba(244,63,94,0.07)"/>
+
+          <!-- Axes -->
+          <line x1="${xMid.toFixed(1)}" y1="${padT}" x2="${xMid.toFixed(1)}" y2="${H - padB}" stroke="#52525b" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <line x1="${padL}" y1="${yMid.toFixed(1)}" x2="${W - padR}" y2="${yMid.toFixed(1)}" stroke="#52525b" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+          <!-- Quadrant Titles -->
+          <text x="${padL + 8}" y="${padT + 16}" fill="#34d399" font-size="10" font-weight="bold">הגנה חזקה + שוערת מצילה</text>
+          <text x="${W - padR - 8}" y="${padT + 16}" text-anchor="end" fill="#fbbf24" font-size="10" font-weight="bold">הגנה מופקרת + שוערת מצילה (כאן ליברפול!)</text>
+          <text x="${padL + 8}" y="${H - padB - 8}" fill="#7dd3fc" font-size="10">הגנה חזקה + שוערת מתחת למצופה</text>
+          <text x="${W - padR - 8}" y="${H - padB - 8}" text-anchor="end" fill="#fda4af" font-size="10">הגנה מופקרת + שוערת מתחת למצופה</text>
+
+          <!-- Axis Labels -->
+          <text x="${(padL + (W - padR)) / 2}" y="${H - 10}" text-anchor="middle" fill="#a1a1aa" font-size="10.5">← הגנה חזקה יותר (xGA למשחק) · הגנה חשופה יותר →</text>
+          <text x="16" y="${H / 2}" text-anchor="middle" fill="#a1a1aa" font-size="10.5" transform="rotate(-90 16 ${H / 2})">Goals Prevented (שערים שנמנעו)</text>
+
+          <!-- Ticks -->
+          ${[0.8, 1.2, 1.6, 2.0, 2.4].map(v => `<text x="${sx(v).toFixed(1)}" y="${H - padB + 14}" text-anchor="middle" fill="#71717a" font-size="9" font-family="monospace">${v.toFixed(1)}</text>`).join("")}
+          ${[-3, 0, 3, 6].map(v => `<text x="${padL - 8}" y="${(sy(v) + 3).toFixed(1)}" text-anchor="end" fill="#71717a" font-size="9" font-family="monospace">${v > 0 ? "+" + v : v}</text>`).join("")}
+
+          ${nodes}
+        </svg>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+          <div class="rounded-xl bg-rose-950/30 border border-rose-500/35 p-3">
+            <div class="font-bold text-rose-300">🚨 20 בעיטות ממתפרצות (#1 בליגה)</div>
+            <div class="text-neutral-300 mt-1">ההגנה של ליברפול היא הכי חשופה למעברים בכל ה־WSL (לעומת 3 בצ'לסי ו־5 בסיטי).</div>
+          </div>
+          <div class="rounded-xl bg-emerald-950/30 border border-emerald-500/35 p-3">
+            <div class="font-bold text-emerald-300">🛡️ רק 14 נגיחות (#2 הכי נמוך)</div>
+            <div class="text-neutral-300 mt-1">ליברפול כמעט לא חושפת את הגובה שלה (1.67 מ') באוויר: רק שער נגיחה אחד ו־22 נייחים.</div>
+          </div>
+          <div class="rounded-xl bg-amber-950/30 border border-amber-500/35 p-3">
+            <div class="font-bold text-amber-300">⚽ 3 שערים עצמיים של ההגנה</div>
+            <div class="text-neutral-300 mt-1">מתוך 19 ספיגות בטבלה, 3 הגיעו מרגלי שחקניות ליברפול (ספרס, סיטי, וילה).</div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function getKeatingDraftText() {
+    try {
+      const saved = localStorage.getItem(KEATING_DRAFT_KEY);
+      if (saved && saved.trim().length > 20) return saved;
+    } catch (_) {}
+    return KEATING_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderKeatingDraft() {
+    const text = getKeatingDraftText();
+    const ta = document.getElementById("keating-full-textarea");
+    if (ta && !keatingDraftEditing) ta.value = text;
+    const prev = document.getElementById("keating-full-preview");
+    if (prev) {
+      let html = renderMw12Markdown(text);
+      html = html
+        .replace(/<p[^>]*>\s*\[\[KEATING_PROFILE_CHART\]\]\s*<\/p>|\[\[KEATING_PROFILE_CHART\]\]/g, buildKeatingProfileChartHtml())
+        .replace(/<p[^>]*>\s*\[\[KEATING_ROLLERCOASTER_CHART\]\]\s*<\/p>|\[\[KEATING_ROLLERCOASTER_CHART\]\]/g, buildKeatingRollercoasterChartHtml())
+        .replace(/<p[^>]*>\s*\[\[KEATING_QUADRANT_CHART\]\]\s*<\/p>|\[\[KEATING_QUADRANT_CHART\]\]/g, buildKeatingQuadrantChartHtml());
+      prev.innerHTML = html;
+    }
+  }
+
+  function renderKeatingSpotlight() {
+    renderKeatingDraft();
+  }
+
+  document.getElementById("keating-full-toggle-edit")?.addEventListener("click", () => {
+    keatingDraftEditing = !keatingDraftEditing;
+    const btn = document.getElementById("keating-full-toggle-edit");
+    const prev = document.getElementById("keating-full-preview");
+    const wrap = document.getElementById("keating-full-editor-wrap");
+    if (keatingDraftEditing) {
+      const ta = document.getElementById("keating-full-textarea");
+      if (ta) ta.value = getKeatingDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      if (btn) btn.textContent = "👁️ תצוגה מקדימה";
+    } else {
+      prev?.classList.remove("hidden");
+      wrap?.classList.add("hidden");
+      if (btn) btn.textContent = "✏️ ערוך טקסט";
+      renderKeatingDraft();
+    }
+  });
+
+  document.getElementById("keating-full-reset")?.addEventListener("click", () => {
+    try { localStorage.removeItem(KEATING_DRAFT_KEY); } catch (_) {}
+    const ta = document.getElementById("keating-full-textarea");
+    if (ta) ta.value = KEATING_SPOTLIGHT?.full_column_draft || "";
+    renderKeatingDraft();
+  });
+
+  document.getElementById("keating-full-textarea")?.addEventListener("input", e => {
+    try { localStorage.setItem(KEATING_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("keating-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("keating-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getKeatingDraftText());
+    const btn = document.getElementById("keating-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("keating-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getKeatingDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "liverpool_keating_draft.md";
     a.click();
   });
 
