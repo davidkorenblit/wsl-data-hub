@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:52:00Z",
+  "updated_at": "2026-12-29T13:59:06Z",
   "window_hours": 72,
   "language": "en",
   "sources": [
@@ -13,6 +13,13 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "WORLD CUP",
+      "text": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:00:46Z"
+    },
     {
       "tag": "TRANSFERS",
       "text": "Women’s transfer window January 2027: all deals from world’s top six leagues",
@@ -40,13 +47,6 @@
       "url": "https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement",
       "source": "The Guardian",
       "published_at": "2026-12-26T23:20:56Z"
-    },
-    {
-      "tag": "SHEKICKS",
-      "text": "Germany coach Christian Wück calls 2026 nearly a perfect year",
-      "url": "https://shekicks.net/christian-wuck-germany-2026-nearly-perfect-year/",
-      "source": "SheKicks",
-      "published_at": "2026-12-25T20:15:00Z"
     }
   ]
 }

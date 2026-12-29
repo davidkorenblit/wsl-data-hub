@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:52:00Z",
+  "updated_at": "2026-12-29T13:59:06Z",
   "window_days": 14,
   "news_sources": [
     "BBC Sport",
@@ -40,6 +40,16 @@
     }
   ],
   "news": [
+    {
+      "tag": "WORLD CUP",
+      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase…",
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:00:46Z",
+      "date": "2026-12-29",
+      "relevance": "world_cup"
+    },
     {
       "tag": "WORLD CUP",
       "title": "Sam Kerr’s Chelsea backflip puts her back in global spotlight in time for a last hurrah | Sam Lewis",
@@ -109,16 +119,6 @@
       "published_at": "2026-12-21T11:23:09Z",
       "date": "2026-12-21",
       "relevance": "international"
-    },
-    {
-      "tag": "LIVERPOOL",
-      "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
-      "summary": "Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-20T20:05:15Z",
-      "date": "2026-12-20",
-      "relevance": "international"
     }
   ],
   "podcasts": [
@@ -145,17 +145,6 @@
       "relevance": "world_cup"
     },
     {
-      "tag": "WORLD CUP",
-      "title": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
-      "summary": "Faye Carruthers is joined by Suzy Wrack, Tom Garry and Marva Kreel to dissect the 2027 World Cup draw, review the return of the WSL and discuss the magic of the Women’s FA Cup",
-      "url": "https://www.theguardian.com/football/series/theguardianswomensfootballweekly",
-      "source": "The Guardian Women's Football Weekly",
-      "duration": "44 min",
-      "published_at": "2026-12-15T12:18:47Z",
-      "date": "2026-12-15",
-      "relevance": "world_cup"
-    },
-    {
       "tag": "INTL",
       "title": "USWNT 2027 January camp roster: Why Andi Sullivan is back & a first call-up for Ally Lemos",
       "summary": "On Thursday, Emma Hayes announced her 26-player USWNT roster for the upcoming January 2027 training camp in Southern California. So, who made the cut and what will be at stake during this…",
@@ -165,6 +154,17 @@
       "published_at": "2026-12-18T10:35:55Z",
       "date": "2026-12-18",
       "relevance": "international"
+    },
+    {
+      "tag": "FULL TIME",
+      "title": "Best women’s soccer moments of 2026",
+      "summary": "On a very special year-in-review episode of the Full Time podcast, hosts Jillian Sakovits, Tamerra Griffin and Meg Linehan break down the best women’s soccer moments of 2026. From the NWSL…",
+      "url": "https://shows.acast.com/full-time-a-show-about-womens-soccer/episodes/best-womens-soccer-moments-of-2026",
+      "source": "Full Time (The Athletic)",
+      "duration": "53 min",
+      "published_at": "2026-12-28T10:45:00Z",
+      "date": "2026-12-28",
+      "relevance": "general"
     }
   ]
 }
