@@ -373,8 +373,11 @@ lang: he
           <button type="button" data-spotlight="keating" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-rose-500/20">
             #9 ליברפול · קיארה קיטינג 🧤
           </button>
+          <button type="button" data-spotlight="wamser" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-cyan-500/20">
+            #10 מנ' סיטי · קרלוטה ואמסר ⚖️
+          </button>
           <span class="px-2.5 py-1.5 text-[11px] font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800/80 text-neutral-500 dark:text-neutral-400">
-            +5 קבוצות בהכנה
+            +4 קבוצות בהכנה
           </span>
         </div>
       </div>
@@ -1269,6 +1272,30 @@ lang: he
           </div>
         </div>
       </div> <!-- /spotlight-view-keating -->
+
+      <!-- SPOTLIGHT #10: MANCHESTER CITY · CARLOTTA WAMSER (HUMAN VS AI FACT CHECK) -->
+      <div id="spotlight-view-wamser" class="hidden space-y-5">
+        <div class="bg-white dark:bg-[#121215] border border-cyan-500/40 rounded-xl overflow-hidden shadow-sm max-w-4xl mx-auto">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">⚖️ טור #10: מנצ'סטר סיטי · קרלוטה ואמסר (האוהד מהיציע מול ה־Fact Check של הסוכן)</h3>
+              <p class="text-[11px] text-neutral-500">חלק א': הטקסט הגולמי שלך · חלק ב': דוח ה־Fact Check האובייקטיבי של הסוכן (טקסט נקי בלי ויז'ואלים ובלי הכרעה סופית)</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="wamser-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="wamser-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-cyan-600 hover:bg-cyan-500 text-white">✏️ ערוך טקסט</button>
+              <button id="wamser-full-reset" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800" title="איפוס לטיוטה מהשרת">↺ איפוס</button>
+              <button id="wamser-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="wamser-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="wamser-full-preview" dir="rtl" class="p-6 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-4"></div>
+          <div id="wamser-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="wamser-full-textarea" rows="32" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+          </div>
+        </div>
+      </div> <!-- /spotlight-view-wamser -->
     </div>
 
 
@@ -2499,6 +2526,7 @@ lang: he
     document.getElementById("spotlight-view-westham")?.classList.toggle("hidden", name !== "westham");
     document.getElementById("spotlight-view-palace")?.classList.toggle("hidden", name !== "palace");
     document.getElementById("spotlight-view-keating")?.classList.toggle("hidden", name !== "keating");
+    document.getElementById("spotlight-view-wamser")?.classList.toggle("hidden", name !== "wamser");
     if (name === "hurtre") renderHurtreSpotlight();
     if (name === "goodwin") renderGoodwinSpotlight();
     if (name === "williamson") renderWilliamsonSpotlight();
@@ -2507,6 +2535,7 @@ lang: he
     if (name === "westham") renderWesthamSpotlight();
     if (name === "palace") renderPalaceSpotlight();
     if (name === "keating") renderKeatingSpotlight();
+    if (name === "wamser") renderWamserSpotlight();
   }
 
   document.querySelectorAll(".spotlight-switch-btn").forEach(btn => {
@@ -5309,6 +5338,84 @@ lang: he
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "liverpool_keating_draft.md";
+    a.click();
+  });
+
+  // =========================================================================
+  // SPOTLIGHT #10: MANCHESTER CITY · CARLOTTA WAMSER (HUMAN VS AI FACT CHECK)
+  // =========================================================================
+  const WAMSER_SPOTLIGHT = {{ site.data.mancity_wamser_analysis | jsonify }};
+  const WAMSER_DRAFT_KEY = "wsl_admin_wamser_draft_v1";
+  let wamserDraftEditing = false;
+
+  function getWamserDraftText() {
+    try {
+      const saved = localStorage.getItem(WAMSER_DRAFT_KEY);
+      if (saved && saved.trim().length > 20) return saved;
+    } catch (_) {}
+    return WAMSER_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderWamserDraft() {
+    const text = getWamserDraftText();
+    const ta = document.getElementById("wamser-full-textarea");
+    if (ta && !wamserDraftEditing) ta.value = text;
+    const prev = document.getElementById("wamser-full-preview");
+    if (prev) prev.innerHTML = renderMw12Markdown(text);
+  }
+
+  function renderWamserSpotlight() {
+    renderWamserDraft();
+  }
+
+  document.getElementById("wamser-full-toggle-edit")?.addEventListener("click", () => {
+    wamserDraftEditing = !wamserDraftEditing;
+    const btn = document.getElementById("wamser-full-toggle-edit");
+    const prev = document.getElementById("wamser-full-preview");
+    const wrap = document.getElementById("wamser-full-editor-wrap");
+    if (wamserDraftEditing) {
+      const ta = document.getElementById("wamser-full-textarea");
+      if (ta) ta.value = getWamserDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      if (btn) btn.textContent = "👁️ תצוגה מקדימה";
+    } else {
+      prev?.classList.remove("hidden");
+      wrap?.classList.add("hidden");
+      if (btn) btn.textContent = "✏️ ערוך טקסט";
+      renderWamserDraft();
+    }
+  });
+
+  document.getElementById("wamser-full-reset")?.addEventListener("click", () => {
+    try { localStorage.removeItem(WAMSER_DRAFT_KEY); } catch (_) {}
+    const ta = document.getElementById("wamser-full-textarea");
+    if (ta) ta.value = WAMSER_SPOTLIGHT?.full_column_draft || "";
+    renderWamserDraft();
+  });
+
+  document.getElementById("wamser-full-textarea")?.addEventListener("input", e => {
+    try { localStorage.setItem(WAMSER_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("wamser-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("wamser-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getWamserDraftText());
+    const btn = document.getElementById("wamser-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("wamser-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getWamserDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "mancity_wamser_draft.md";
     a.click();
   });
 

@@ -1,0 +1,32 @@
+{
+  "player": {
+    "player_id": 1195319,
+    "name": "Carlotta Wamser",
+    "team": "Manchester City Women",
+    "age": 23,
+    "shirt": 37,
+    "preferred_foot": "Right",
+    "country": "Germany",
+    "transfer_date": "2026-08-31",
+    "from_club": "Bayer Leverkusen",
+    "background": "Converted from winger/attacker to full-back at Eintracht Frankfurt & Germany Euro 2025 (semi-finalists); joined Man City on a record Frauen-Bundesliga outbound fee."
+  },
+  "fact_check_summary": {
+    "side_claim": {
+      "verdict": "FALSE / REVERSED",
+      "evidence": "Wamser started 8/10 WSL starts at LEFT BACK (pos 38) with 68.2% of touches on the left flank (avg_x 49.75m), despite being right-footed. Casparij started 6/6 at RIGHT BACK (pos 32, 82.4% right flank, avg_x 58.95m) and NEVER played left-back."
+    },
+    "casparij_claim": {
+      "verdict": "HALF TRUE",
+      "evidence": "Casparij (576m) is far more dangerous crossing/attacking (2.34 crosses/90 vs 0.30; 6 big chances vs 3; 0.35 xG+xA/90 vs 0.25), BUT collapsed defensively in 26/27: 35.3% duels won (vs Wamser 52.9%), dribbled past 1.41/90 (vs 0.60), fouls 2.19/90 (vs 0.90), defensive actions 3.75/90 (vs 6.27)."
+    },
+    "brainless_runner_claim": {
+      "verdict": "FALSE (WITH ASTERISK)",
+      "evidence": "Wamser ranks #1 of 37 WSL wide defenders in pass accuracy (90.6% as wide def, 90.4% overall — including 29/29 vs Arsenal and 64/66 vs Villa), #3 in FotMob rating (7.61), #6 in chances created/90 (1.70), and only 0.50 dispossessions/90. Asterisk: low dribble success (40.0%) and almost zero crosses (3 total) because she cuts inside on her right foot."
+    },
+    "output_and_penalty_claim": {
+      "verdict": "UNDERSTATED OUTPUT, TRUE ON PENALTY",
+      "evidence": "Scored in BACK-TO-BACK matches (MW12 Palace 8.28 & MW13 Everton 1G 1A 4KP 8.61) and already has 2G + 3A + 17 chances created in WSL alone (904 mins). Confirmed 1 penalty conceded."
+    }
+  }
+}
