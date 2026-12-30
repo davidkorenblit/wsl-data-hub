@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:59:06Z",
+  "updated_at": "2026-12-30T13:11:35Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -15,6 +15,61 @@
   },
   "items": [
     {
+      "tag": "ARSENAL",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Could Tottenham ruin Arsenal's Antonio Nusa chase through Oscar Gloukh? - alsaudinews.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmlhT01JdEI4VFZEbTA5YjRvaWJaTzRYYU03THJORG9zVFdHLW1ONGZMNW5KUjBIdEdVb1BzQjdQdkQyWWQ3N3M0cjl1U0tRdW5Da1djUGlvNG16UTdpdWFXR0Y5b3BvdUs3aC12elViTUl5WkxNcEpPOUFValRSMjk0ek40bUJKWWpwYllabENBRjJfVXM3UUN1THp0T0htczJRdmlaOHpMWWJJLVVZaTNWSQ?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-30T04:01:11Z",
+      "date": "2026-12-30"
+    },
+    {
+      "tag": "TRANSFERS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Michelle Cooper joins Seattle Reign in record $1.6M move - Azat TV",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lVjJzaTFSbkZPU3dFS0tRX3JWRHA4cDl5bExoMG1LV1hQT1l1ZXBlakxsMjBLTS1CWVN3MXR0d3ZJMVROenNtb0N5aGxyc3A2QXVUNnF5Mjl5VjJLM1VKNE03TnRYS3lTY0JZSWdYVlVlSFV3Q3pCV2V3?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-30T01:15:00Z",
+      "date": "2026-12-30"
+    },
+    {
+      "tag": "ENGLAND",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Elena Linari joins Portland Thorns through 2028 after short spell in England - alsaudinews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXkybHpCZktoUk56dXVNelJZN19wb3JrVFZHVS1YaXpxSXVuUUFnU3JLTUQ4VU9BM1RjVExPT3ZqbVdlLW5va014OUZIWDltNUZCSmJRNkJaWTd6cEZmVUEtcFhoQXgzVFFwOE1jY3BBRFNkX0FBUGwtMm05eXhOVzlNZVFhNFZ3QWl1REdmNE5TVkwxR2lybnNZV1puTWp5NUUzMDJRTVc2UU5WLVJIWnFfWkZORmpnTVNR?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-29T21:09:33Z",
+      "date": "2026-12-29"
+    },
+    {
+      "tag": "CHELSEA",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-29T15:18:12Z",
+      "date": "2026-12-29"
+    },
+    {
+      "tag": "TRANSFERS",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Wealdstone Star Linked With January Exit - Football Lowdown",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZU42dGQtb01wR0U5WkRYN1Jsc1VzWXJlcHpTWkc4T0FVXzhFYWJmckNsQXVGNFI5c0NpSDlqSEdmck1BTzRqeGR6TTFDRGFEQW9iX2hleDU1cjdzWDdCOURUM0w5SzNGWmNvdTYxS1hLeTFlLWF3eg?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-29T11:02:45Z",
+      "date": "2026-12-29"
+    },
+    {
       "tag": "LIVERPOOL",
       "status": "rumour",
       "status_he": "שמועה",
@@ -27,39 +82,6 @@
     },
     {
       "tag": "TRANSFERS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Portland Thorns Sign Defender Elise Evans - Portland Thorns",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54ZFBuNTBETHRnczl0dEdnSVZnVTZ3X1Bid0haWlRhdFRaUnRjQ0tZcEdRUHZYSmFVQUVDN0NLTlZ4T3JLZjNNcUtoUkotbGNnV25XQkhfUEUtM3dUb2o3bE41UUUzMlROSk1VaU5DWWxXMzc5dlN6aQ?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-29T08:15:00Z",
-      "date": "2026-12-29"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Bay FC Signs Two-Time Gainbridge Super League Goalkeeper of the Year Hope Hisey Through 2029 - Bay FC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05NHVrNHg5V19PMHM1SURCSEdLX3BXUVNEbmRjV0ZjODBLMm5FOFU2Ty1VdXV6VDJRV3A1eWVNazM1cFVQTTdhakFKSTFzS2hlaVRQbTh1Z0k3TWlSYWZmc3NGdko5cVdaMjg2UXU3MUttNWQz?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-28T22:01:41Z",
-      "date": "2026-12-28"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Reading Sanction Double Player Exit But Midfielder Signs Long-Term Deal - Football Lowdown",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOG5yd0F5NnZ4bjVhQ2Z1N01HTzdScmgzX3NMQUFtb1dmenNOa3FBQzIxbVh4SlRLTVMtZzBBc01PdEVVdHlwQkMxWU1ENmhyVFNpdXByOWhMLWRwVGlLbTJvNE1mVHRmTUlhN1otRGhzc2Jya2F0NXFYSDVMbDNYZExOV0lBZVh3cnFXblh2V2drOHZaOTJDeThxdkhjSzdBcmc?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-28T15:38:06Z",
-      "date": "2026-12-28"
-    },
-    {
-      "tag": "TRANSFERS",
       "status": "rumour",
       "status_he": "שמועה",
       "status_en": "RUMOUR",
@@ -68,28 +90,6 @@
       "source": "The Guardian",
       "published_at": "2026-12-28T10:00:16Z",
       "date": "2026-12-28"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Opinion: Why Yeovil Town Must Sign 23-Year-Old Permanently - Football Lowdown",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamhpcjZEOVBxMFZoeW1UU3ZvVXhmSUJiVjlRSnJhZ1VCQ0FsZTI3cmJRRFNJM28wbG9nODNfdElVcFJJZnhhYnB6dzgxMmMxSk5Ea2ZWNXJROXU5SGFiQUNITHZEZ2hSSjJaWU9LX0Zicnhsa2VEMXIxbEFGNDl4bXpNWWRQa3JPQzNjcXR4ZG11dw?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-28T09:00:16Z",
-      "date": "2026-12-28"
-    },
-    {
-      "tag": "CHELSEA",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-27T17:09:28Z",
-      "date": "2026-12-27"
     },
     {
       "tag": "CHELSEA",
