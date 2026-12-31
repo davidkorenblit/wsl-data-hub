@@ -2,8 +2,9 @@ name: Daily Women's Football News Banner
 
 on:
   schedule:
-    # Runs daily at 05:43 UTC (07:43 / 08:43 Israel Time — off-peak minute to reduce GitHub Actions queue delay)
+    # Runs twice daily at 05:43 UTC (07:43 IST) and 17:43 UTC (19:43 IST) for transfer window & daily news freshness
     - cron: '43 5 * * *'
+    - cron: '43 17 * * *'
   workflow_dispatch:
 
 permissions:

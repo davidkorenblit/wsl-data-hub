@@ -75,7 +75,7 @@ RSS_FEEDS: List[Dict[str, str]] = [
     {
         "source": "WSL Transfers Feed",
         "short_tag": "TRANSFERS",
-        "url": "https://news.google.com/rss/search?q=(%22WSL%22+OR+%22Women%27s+Super+League%22+OR+%22Chelsea+Women%22+OR+%22Tottenham+Women%22+OR+%22Arsenal+Women%22)+(sign+OR+signs+OR+signing+OR+transfer+OR+loan+OR+joins)+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+        "url": "https://news.google.com/rss/search?q=(%22WSL%22+OR+%22Women%27s+Super+League%22+OR+%22Chelsea+Women%22+OR+%22Tottenham+Women%22+OR+%22Arsenal+Women%22)+(sign+OR+signs+OR+signing+OR+transfer+OR+loan+OR+joins)+-%22Premier+League%22+-EFL+-%22League+One%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
         "transfers_only": "1",
     },
     {
@@ -102,7 +102,12 @@ TRANSFER_RUMOUR_RE = re.compile(
     flags=re.IGNORECASE,
 )
 TRANSFER_EXCLUDE_RE = re.compile(
-    r"\b(?:podcast|women'?s\s+football\s+weekly|highlights|all\s+the\s+goals|match\s+report|talking\s+points|power\s+rankings|schedule|camp\s+roster|sign\s+off|rhinos|rugby|warriors|st\s+helens|hull\s+kr|hull\s+fc)\b",
+    r"\b(?:podcast|women'?s\s+football\s+weekly|highlights|all\s+the\s+goals|match\s+report|talking\s+points|"
+    r"power\s+rankings|schedule|camp\s+roster|sign\s+off|rhinos|rugby|warriors|st\s+helens|hull\s+kr|hull\s+fc|"
+    r"premier\s+league|efl|league\s+one|league\s+two|derby\s+county|portsmouth|oxford\s+united|millwall|"
+    r"preston\s+north\s+end|blackburn\s+rovers|middlesbrough|sheffield\s+wednesday|plymouth\s+argyle|"
+    r"coventry\s+city|hull\s+city|cardiff\s+city|swansea\s+city|bristol\s+rovers|bolton\s+wanderers|"
+    r"barnsley|wigan\s+athletic|qpr|men'?s\s+team)\b",
     flags=re.IGNORECASE,
 )
 
