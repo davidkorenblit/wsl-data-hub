@@ -188,11 +188,11 @@ alt_url: /
       </div>
 
       <div class="flex items-center gap-2 self-start lg:self-end shrink-0">
-        <a href="{{ '/en/spotlights/carlotta-wamser/' | relative_url }}" class="px-3 py-1.5 rounded-lg bg-[#0f2922] dark:bg-[#ecd59f] text-white dark:text-[#0b1f1a] text-xs font-semibold hover:opacity-90 transition-opacity">
-          Read #10 · Man City / Carlotta Wamser →
+        <a href="{{ '/en/spotlights/lucia-kendall/' | relative_url }}" class="px-3 py-1.5 rounded-lg bg-[#0f2922] dark:bg-[#ecd59f] text-white dark:text-[#0b1f1a] text-xs font-semibold hover:opacity-90 transition-opacity">
+          Read #11 · Aston Villa / Lucia Kendall →
         </a>
         <div class="px-3 py-1.5 rounded-lg bg-white/75 dark:bg-black/25 border border-[#b48e42]/30 dark:border-[#d9b976]/25 text-xs font-mono text-[#7c5d1f] dark:text-[#ecd59f] tabular-nums">
-          <span class="text-[#0f2922] dark:text-white font-bold">9</span>
+          <span class="text-[#0f2922] dark:text-white font-bold">10</span>
           <span class="text-[#2d5a4b]/60 dark:text-emerald-200/60 mx-0.5">/</span>
           <span>14</span>
           <span class="text-[#284b40] dark:text-emerald-100/75 font-sans ml-1.5">Unveiled</span>
@@ -238,11 +238,15 @@ alt_url: /
         <span class="text-[10px] font-mono font-bold text-[#0f2922] dark:text-[#ecd59f] leading-none mb-1">09</span>
         <span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300 leading-none">LIV</span>
       </a>
-      <a href="{{ '/en/spotlights/carlotta-wamser/' | relative_url }}" class="year-end-slot-live rounded-md py-2 px-1 flex flex-col items-center justify-center text-center" title="#10 Man City · Carlotta Wamser (New!)">
+      <a href="{{ '/en/spotlights/carlotta-wamser/' | relative_url }}" class="year-end-slot-live rounded-md py-2 px-1 flex flex-col items-center justify-center text-center" title="#10 Man City · Carlotta Wamser (Live)">
         <span class="text-[10px] font-mono font-bold text-[#0f2922] dark:text-[#ecd59f] leading-none mb-1">10</span>
         <span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300 leading-none">MCI</span>
       </a>
-      {% for i in (11..14) %}
+      <a href="{{ '/en/spotlights/lucia-kendall/' | relative_url }}" class="year-end-slot-live rounded-md py-2 px-1 flex flex-col items-center justify-center text-center" title="#11 Aston Villa · Lucia Kendall (New!)">
+        <span class="text-[10px] font-mono font-bold text-[#0f2922] dark:text-[#ecd59f] leading-none mb-1">11</span>
+        <span class="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300 leading-none">AVL</span>
+      </a>
+      {% for i in (12..14) %}
       <div class="year-end-slot rounded-md py-2 px-1 flex flex-col items-center justify-center text-center select-none" title="Unveiling Soon #{{ i }}">
         <span class="text-[10px] font-mono text-[#8a6823] dark:text-[#d9b976]/70 leading-none mb-1">{% if i < 10 %}0{% endif %}{{ i }}</span>
         <span class="text-[11px] text-[#2d5a4b]/50 dark:text-emerald-100/45 leading-none">✦</span>
