@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:11:35Z",
+  "updated_at": "2026-12-31T13:29:38Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -15,81 +15,81 @@
   },
   "items": [
     {
-      "tag": "ARSENAL",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Could Tottenham ruin Arsenal's Antonio Nusa chase through Oscar Gloukh? - alsaudinews.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmlhT01JdEI4VFZEbTA5YjRvaWJaTzRYYU03THJORG9zVFdHLW1ONGZMNW5KUjBIdEdVb1BzQjdQdkQyWWQ3N3M0cjl1U0tRdW5Da1djUGlvNG16UTdpdWFXR0Y5b3BvdUs3aC12elViTUl5WkxNcEpPOUFValRSMjk0ek40bUJKWWpwYllabENBRjJfVXM3UUN1THp0T0htczJRdmlaOHpMWWJJLVVZaTNWSQ?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-30T04:01:11Z",
-      "date": "2026-12-30"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Michelle Cooper joins Seattle Reign in record $1.6M move - Azat TV",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lVjJzaTFSbkZPU3dFS0tRX3JWRHA4cDl5bExoMG1LV1hQT1l1ZXBlakxsMjBLTS1CWVN3MXR0d3ZJMVROenNtb0N5aGxyc3A2QXVUNnF5Mjl5VjJLM1VKNE03TnRYS3lTY0JZSWdYVlVlSFV3Q3pCV2V3?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-30T01:15:00Z",
-      "date": "2026-12-30"
-    },
-    {
-      "tag": "ENGLAND",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Elena Linari joins Portland Thorns through 2028 after short spell in England - alsaudinews.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXkybHpCZktoUk56dXVNelJZN19wb3JrVFZHVS1YaXpxSXVuUUFnU3JLTUQ4VU9BM1RjVExPT3ZqbVdlLW5va014OUZIWDltNUZCSmJRNkJaWTd6cEZmVUEtcFhoQXgzVFFwOE1jY3BBRFNkX0FBUGwtMm05eXhOVzlNZVFhNFZ3QWl1REdmNE5TVkwxR2lybnNZV1puTWp5NUUzMDJRTVc2UU5WLVJIWnFfWkZORmpnTVNR?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-29T21:09:33Z",
-      "date": "2026-12-29"
-    },
-    {
-      "tag": "CHELSEA",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-29T15:18:12Z",
-      "date": "2026-12-29"
-    },
-    {
       "tag": "TRANSFERS",
       "status": "rumour",
       "status_he": "שמועה",
       "status_en": "RUMOUR",
-      "text": "Wealdstone Star Linked With January Exit - Football Lowdown",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZU42dGQtb01wR0U5WkRYN1Jsc1VzWXJlcHpTWkc4T0FVXzhFYWJmckNsQXVGNFI5c0NpSDlqSEdmck1BTzRqeGR6TTFDRGFEQW9iX2hleDU1cjdzWDdCOURUM0w5SzNGWmNvdTYxS1hLeTFlLWF3eg?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-29T11:02:45Z",
-      "date": "2026-12-29"
-    },
-    {
-      "tag": "LIVERPOOL",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Wigan Athletic Learn Loan Target Update Amid Fresh Liverpool Striker Decision - Football Lowdown",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzVvNnRxNTVXb1EySWZubExyRUJSZ296aXBuQzl6ZzVTb3BXcVpoakx2OW1VV2k2cHhUdXhiWTdxN1luc09GdWM5U2J5YThDTnZmcUEyLUxGVjhVbG5lNngxVnlPSEpPM3hDb0kweHg0ZWVoTm9vZEktcVFRRjNHa01pYVJhYl9takdDX3JHSFNHa09veWFrOXdLVzJMeGdCcjY0aGhPZHBuUQ?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-29T11:00:53Z",
-      "date": "2026-12-29"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Women’s transfer window January 2027: all deals from world’s top six leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "text": "January transfer window 2027: what every Women’s Super League club wants",
+      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
       "source": "The Guardian",
-      "published_at": "2026-12-28T10:00:16Z",
-      "date": "2026-12-28"
+      "published_at": "2026-12-31T11:25:48Z",
+      "date": "2026-12-31"
+    },
+    {
+      "tag": "MAN UTD",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Manchester United forward Schüller joins Eintracht Frankfurt on loan - WSL Full-Time",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDdvbXdKRzA2aGZLc2t1akE5TjgxeTh5WTJ4MkVKMFZ2S3hlTVdyYUhIMWwtcEF4MEZnWk5vWHpJWTdESmJjM2diUTJjSldFa0RiOTdxamZGd0hlY0JjVmhLZ3RMSHA0RU1tYjhqdVFaYW5qTXJyd0QtREFmZ1gtcmticHk4UlJlSEJDSGZ2aXlCaWxZTHlLWTZpN1hCSE1aZE9ncVFILWI3a01U0gGyAUFVX3lxTE1LekI5Wl9XaG9qdmVNTFJOSV9RWjRuYlVrUk4yTXVDd19RUzVZTUNZUzR3SDdDSUlGWmFuUTczc2JWd3BselVBRXVLb3ZNQ1h6OHNpMWRLRzJZTUI3VTMtSVdyZUhpVlVVbGNNT1l4TWhVeUhSTmcwaTZvUURjVTJzR1M5QlZ3SnV3cndpU0dET0xrVEhmWXJnSkpLdmlONmVaUmc3cTRwM3daSG1kN1RxdWc?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-31T11:24:04Z",
+      "date": "2026-12-31"
+    },
+    {
+      "tag": "TRANSFERS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Derby County Join Portsmouth In Race For Belgian Defender - Football Lowdown",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZjhqZC1rRlpQVGI3QkZvZXZfZGo0aGhNcTFlQWRYT3A0N0t3OU45N2RiRTVXU3NRVDZOUG5ZNXpJZ0xtZDV4OFBKRkdKRDY2b0pzdU1lVTU5UFV3cEc1Q0JvenNmOHB2cGNsTHlFUWlXbmZZV2Q5S251OVVyWUtOd3BlY3daX0VvVElzakhCbw?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-31T10:00:54Z",
+      "date": "2026-12-31"
+    },
+    {
+      "tag": "GUARDIAN",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T09:24:54Z",
+      "date": "2026-12-31"
+    },
+    {
+      "tag": "TRANSFERS",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Oxford United Reject Repeated Premier League Bids For Winger - Football Lowdown",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmgyN2JNSlVzN3BlUWd0YVpaV2c5TElKVWVWaklZOXFSZGs2ZVd6ZzlIeWFCQ1U0TzE5TVI5R21nT3FqN1VzZUs5Y0dzLU1zcV9iRTg1b1NVQUphZ1FhOTR2NzdJY1htaWsxMFBhWUxNTjFtT0trLTRGcnVQRm5DZUsydFA5NEctTHNROFVjOFBrOUU?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-31T09:06:23Z",
+      "date": "2026-12-31"
+    },
+    {
+      "tag": "TRANSFERS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Chicago Stars FC sign wingers Ryan Connaughton, Nádia Gomes to new deals - On Tap Sports Net",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWlCX0ctWTBGOGN5R1JFRVViclFfQjk5bmxFVTNvVXlrQ29JSTg3blo3VTVYNTlrZ0kzNE94V2xOeGNUYktqUWlWd2NLamEwVjI2SVp6RExrV0hxcUdDR21jbmIxRzY5S0ljNERzRW5uYjFQZDFxMW5FNzRYNHJCTElRdm9rOHJHUE1CZFdydjU4bEFXVXE2c2FFMnJzNUREaEt5enZIWlhTNmlUMW4zbkZHMTRnT0E?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-30T17:01:28Z",
+      "date": "2026-12-30"
+    },
+    {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Michelle Cooper Joins Seattle Reign in Record $1.6M NWSL Transfer - BVM Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3J2V1FzWmRsNW5zaEQ1QnRnN1BPaDNZcE9tMDk1VFRILW5RZ2pDRE9uSVEwR1hVV1h3amYwNVlPX1J2RkFHR1NyTEVkSS1hcEZ4Mjd3SFplRXFWUHlhSXFTZ25ENk02WjBRazZweEh2SGllTHE1ZEt5cXZXVG9DNzVOYjVhOUo3X01kWGhKeGhjTmlTTVJNQ2NXUVk4YkU?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-30T14:30:31Z",
+      "date": "2026-12-30"
     },
     {
       "tag": "CHELSEA",

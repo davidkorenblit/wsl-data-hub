@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T13:11:35Z",
-  "window_hours": 72,
+  "updated_at": "2026-12-31T13:29:38Z",
+  "window_hours": 48,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -13,6 +13,27 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "TRANSFERS",
+      "text": "January transfer window 2027: what every Women’s Super League club wants",
+      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T11:25:48Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T09:24:54Z"
+    },
+    {
+      "tag": "GUARDIAN",
+      "text": "The best, worst and weirdest of American sports in 2026",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T09:00:45Z"
+    },
     {
       "tag": "NWSL",
       "text": "Michelle Cooper traded to Seattle Reign, marking largest intra-league transfer in NWSL history",
@@ -33,27 +54,6 @@
       "url": "https://shekicks.net/alexia-putellas-best-womens-player-globe-soccer-awards-2026/",
       "source": "SheKicks",
       "published_at": "2026-12-29T15:22:00Z"
-    },
-    {
-      "tag": "WORLD CUP",
-      "text": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
-      "source": "The Guardian",
-      "published_at": "2026-12-29T10:00:46Z"
-    },
-    {
-      "tag": "TRANSFERS",
-      "text": "Women’s transfer window January 2027: all deals from world’s top six leagues",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T10:00:16Z"
-    },
-    {
-      "tag": "MAN CITY",
-      "text": "Manchester City’s Mary Fowler announces engagement to Nathan Cleary",
-      "url": "https://shekicks.net/mary-fowler-engagement-nathan-cleary-manchester-city/",
-      "source": "SheKicks",
-      "published_at": "2026-12-27T15:26:00Z"
     }
   ]
 }
