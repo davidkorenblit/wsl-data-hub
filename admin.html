@@ -376,8 +376,11 @@ lang: he
           <button type="button" data-spotlight="wamser" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-cyan-500/20">
             #10 מנ' סיטי · קרלוטה ואמסר ⚖️
           </button>
+          <button type="button" data-spotlight="kendall" class="spotlight-switch-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-200 hover:bg-fuchsia-500/20">
+            #11 אסטון וילה · לוסיה קנדל 🦁
+          </button>
           <span class="px-2.5 py-1.5 text-[11px] font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800/80 text-neutral-500 dark:text-neutral-400">
-            +4 קבוצות בהכנה
+            +3 קבוצות בהכנה
           </span>
         </div>
       </div>
@@ -1296,6 +1299,30 @@ lang: he
           </div>
         </div>
       </div> <!-- /spotlight-view-wamser -->
+
+      <!-- SPOTLIGHT #11: ASTON VILLA · LUCIA KENDALL -->
+      <div id="spotlight-view-kendall" class="hidden space-y-5">
+        <div class="bg-white dark:bg-[#121215] border border-fuchsia-500/40 rounded-xl overflow-hidden shadow-sm max-w-4xl mx-auto">
+          <div class="px-4 py-3 border-b border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-neutral-900 dark:text-white">🦁 טור #11: אסטון וילה · לוסיה קנדל והמטוס לברזיל 2027</h3>
+              <p class="text-[11px] text-neutral-500">טיוטה מלאה עם הפתיחה שלך + טיימר חי לגביע העולם בברזיל + השוואת קשריות אנגליה וגרף שני החצאים שלה בוילה</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="kendall-full-saved" class="text-[11px] font-mono text-emerald-500 hidden">נשמר ✓</span>
+              <button id="kendall-full-toggle-edit" type="button" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-fuchsia-600 hover:bg-fuchsia-500 text-white">✏️ ערוך טקסט</button>
+              <button id="kendall-full-reset" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800" title="איפוס לטיוטה מהשרת">↺ איפוס</button>
+              <button id="kendall-full-copy" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">📋 העתק</button>
+              <button id="kendall-full-download" type="button" class="px-2.5 py-1 text-xs rounded-md border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800">💾 הורד .md</button>
+            </div>
+          </div>
+          <div id="kendall-full-preview" dir="rtl" class="p-6 text-sm leading-relaxed text-neutral-800 dark:text-neutral-200 space-y-4"></div>
+          <div id="kendall-full-editor-wrap" class="hidden p-4 bg-neutral-50 dark:bg-[#09090B]">
+            <textarea id="kendall-full-textarea" rows="32" dir="rtl"
+              class="w-full p-3 text-sm leading-relaxed rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-[#121215] text-neutral-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-fuchsia-500"></textarea>
+          </div>
+        </div>
+      </div> <!-- /spotlight-view-kendall -->
     </div>
 
 
@@ -2527,6 +2554,7 @@ lang: he
     document.getElementById("spotlight-view-palace")?.classList.toggle("hidden", name !== "palace");
     document.getElementById("spotlight-view-keating")?.classList.toggle("hidden", name !== "keating");
     document.getElementById("spotlight-view-wamser")?.classList.toggle("hidden", name !== "wamser");
+    document.getElementById("spotlight-view-kendall")?.classList.toggle("hidden", name !== "kendall");
     if (name === "hurtre") renderHurtreSpotlight();
     if (name === "goodwin") renderGoodwinSpotlight();
     if (name === "williamson") renderWilliamsonSpotlight();
@@ -2536,6 +2564,7 @@ lang: he
     if (name === "palace") renderPalaceSpotlight();
     if (name === "keating") renderKeatingSpotlight();
     if (name === "wamser") renderWamserSpotlight();
+    if (name === "kendall") renderKendallSpotlight();
   }
 
   document.querySelectorAll(".spotlight-switch-btn").forEach(btn => {
@@ -5416,6 +5445,270 @@ lang: he
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "mancity_wamser_draft.md";
+    a.click();
+  });
+
+  // =========================================================================
+  // SPOTLIGHT #11: ASTON VILLA · LUCIA KENDALL (BRAZIL 2027 COUNTDOWN + CHARTS)
+  // =========================================================================
+  const KENDALL_SPOTLIGHT = {{ site.data.aston_villa_kendall_analysis | jsonify }};
+  const KENDALL_DRAFT_KEY = "wsl_admin_kendall_draft_v1";
+  let kendallDraftEditing = false;
+  let kendallTimerInterval = null;
+
+  function buildKendallWcTimerHtml() {
+    return `
+      <div class="my-5 rounded-2xl border border-emerald-500/35 bg-gradient-to-br from-[#071a14] via-[#0b1320] to-[#121215] text-white p-4 sm:p-5 shadow-lg" dir="rtl">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div class="space-y-1">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-400/15 text-amber-300 border border-amber-400/30">
+              <span>🇧🇷</span><span>FIFA Women's World Cup 2027 · ברזיל</span>
+            </div>
+            <div class="text-sm font-bold text-white">הספירה לאחור למטוס לברזיל (שריקת הפתיחה: 24 ביוני 2027)</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-center shrink-0" dir="ltr">
+            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
+              <div id="kwc-days" class="text-lg font-mono font-bold text-amber-300 tabular-nums">--</div>
+              <div class="text-[9.5px] text-neutral-400">ימים</div>
+            </div>
+            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
+              <div id="kwc-hours" class="text-lg font-mono font-bold text-white tabular-nums">--</div>
+              <div class="text-[9.5px] text-neutral-400">שעות</div>
+            </div>
+            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
+              <div id="kwc-mins" class="text-lg font-mono font-bold text-white tabular-nums">--</div>
+              <div class="text-[9.5px] text-neutral-400">דקות</div>
+            </div>
+            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
+              <div id="kwc-secs" class="text-lg font-mono font-bold text-emerald-400 tabular-nums">--</div>
+              <div class="text-[9.5px] text-neutral-400">שניות</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function startKendallWcTimer() {
+    if (kendallTimerInterval) clearInterval(kendallTimerInterval);
+    const targetMs = new Date(KENDALL_SPOTLIGHT?.kickoff_iso || "2027-06-24T20:00:00Z").getTime();
+    const tick = () => {
+      const diff = Math.max(0, targetMs - Date.now());
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      const elD = document.getElementById("kwc-days");
+      if (!elD) return;
+      elD.textContent = String(d);
+      document.getElementById("kwc-hours").textContent = String(h).padStart(2, "0");
+      document.getElementById("kwc-mins").textContent = String(m).padStart(2, "0");
+      document.getElementById("kwc-secs").textContent = String(s).padStart(2, "0");
+    };
+    tick();
+    kendallTimerInterval = setInterval(tick, 1000);
+  }
+
+  function buildKendallEnglandMidsChartHtml() {
+    const mids = KENDALL_SPOTLIGHT?.england_mids || [];
+    const barPanel = (title, unit, getter, maxVal) => `
+      <div class="rounded-xl bg-white/5 border border-white/10 p-3.5 space-y-2.5">
+        <div class="text-[11px] font-bold text-neutral-200 flex items-center justify-between">
+          <span>${title}</span>
+          <span class="text-[10px] font-mono text-neutral-400">${unit}</span>
+        </div>
+        <div class="space-y-1.5">
+          ${mids.map(m => {
+            const v = getter(m);
+            const pct = Math.min(100, Math.max(4, (v / maxVal) * 100));
+            const isK = m.accent === "kendall";
+            const col = isK ? "bg-rose-500" : (m.accent === "nwsl" ? "bg-amber-400" : (m.accent === "city" ? "bg-cyan-400" : "bg-sky-400/80"));
+            return `
+              <div class="grid grid-cols-12 items-center gap-2 text-[11px]">
+                <div class="col-span-5 truncate ${isK ? "font-bold text-rose-300" : "text-neutral-200"}">
+                  ${m.in_squad ? "✅" : "❌"} ${m.name}
+                </div>
+                <div class="col-span-5 h-2.5 rounded-full bg-white/10 overflow-hidden" dir="ltr">
+                  <div class="h-full rounded-full ${col}" style="width:${pct.toFixed(1)}%"></div>
+                </div>
+                <div class="col-span-2 text-left font-mono ${isK ? "font-bold text-rose-300" : "text-neutral-200"}">${v}${unit === "%" ? "%" : ""}</div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      </div>
+    `;
+
+    return `
+      <div class="my-6 rounded-2xl border border-fuchsia-500/35 bg-neutral-950 text-neutral-100 p-5 sm:p-6 space-y-4 shadow-lg" dir="rtl">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-[0.18em] text-fuchsia-300 font-bold">
+              ENGLAND MIDFIELD RACE · הקרב על הכרטיס לברזיל (ל־90 דקות)
+            </div>
+            <h4 class="text-base font-bold text-white mt-0.5">
+              לוסיה קנדל מול בלינדקילד בראון, אריקה מג פרקינסון (18!), קלינטון ומייס
+            </h4>
+          </div>
+          <span class="text-[11px] font-mono text-neutral-300">✅ בסגל נוב'/דצמ' 26 · ❌ בחוץ</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+          ${barPanel("אחוז ניצחון במאבקים (Duels Won %)", "%", m => m.duel_pct, 68)}
+          ${barPanel("חילוצי כדור ל־90 דקות (Recoveries)", "/90", m => m.rec_90, 8.2)}
+          ${barPanel("דריבלים מוצלחים ל־90 דקות", "/90", m => m.drib_90, 1.5)}
+          ${barPanel("יצירת מצבים ל־90 דקות", "/90", m => m.kp_90, 1.5)}
+        </div>
+      </div>
+    `;
+  }
+
+  function buildKendallTwoHalvesChartHtml() {
+    const games = KENDALL_SPOTLIGHT?.two_halves || [];
+    const W = 640, H = 220, padL = 42, padR = 20, padT = 26, padB = 46;
+    const plotW = W - padL - padR, plotH = H - padT - padB;
+    const stepX = plotW / Math.max(1, games.length);
+    const yMin = 5.0, yMax = 7.6;
+    const sy = v => padT + ((yMax - v) / (yMax - yMin)) * plotH;
+    const yBase2526 = sy(6.91);
+
+    const bars = games.map((g, i) => {
+      const cx = padL + i * stepX + stepX * 0.5;
+      const bw = Math.min(34, stepX * 0.58);
+      const yTop = sy(g.rtg);
+      const h = Math.max(4, (H - padB) - yTop);
+      const fill = g.phase === "arroyo" ? "rgba(244,63,94,0.8)" : "rgba(52,211,153,0.8)";
+      return `
+        <g>
+          <rect x="${(cx - bw / 2).toFixed(1)}" y="${yTop.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="4" fill="${fill}">
+            <title>מחזור ${g.mw} מול ${g.opp} (${g.score}) | ציון: ${g.rtg}</title>
+          </rect>
+          <text x="${cx.toFixed(1)}" y="${(yTop - 5).toFixed(1)}" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-family="monospace" font-weight="bold">${g.rtg.toFixed(2)}</text>
+          <text x="${cx.toFixed(1)}" y="${H - 22}" text-anchor="middle" fill="#a3a3a3" font-size="9.5" font-family="monospace">MW${g.mw}</text>
+          <text x="${cx.toFixed(1)}" y="${H - 9}" text-anchor="middle" fill="#737373" font-size="8.5">${g.opp}</text>
+        </g>
+      `;
+    }).join("");
+
+    const splitX = padL + 5 * stepX;
+
+    return `
+      <div class="my-6 rounded-2xl border border-amber-500/35 bg-neutral-950 text-neutral-100 p-5 sm:p-6 space-y-4 shadow-lg" dir="rtl">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-[0.18em] text-amber-300 font-bold">
+              TWO HALVES OF A SEASON · הפיצול העונתי של קנדל בוילה
+            </div>
+            <h4 class="text-base font-bold text-white mt-0.5">
+              מחזורים 1 עד 5 (קריסת ארויו · ממוצע 6.06) מול מחזורים 7 עד 13 (תחת סורנסן · ממוצע 6.96)
+            </h4>
+          </div>
+          <span class="text-[11px] font-mono text-amber-300">קו מקווקו: ממוצע 25/26 (6.91)</span>
+        </div>
+
+        <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto rounded-xl bg-[#0b0d12] border border-white/10" dir="ltr">
+          <line x1="${padL}" y1="${yBase2526.toFixed(1)}" x2="${W - padR}" y2="${yBase2526.toFixed(1)}" stroke="#fbbf24" stroke-width="1.3" stroke-dasharray="5 3"/>
+          <text x="${padL - 5}" y="${(yBase2526 + 3).toFixed(1)}" text-anchor="end" fill="#fbbf24" font-size="9" font-family="monospace">6.91</text>
+          <line x1="${splitX.toFixed(1)}" y1="${padT - 6}" x2="${splitX.toFixed(1)}" y2="${H - padB}" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <text x="${(splitX - 8).toFixed(1)}" y="${padT + 2}" text-anchor="end" fill="#fda4af" font-size="9.5" font-weight="bold">ממוצע 6.06 (ארויו פוטרה)</text>
+          <text x="${(splitX + 8).toFixed(1)}" y="${padT + 2}" text-anchor="start" fill="#6ee7b7" font-size="9.5" font-weight="bold">ממוצע 6.96 (אחרי הפציעה · סורנסן)</text>
+          ${bars}
+        </svg>
+
+        <div class="grid grid-cols-3 gap-2.5 text-center text-xs">
+          <div class="rounded-xl bg-rose-950/30 border border-rose-500/35 p-2.5">
+            <div class="text-base font-black font-mono text-rose-300">6 עמדות</div>
+            <div class="text-[10.5px] text-neutral-300">שונות ב־10 פתיחות בלבד</div>
+          </div>
+          <div class="rounded-xl bg-white/5 border border-white/10 p-2.5">
+            <div class="text-base font-black font-mono text-amber-300">7.6 מול 22.5</div>
+            <div class="text-[10.5px] text-neutral-300">בעיטות בעד מול נגד בוילה</div>
+          </div>
+          <div class="rounded-xl bg-emerald-950/30 border border-emerald-500/35 p-2.5">
+            <div class="text-base font-black font-mono text-emerald-300">6.96</div>
+            <div class="text-[10.5px] text-neutral-300">ממוצע MW7 עד MW13</div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function getKendallDraftText() {
+    try {
+      const saved = localStorage.getItem(KENDALL_DRAFT_KEY);
+      if (saved && saved.trim().length > 20) return saved;
+    } catch (_) {}
+    return KENDALL_SPOTLIGHT?.full_column_draft || "";
+  }
+
+  function renderKendallDraft() {
+    const text = getKendallDraftText();
+    const ta = document.getElementById("kendall-full-textarea");
+    if (ta && !kendallDraftEditing) ta.value = text;
+    const prev = document.getElementById("kendall-full-preview");
+    if (prev) {
+      let html = renderMw12Markdown(text);
+      html = html
+        .replace(/<p[^>]*>\s*\[\[KENDALL_WC_TIMER\]\]\s*<\/p>|\[\[KENDALL_WC_TIMER\]\]/g, buildKendallWcTimerHtml())
+        .replace(/<p[^>]*>\s*\[\[KENDALL_ENGLAND_MIDS_CHART\]\]\s*<\/p>|\[\[KENDALL_ENGLAND_MIDS_CHART\]\]/g, buildKendallEnglandMidsChartHtml())
+        .replace(/<p[^>]*>\s*\[\[KENDALL_TWO_HALVES_CHART\]\]\s*<\/p>|\[\[KENDALL_TWO_HALVES_CHART\]\]/g, buildKendallTwoHalvesChartHtml());
+      prev.innerHTML = html;
+      startKendallWcTimer();
+    }
+  }
+
+  function renderKendallSpotlight() {
+    renderKendallDraft();
+  }
+
+  document.getElementById("kendall-full-toggle-edit")?.addEventListener("click", () => {
+    kendallDraftEditing = !kendallDraftEditing;
+    const btn = document.getElementById("kendall-full-toggle-edit");
+    const prev = document.getElementById("kendall-full-preview");
+    const wrap = document.getElementById("kendall-full-editor-wrap");
+    if (kendallDraftEditing) {
+      const ta = document.getElementById("kendall-full-textarea");
+      if (ta) ta.value = getKendallDraftText();
+      prev?.classList.add("hidden");
+      wrap?.classList.remove("hidden");
+      if (btn) btn.textContent = "👁️ תצוגה מקדימה";
+    } else {
+      prev?.classList.remove("hidden");
+      wrap?.classList.add("hidden");
+      if (btn) btn.textContent = "✏️ ערוך טקסט";
+      renderKendallDraft();
+    }
+  });
+
+  document.getElementById("kendall-full-reset")?.addEventListener("click", () => {
+    try { localStorage.removeItem(KENDALL_DRAFT_KEY); } catch (_) {}
+    const ta = document.getElementById("kendall-full-textarea");
+    if (ta) ta.value = KENDALL_SPOTLIGHT?.full_column_draft || "";
+    renderKendallDraft();
+  });
+
+  document.getElementById("kendall-full-textarea")?.addEventListener("input", e => {
+    try { localStorage.setItem(KENDALL_DRAFT_KEY, e.target.value); } catch (_) {}
+    const b = document.getElementById("kendall-full-saved");
+    if (b) {
+      b.classList.remove("hidden");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.add("hidden"), 1500);
+    }
+  });
+
+  document.getElementById("kendall-full-copy")?.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(getKendallDraftText());
+    const btn = document.getElementById("kendall-full-copy");
+    btn.textContent = "הועתק! ✓";
+    setTimeout(() => btn.textContent = "📋 העתק", 1500);
+  });
+
+  document.getElementById("kendall-full-download")?.addEventListener("click", () => {
+    const blob = new Blob([getKendallDraftText()], { type: "text/markdown;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "aston_villa_kendall_draft.md";
     a.click();
   });
 
