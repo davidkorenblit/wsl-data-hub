@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:29:38Z",
+  "updated_at": "2026-12-31T23:11:09Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -15,6 +15,28 @@
   },
   "items": [
     {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Penn State Women’s Soccer Defender Lily Boyden Signs With NWSL’s Washington Spirit - Onward State",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1F1SXJpbFNEWlBmZkxOQ21TVWg2MFZ1aHltYldqcDdtSjI0QVNWeDVMSE1HYkVza0Jfb0dTbFR0ZHFBU0VEa2ktSkFHOVRnaTlXdGl5NEV6VmhkZmJXU0c4cnFaSDMxUDc4ZTZLWjRZWWRFQU1qU3cybjY5ckdZVE82Nmd6TVF1cG1WN3lpZTI2MUFpVk9JRFk4b0hobVk5ZFhZSmZhcUJrTkRQTUxOaVE1VGg0Snc?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-31T19:08:50Z",
+      "date": "2026-12-31"
+    },
+    {
+      "tag": "MAN UTD",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Official: Frankfurt women's team seal Lea Schüller loan from Manchester United - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmNkLVFERUZkUHk5TkNIUHQ4OXdnVUtKTEdzc2FUUlJmMWVSYThiNWF3RndEYXFwSGU4aGZNdnBFd0ZpYUlmQ0Y1RGpIZjhJLUxKS1poZGxZU3hQZ1RiNG4xbUhocEp2WTVMYWNQRFY0a1MzV0gzOXlEZWlQRlE3SHRqYzZuWWxjVjF4cUhrMWhnY29sX3diQmVnVS1zaGgwX2QyWE5xV2tQc1MxbGpj?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-31T16:14:00Z",
+      "date": "2026-12-31"
+    },
+    {
       "tag": "TRANSFERS",
       "status": "rumour",
       "status_he": "שמועה",
@@ -23,28 +45,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
       "source": "The Guardian",
       "published_at": "2026-12-31T11:25:48Z",
-      "date": "2026-12-31"
-    },
-    {
-      "tag": "MAN UTD",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Manchester United forward Schüller joins Eintracht Frankfurt on loan - WSL Full-Time",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDdvbXdKRzA2aGZLc2t1akE5TjgxeTh5WTJ4MkVKMFZ2S3hlTVdyYUhIMWwtcEF4MEZnWk5vWHpJWTdESmJjM2diUTJjSldFa0RiOTdxamZGd0hlY0JjVmhLZ3RMSHA0RU1tYjhqdVFaYW5qTXJyd0QtREFmZ1gtcmticHk4UlJlSEJDSGZ2aXlCaWxZTHlLWTZpN1hCSE1aZE9ncVFILWI3a01U0gGyAUFVX3lxTE1LekI5Wl9XaG9qdmVNTFJOSV9RWjRuYlVrUk4yTXVDd19RUzVZTUNZUzR3SDdDSUlGWmFuUTczc2JWd3BselVBRXVLb3ZNQ1h6OHNpMWRLRzJZTUI3VTMtSVdyZUhpVlVVbGNNT1l4TWhVeUhSTmcwaTZvUURjVTJzR1M5QlZ3SnV3cndpU0dET0xrVEhmWXJnSkpLdmlONmVaUmc3cTRwM3daSG1kN1RxdWc?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-31T11:24:04Z",
-      "date": "2026-12-31"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Derby County Join Portsmouth In Race For Belgian Defender - Football Lowdown",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZjhqZC1rRlpQVGI3QkZvZXZfZGo0aGhNcTFlQWRYT3A0N0t3OU45N2RiRTVXU3NRVDZOUG5ZNXpJZ0xtZDV4OFBKRkdKRDY2b0pzdU1lVTU5UFV3cEc1Q0JvenNmOHB2cGNsTHlFUWlXbmZZV2Q5S251OVVyWUtOd3BlY3daX0VvVElzakhCbw?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-31T10:00:54Z",
       "date": "2026-12-31"
     },
     {
@@ -59,15 +59,15 @@
       "date": "2026-12-31"
     },
     {
-      "tag": "TRANSFERS",
-      "status": "rumour",
-      "status_he": "שמועה",
-      "status_en": "RUMOUR",
-      "text": "Oxford United Reject Repeated Premier League Bids For Winger - Football Lowdown",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmgyN2JNSlVzN3BlUWd0YVpaV2c5TElKVWVWaklZOXFSZGs2ZVd6ZzlIeWFCQ1U0TzE5TVI5R21nT3FqN1VzZUs5Y0dzLU1zcV9iRTg1b1NVQUphZ1FhOTR2NzdJY1htaWsxMFBhWUxNTjFtT0trLTRGcnVQRm5DZUsydFA5NEctTHNROFVjOFBrOUU?oc=5",
+      "tag": "LCL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Elena Linari Joins Portland Thorns After Leaving London City Lionesses - SoaplandTV",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU56WlVYeERucDVBQ2VxTkd5MTBLZlp5a0pWdGZmbk9ZbjBpVE01dmFzVXhNWmt2dVY4aVJobW5UNzUtWnZNRkdud2Ryd1VjUC1yWjZJZXQteVZDS1BKVGNDeHhoYkt0N0dKWWFFVk11LTdPTmJOYWxrUi1CQmJ2UlVXSXBqUDYxdWZHOVpMRjF0ZGZ6OWxDMy1pWmlkSldtRTZJWDl3?oc=5",
       "source": "WSL Transfers Feed",
-      "published_at": "2026-12-31T09:06:23Z",
-      "date": "2026-12-31"
+      "published_at": "2026-12-30T23:59:06Z",
+      "date": "2026-12-30"
     },
     {
       "tag": "TRANSFERS",

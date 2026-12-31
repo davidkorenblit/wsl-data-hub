@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T13:29:38Z",
-  "window_hours": 48,
+  "updated_at": "2026-12-31T23:11:09Z",
+  "window_hours": 72,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -13,6 +13,13 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "SHEKICKS",
+      "text": "Fara Williams made an OBE in the 2027 New Year Honours",
+      "url": "https://shekicks.net/fara-williams-obe-new-year-honours-2027/",
+      "source": "SheKicks",
+      "published_at": "2026-12-31T13:55:00Z"
+    },
     {
       "tag": "TRANSFERS",
       "text": "January transfer window 2027: what every Women’s Super League club wants",
@@ -54,6 +61,13 @@
       "url": "https://shekicks.net/alexia-putellas-best-womens-player-globe-soccer-awards-2026/",
       "source": "SheKicks",
       "published_at": "2026-12-29T15:22:00Z"
+    },
+    {
+      "tag": "WORLD CUP",
+      "text": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:00:46Z"
     }
   ]
 }
