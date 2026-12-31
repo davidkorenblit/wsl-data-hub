@@ -5452,41 +5452,12 @@ lang: he
   // SPOTLIGHT #11: ASTON VILLA · LUCIA KENDALL (BRAZIL 2027 COUNTDOWN + CHARTS)
   // =========================================================================
   const KENDALL_SPOTLIGHT = {{ site.data.aston_villa_kendall_analysis | jsonify }};
-  const KENDALL_DRAFT_KEY = "wsl_admin_kendall_draft_v1";
+  const KENDALL_DRAFT_KEY = "wsl_admin_kendall_draft_v2";
   let kendallDraftEditing = false;
   let kendallTimerInterval = null;
 
   function buildKendallWcTimerHtml() {
-    return `
-      <div class="my-5 rounded-2xl border border-emerald-500/35 bg-gradient-to-br from-[#071a14] via-[#0b1320] to-[#121215] text-white p-4 sm:p-5 shadow-lg" dir="rtl">
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <div class="space-y-1">
-            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-400/15 text-amber-300 border border-amber-400/30">
-              <span>🇧🇷</span><span>FIFA Women's World Cup 2027 · ברזיל</span>
-            </div>
-            <div class="text-sm font-bold text-white">הספירה לאחור למטוס לברזיל (שריקת הפתיחה: 24 ביוני 2027)</div>
-          </div>
-          <div class="grid grid-cols-4 gap-2 text-center shrink-0" dir="ltr">
-            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
-              <div id="kwc-days" class="text-lg font-mono font-bold text-amber-300 tabular-nums">--</div>
-              <div class="text-[9.5px] text-neutral-400">ימים</div>
-            </div>
-            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
-              <div id="kwc-hours" class="text-lg font-mono font-bold text-white tabular-nums">--</div>
-              <div class="text-[9.5px] text-neutral-400">שעות</div>
-            </div>
-            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
-              <div id="kwc-mins" class="text-lg font-mono font-bold text-white tabular-nums">--</div>
-              <div class="text-[9.5px] text-neutral-400">דקות</div>
-            </div>
-            <div class="rounded-lg bg-white/5 border border-white/10 px-2.5 py-2 min-w-[54px]">
-              <div id="kwc-secs" class="text-lg font-mono font-bold text-emerald-400 tabular-nums">--</div>
-              <div class="text-[9.5px] text-neutral-400">שניות</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    `;
+    return `<span class="inline-flex items-center gap-1 px-2 py-0.5 mx-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/35 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-bold tabular-nums align-baseline" dir="rtl" title="ספירה לאחור לשריקת הפתיחה של גביע העולם בברזיל (24 ביוני 2027)"><span>🇧🇷</span><span id="kwc-days">--</span><span>ימים,</span><span dir="ltr"><span id="kwc-hours">--</span>:<span id="kwc-mins">--</span>:<span id="kwc-secs">--</span></span></span>`;
   }
 
   function startKendallWcTimer() {
