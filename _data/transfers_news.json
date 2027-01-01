@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:11:09Z",
+  "updated_at": "2027-01-01T13:58:18Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -14,28 +14,6 @@
     "en": "TRANSFERS"
   },
   "items": [
-    {
-      "tag": "NWSL",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Penn State Women’s Soccer Defender Lily Boyden Signs With NWSL’s Washington Spirit - Onward State",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1F1SXJpbFNEWlBmZkxOQ21TVWg2MFZ1aHltYldqcDdtSjI0QVNWeDVMSE1HYkVza0Jfb0dTbFR0ZHFBU0VEa2ktSkFHOVRnaTlXdGl5NEV6VmhkZmJXU0c4cnFaSDMxUDc4ZTZLWjRZWWRFQU1qU3cybjY5ckdZVE82Nmd6TVF1cG1WN3lpZTI2MUFpVk9JRFk4b0hobVk5ZFhZSmZhcUJrTkRQTUxOaVE1VGg0Snc?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-31T19:08:50Z",
-      "date": "2026-12-31"
-    },
-    {
-      "tag": "MAN UTD",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Official: Frankfurt women's team seal Lea Schüller loan from Manchester United - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmNkLVFERUZkUHk5TkNIUHQ4OXdnVUtKTEdzc2FUUlJmMWVSYThiNWF3RndEYXFwSGU4aGZNdnBFd0ZpYUlmQ0Y1RGpIZjhJLUxKS1poZGxZU3hQZ1RiNG4xbUhocEp2WTVMYWNQRFY0a1MzV0gzOXlEZWlQRlE3SHRqYzZuWWxjVjF4cUhrMWhnY29sX3diQmVnVS1zaGgwX2QyWE5xV2tQc1MxbGpj?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-31T16:14:00Z",
-      "date": "2026-12-31"
-    },
     {
       "tag": "TRANSFERS",
       "status": "rumour",
@@ -57,39 +35,6 @@
       "source": "The Guardian",
       "published_at": "2026-12-31T09:24:54Z",
       "date": "2026-12-31"
-    },
-    {
-      "tag": "LCL",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Elena Linari Joins Portland Thorns After Leaving London City Lionesses - SoaplandTV",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU56WlVYeERucDVBQ2VxTkd5MTBLZlp5a0pWdGZmbk9ZbjBpVE01dmFzVXhNWmt2dVY4aVJobW5UNzUtWnZNRkdud2Ryd1VjUC1yWjZJZXQteVZDS1BKVGNDeHhoYkt0N0dKWWFFVk11LTdPTmJOYWxrUi1CQmJ2UlVXSXBqUDYxdWZHOVpMRjF0ZGZ6OWxDMy1pWmlkSldtRTZJWDl3?oc=5",
-      "source": "WSL Transfers Feed",
-      "published_at": "2026-12-30T23:59:06Z",
-      "date": "2026-12-30"
-    },
-    {
-      "tag": "TRANSFERS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Chicago Stars FC sign wingers Ryan Connaughton, Nádia Gomes to new deals - On Tap Sports Net",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWlCX0ctWTBGOGN5R1JFRVViclFfQjk5bmxFVTNvVXlrQ29JSTg3blo3VTVYNTlrZ0kzNE94V2xOeGNUYktqUWlWd2NLamEwVjI2SVp6RExrV0hxcUdDR21jbmIxRzY5S0ljNERzRW5uYjFQZDFxMW5FNzRYNHJCTElRdm9rOHJHUE1CZFdydjU4bEFXVXE2c2FFMnJzNUREaEt5enZIWlhTNmlUMW4zbkZHMTRnT0E?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-30T17:01:28Z",
-      "date": "2026-12-30"
-    },
-    {
-      "tag": "NWSL",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Michelle Cooper Joins Seattle Reign in Record $1.6M NWSL Transfer - BVM Sports",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3J2V1FzWmRsNW5zaEQ1QnRnN1BPaDNZcE9tMDk1VFRILW5RZ2pDRE9uSVEwR1hVV1h3amYwNVlPX1J2RkFHR1NyTEVkSS1hcEZ4Mjd3SFplRXFWUHlhSXFTZ25ENk02WjBRazZweEh2SGllTHE1ZEt5cXZXVG9DNzVOYjVhOUo3X01kWGhKeGhjTmlTTVJNQ2NXUVk4YkU?oc=5",
-      "source": "Global Transfers Feed",
-      "published_at": "2026-12-30T14:30:31Z",
-      "date": "2026-12-30"
     },
     {
       "tag": "CHELSEA",
