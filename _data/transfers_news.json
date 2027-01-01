@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:58:18Z",
+  "updated_at": "2027-01-01T22:54:29Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -14,6 +14,39 @@
     "en": "TRANSFERS"
   },
   "items": [
+    {
+      "tag": "ARSENAL",
+      "status": "rumour",
+      "status_he": "שמועה",
+      "status_en": "RUMOUR",
+      "text": "Former Arsenal forward in talks to terminate contract 5 months after signing - Daily Cannon",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52djVXb3ZhREFHVmVJcjRfb09wUUlpS1o3b0c3M2JWWlFYaTJvVmZlQ0s5QzlDeGtURy1wYkg3TVpjaVcwNzhycGhMcGhhTUV0b252VFBBQ2Y0aDBrUzRLNTlhb3F5c0E?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2027-01-01T18:01:00Z",
+      "date": "2027-01-01"
+    },
+    {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "NWSL: Washington Spirit re-sign Andi Sullivan through 2028 - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VbjUyNnJhellhX3NqdUZSU1MwMTlVUG9aemZ0QnJPbDdrdzBUV3lPYlNiQU5XVVY0cy02aE9YOTROdXl2b1VJ?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2027-01-01T17:54:15Z",
+      "date": "2027-01-01"
+    },
+    {
+      "tag": "MAN UTD",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Official: Frankfurt women's team seal Lea Schüller loan from Manchester United - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmNkLVFERUZkUHk5TkNIUHQ4OXdnVUtKTEdzc2FUUlJmMWVSYThiNWF3RndEYXFwSGU4aGZNdnBFd0ZpYUlmQ0Y1RGpIZjhJLUxKS1poZGxZU3hQZ1RiNG4xbUhocEp2WTVMYWNQRFY0a1MzV0gzOXlEZWlQRlE3SHRqYzZuWWxjVjF4cUhrMWhnY29sX3diQmVnVS1zaGgwX2QyWE5xV2tQc1MxbGpj?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-31T16:14:00Z",
+      "date": "2026-12-31"
+    },
     {
       "tag": "TRANSFERS",
       "status": "rumour",
@@ -37,6 +70,39 @@
       "date": "2026-12-31"
     },
     {
+      "tag": "LCL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Elena Linari Joins Portland Thorns After Leaving London City Lionesses - SoaplandTV",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU56WlVYeERucDVBQ2VxTkd5MTBLZlp5a0pWdGZmbk9ZbjBpVE01dmFzVXhNWmt2dVY4aVJobW5UNzUtWnZNRkdud2Ryd1VjUC1yWjZJZXQteVZDS1BKVGNDeHhoYkt0N0dKWWFFVk11LTdPTmJOYWxrUi1CQmJ2UlVXSXBqUDYxdWZHOVpMRjF0ZGZ6OWxDMy1pWmlkSldtRTZJWDl3?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-30T23:59:06Z",
+      "date": "2026-12-30"
+    },
+    {
+      "tag": "TRANSFERS",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Chicago Stars FC sign wingers Ryan Connaughton, Nádia Gomes to new deals - On Tap Sports Net",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWlCX0ctWTBGOGN5R1JFRVViclFfQjk5bmxFVTNvVXlrQ29JSTg3blo3VTVYNTlrZ0kzNE94V2xOeGNUYktqUWlWd2NLamEwVjI2SVp6RExrV0hxcUdDR21jbmIxRzY5S0ljNERzRW5uYjFQZDFxMW5FNzRYNHJCTElRdm9rOHJHUE1CZFdydjU4bEFXVXE2c2FFMnJzNUREaEt5enZIWlhTNmlUMW4zbkZHMTRnT0E?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-30T17:01:28Z",
+      "date": "2026-12-30"
+    },
+    {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Michelle Cooper Joins Seattle Reign in Record $1.6M NWSL Transfer - BVM Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3J2V1FzWmRsNW5zaEQ1QnRnN1BPaDNZcE9tMDk1VFRILW5RZ2pDRE9uSVEwR1hVV1h3amYwNVlPX1J2RkFHR1NyTEVkSS1hcEZ4Mjd3SFplRXFWUHlhSXFTZ25ENk02WjBRazZweEh2SGllTHE1ZEt5cXZXVG9DNzVOYjVhOUo3X01kWGhKeGhjTmlTTVJNQ2NXUVk4YkU?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-30T14:30:31Z",
+      "date": "2026-12-30"
+    },
+    {
       "tag": "CHELSEA",
       "status": "official",
       "status_he": "רשמי",
@@ -57,17 +123,6 @@
       "source": "BBC Sport",
       "published_at": "2026-12-23T00:14:21Z",
       "date": "2026-12-23"
-    },
-    {
-      "tag": "SPURS",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Scotland forward Davidson to join Tottenham",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-22T14:43:21Z",
-      "date": "2026-12-22"
     }
   ]
 }

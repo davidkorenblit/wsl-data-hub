@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T13:58:18Z",
-  "window_hours": 72,
+  "updated_at": "2027-01-01T22:54:29Z",
+  "window_hours": 168,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -61,6 +61,13 @@
       "url": "https://shekicks.net/alexia-putellas-best-womens-player-globe-soccer-awards-2026/",
       "source": "SheKicks",
       "published_at": "2026-12-29T15:22:00Z"
+    },
+    {
+      "tag": "MAN CITY",
+      "text": "Manchester City’s Mary Fowler announces engagement to Nathan Cleary",
+      "url": "https://shekicks.net/mary-fowler-engagement-nathan-cleary-manchester-city/",
+      "source": "SheKicks",
+      "published_at": "2026-12-27T15:26:00Z"
     }
   ]
 }
