@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T22:54:29Z",
-  "window_hours": 168,
+  "updated_at": "2027-01-02T12:39:16Z",
+  "window_hours": 72,
   "language": "en",
   "sources": [
     "BBC Sport",
@@ -13,6 +13,13 @@
     "en": "NEWS"
   },
   "items": [
+    {
+      "tag": "WORLD CUP",
+      "text": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+      "source": "The Guardian",
+      "published_at": "2027-01-02T08:00:44Z"
+    },
     {
       "tag": "SHEKICKS",
       "text": "Fara Williams made an OBE in the 2027 New Year Honours",
@@ -40,34 +47,6 @@
       "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
       "source": "The Guardian",
       "published_at": "2026-12-31T09:00:45Z"
-    },
-    {
-      "tag": "NWSL",
-      "text": "Michelle Cooper traded to Seattle Reign, marking largest intra-league transfer in NWSL history",
-      "url": "https://equalizersoccer.com/2026/12/29/michelle-cooper-traded-to-seattle-reign-marking-largest-intra-league-transfer-in-nwsl-history/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-29T18:00:46Z"
-    },
-    {
-      "tag": "EQUALIZER",
-      "text": "2026 in women’s soccer: The Equalizer’s year in review",
-      "url": "https://equalizersoccer.com/2026/12/29/2026-in-womens-soccer-the-equalizers-year-in-review/",
-      "source": "The Equalizer",
-      "published_at": "2026-12-29T17:52:00Z"
-    },
-    {
-      "tag": "SHEKICKS",
-      "text": "Alexia Putellas named best women’s player at Globe Soccer Awards",
-      "url": "https://shekicks.net/alexia-putellas-best-womens-player-globe-soccer-awards-2026/",
-      "source": "SheKicks",
-      "published_at": "2026-12-29T15:22:00Z"
-    },
-    {
-      "tag": "MAN CITY",
-      "text": "Manchester City’s Mary Fowler announces engagement to Nathan Cleary",
-      "url": "https://shekicks.net/mary-fowler-engagement-nathan-cleary-manchester-city/",
-      "source": "SheKicks",
-      "published_at": "2026-12-27T15:26:00Z"
     }
   ]
 }

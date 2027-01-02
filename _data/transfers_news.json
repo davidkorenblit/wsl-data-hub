@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:54:29Z",
+  "updated_at": "2027-01-02T12:39:16Z",
   "window_days": 10,
   "sources": [
     "BBC Sport",
@@ -30,11 +30,22 @@
       "status": "official",
       "status_he": "רשמי",
       "status_en": "OFFICIAL",
-      "text": "NWSL: Washington Spirit re-sign Andi Sullivan through 2028 - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VbjUyNnJhellhX3NqdUZSU1MwMTlVUG9aemZ0QnJPbDdrdzBUV3lPYlNiQU5XVVY0cy02aE9YOTROdXl2b1VJ?oc=5",
+      "text": "NWSL: Utah Royals sign Ashley Hatch through 2029 - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DRUw0Y29hZDNqWWhabXBfRG9OQ3JtbnNaV3ZxRFpJLUN6eGt1QUhlOE5ZcHdxX2FCZGpRT3pROW1XcGFScEd3?oc=5",
       "source": "Global Transfers Feed",
-      "published_at": "2027-01-01T17:54:15Z",
+      "published_at": "2027-01-01T17:42:01Z",
       "date": "2027-01-01"
+    },
+    {
+      "tag": "NWSL",
+      "status": "official",
+      "status_he": "רשמי",
+      "status_en": "OFFICIAL",
+      "text": "Penn State Women’s Soccer Defender Lily Boyden Signs With NWSL’s Washington Spirit - Onward State",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1F1SXJpbFNEWlBmZkxOQ21TVWg2MFZ1aHltYldqcDdtSjI0QVNWeDVMSE1HYkVza0Jfb0dTbFR0ZHFBU0VEa2ktSkFHOVRnaTlXdGl5NEV6VmhkZmJXU0c4cnFaSDMxUDc4ZTZLWjRZWWRFQU1qU3cybjY5ckdZVE82Nmd6TVF1cG1WN3lpZTI2MUFpVk9JRFk4b0hobVk5ZFhZSmZhcUJrTkRQTUxOaVE1VGg0Snc?oc=5",
+      "source": "Global Transfers Feed",
+      "published_at": "2026-12-31T19:08:50Z",
+      "date": "2026-12-31"
     },
     {
       "tag": "MAN UTD",
@@ -103,26 +114,15 @@
       "date": "2026-12-30"
     },
     {
-      "tag": "CHELSEA",
+      "tag": "LCL",
       "status": "official",
       "status_he": "רשמי",
       "status_en": "OFFICIAL",
-      "text": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T10:00:31Z",
-      "date": "2026-12-23"
-    },
-    {
-      "tag": "BRIGHTON",
-      "status": "official",
-      "status_he": "רשמי",
-      "status_en": "OFFICIAL",
-      "text": "Ruiz leaves Brighton after only four months",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "published_at": "2026-12-23T00:14:21Z",
-      "date": "2026-12-23"
+      "text": "When Mary Earps joins your training session... - London City Lionesses",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQXFOOTVlbTZqWFB4SnN1ZjNIak5JQU4yY25SRy1JcjhyU3ZNc202SGxNTXZZWWZ5WFBrSVd0UFRURVliOHg2WmNrTjRrU3VEOEtMX21kVlRoMWFSNFNEZnladw?oc=5",
+      "source": "WSL Transfers Feed",
+      "published_at": "2026-12-28T12:15:02Z",
+      "date": "2026-12-28"
     }
   ]
 }

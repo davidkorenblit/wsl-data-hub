@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:54:29Z",
+  "updated_at": "2027-01-02T12:39:16Z",
   "window_days": 30,
   "news_sources": [
     "BBC Sport",
@@ -40,6 +40,16 @@
     }
   ],
   "news": [
+    {
+      "tag": "WORLD CUP",
+      "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "summary": "As we turn our focus to 2027 we are looking forward to hosting fans from all over the globe to showcase our culture, cuisine and love for football The countdown to the 2027 World Cup is on…",
+      "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+      "source": "The Guardian",
+      "published_at": "2027-01-02T08:00:44Z",
+      "date": "2027-01-02",
+      "relevance": "world_cup"
+    },
     {
       "tag": "WORLD CUP",
       "title": "2026 in women’s soccer: The Equalizer’s year in review",
@@ -108,16 +118,6 @@
       "source": "The Guardian",
       "published_at": "2026-12-24T03:18:04Z",
       "date": "2026-12-24",
-      "relevance": "international"
-    },
-    {
-      "tag": "WSL",
-      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "summary": "England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again “Mentality monsters” was the nickname given to Emma Hayes’s all-conquering…",
-      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-      "source": "The Guardian",
-      "published_at": "2026-12-21T11:23:09Z",
-      "date": "2026-12-21",
       "relevance": "international"
     }
   ],
